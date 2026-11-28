@@ -1020,9 +1020,9 @@
     },
     "freshpapayamedium1pc700g": {
         "title": "Fresh Papaya Medium (1 Pc, 700 g)",
-        "price": 86,
+        "price": 55,
         "link": "https://www.amazon.in/s?k=Fresh%20Papaya%20Medium%20(1%20Pc%2C%20700%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshkashmirapple2pcs": {
         "title": "Fresh Kashmir Apple (2 Pcs)",
@@ -1200,9 +1200,9 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 188,
+        "price": 116,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -1242,7 +1242,7 @@
     },
     "freshbeetrootdeal200250g": {
         "title": "Fresh Beet Root - Deal (200-250 g)",
-        "price": 8,
+        "price": 7,
         "link": "https://www.amazon.in/s?k=Fresh%20Beet%20Root%20-%20Deal%20(200-250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2730,7 +2730,7 @@
     },
     "durexairultrathincondoms": {
         "title": "Durex Air Ultra Thin Condoms",
-        "price": 295,
+        "price": 92,
         "link": "https://www.amazon.in/s?k=Durex%20Air%20Ultra%20Thin%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3672,7 +3672,7 @@
     },
     "eliciouschickencurrycut500g": {
         "title": "Elicious Chicken Curry Cut (500 g)",
-        "price": 120,
+        "price": 148,
         "link": "https://www.amazon.in/s?k=Elicious%20Chicken%20Curry%20Cut%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6050,6 +6050,12 @@
         "title": "Zorabian Pre Cut Chicken Skinless (900 g)",
         "price": 305,
         "link": "https://www.amazon.in/s?k=Zorabian%20Pre%20Cut%20Chicken%20Skinless%20(900%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "amulmastidahipouch500g": {
+        "title": "Amul Masti Dahi Pouch (500 g)",
+        "price": 35,
+        "link": "https://www.amazon.in/s?k=Amul%20Masti%20Dahi%20Pouch%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
