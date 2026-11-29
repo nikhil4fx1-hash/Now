@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 216,
+        "price": 295,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4272,9 +4272,9 @@
     },
     "daburgulabariwhiterosesoap": {
         "title": "Dabur Gulabari White Rose Soap",
-        "price": 119,
+        "price": 110,
         "link": "https://www.amazon.in/s?k=Dabur%20Gulabari%20White%20Rose%20Soap&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "pearssoftfreshbodywash750ml": {
         "title": "Pears Soft & Fresh Body Wash (750 ml)",
@@ -6068,6 +6068,12 @@
         "title": "Gadre Frozen Masala Mackerel (95 g)",
         "price": 80,
         "link": "https://www.amazon.in/s?k=Gadre%20Frozen%20Masala%20Mackerel%20(95%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "simplerefreshingfacewash150ml": {
+        "title": "Simple Refreshing Face Wash (150 ml)",
+        "price": 309,
+        "link": "https://www.amazon.in/s?k=Simple%20Refreshing%20Face%20Wash%20(150%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
