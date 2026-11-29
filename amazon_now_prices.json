@@ -1026,9 +1026,9 @@
     },
     "freshkashmirapple2pcs": {
         "title": "Fresh Kashmir Apple (2 Pcs)",
-        "price": 106,
+        "price": 57,
         "link": "https://www.amazon.in/s?k=Fresh%20Kashmir%20Apple%20(2%20Pcs)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshpomegranateanarregular2pcs": {
         "title": "Fresh Pomegranate (Anar) - Regular (2 Pcs)",
@@ -1086,7 +1086,7 @@
     },
     "freshorganiclemon100g": {
         "title": "Fresh Organic Lemon (100 g)",
-        "price": 33,
+        "price": 36,
         "link": "https://www.amazon.in/s?k=Fresh%20Organic%20Lemon%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1176,7 +1176,7 @@
     },
     "freshkiwigreen3pcs": {
         "title": "Fresh Kiwi - Green (3 Pcs)",
-        "price": 103,
+        "price": 104,
         "link": "https://www.amazon.in/s?k=Fresh%20Kiwi%20-%20Green%20(3%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3036,7 +3036,7 @@
     },
     "freshbeetroot250g": {
         "title": "Fresh Beetroot (250 g)",
-        "price": 13,
+        "price": 11,
         "link": "https://www.amazon.in/s?k=Fresh%20Beetroot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
