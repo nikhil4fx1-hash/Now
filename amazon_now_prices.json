@@ -1140,7 +1140,7 @@
     },
     "freshblueberrypremium125g": {
         "title": "Fresh Blueberry - Premium (125 g)",
-        "price": 259,
+        "price": 269,
         "link": "https://www.amazon.in/s?k=Fresh%20Blueberry%20-%20Premium%20(125%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1236,7 +1236,7 @@
     },
     "freshpremiumroyalgalaapple": {
         "title": "Fresh Premium Royal Gala Apple",
-        "price": 117,
+        "price": 119,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Royal%20Gala%20Apple&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4110,7 +4110,7 @@
     },
     "sleepyowlxpressoinstantstrongcoffee": {
         "title": "Sleepy Owl Xpresso Instant Strong Coffee",
-        "price": 199,
+        "price": 195,
         "link": "https://www.amazon.in/s?k=Sleepy%20Owl%20Xpresso%20Instant%20Strong%20Coffee&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5244,7 +5244,7 @@
     },
     "arielmachineexpertpowderdetergenttopload": {
         "title": "Ariel Machine Expert Powder Detergent Top Load",
-        "price": 1080,
+        "price": 1103,
         "link": "https://www.amazon.in/s?k=Ariel%20Machine%20Expert%20Powder%20Detergent%20Top%20Load&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5970,7 +5970,7 @@
     },
     "celloglazetumblerglassessetclear": {
         "title": "Cello Glaze Tumbler Glasses Set - Clear",
-        "price": 165,
+        "price": 249,
         "link": "https://www.amazon.in/s?k=Cello%20Glaze%20Tumbler%20Glasses%20Set%20-%20Clear&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6062,6 +6062,12 @@
         "title": "Bigmuscles Nutrition Premium Gold Whey Protein Powder (2 kg)",
         "price": 3199,
         "link": "https://www.amazon.in/s?k=Bigmuscles%20Nutrition%20Premium%20Gold%20Whey%20Protein%20Powder%20(2%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "gadrefrozenmasalamackerel95g": {
+        "title": "Gadre Frozen Masala Mackerel (95 g)",
+        "price": 80,
+        "link": "https://www.amazon.in/s?k=Gadre%20Frozen%20Masala%20Mackerel%20(95%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
