@@ -5706,7 +5706,7 @@
     },
     "freshredbanana500g": {
         "title": "Fresh Red Banana (500 g)",
-        "price": 95,
+        "price": 86,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6074,6 +6074,12 @@
         "title": "Simple Refreshing Face Wash (150 ml)",
         "price": 309,
         "link": "https://www.amazon.in/s?k=Simple%20Refreshing%20Face%20Wash%20(150%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshkinnoworange1kg": {
+        "title": "Fresh Kinnow Orange (1 kg)",
+        "price": 95,
+        "link": "https://www.amazon.in/s?k=Fresh%20Kinnow%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
