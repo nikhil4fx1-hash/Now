@@ -834,7 +834,7 @@
     },
     "amula2gircowmilkbottle1l": {
         "title": "Amul A2 Gir Cow Milk Bottle (1 L)",
-        "price": 85,
+        "price": 83,
         "link": "https://www.amazon.in/s?k=Amul%20A2%20Gir%20Cow%20Milk%20Bottle%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 116,
+        "price": 188,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1332,7 +1332,7 @@
     },
     "freshwhitecucumber500g": {
         "title": "Fresh White Cucumber (500 g)",
-        "price": 32,
+        "price": 31,
         "link": "https://www.amazon.in/s?k=Fresh%20White%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 29,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6105,5 +6105,11 @@
         "price": 799,
         "link": "https://www.amazon.in/s?k=Born%20Good%20Industrial%20Grade%20Natural%20Fabric%20Conditioner%20(5000%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "zorabianprecutchickenskinless450g": {
+        "title": "Zorabian Pre Cut Chicken Skinless (450 g)",
+        "price": 190,
+        "link": "https://www.amazon.in/s?k=Zorabian%20Pre%20Cut%20Chicken%20Skinless%20(450%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
