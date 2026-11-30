@@ -187,7 +187,7 @@
     },
     "cocacolazerosugarsoftdrinkcan300ml": {
         "title": "Coca-Cola Zero Sugar Soft Drink Can (300 ml)",
-        "price": 40,
+        "price": 39,
         "link": "https://www.amazon.in/s?k=Coca-Cola%20Zero%20Sugar%20Soft%20Drink%20Can%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -834,7 +834,7 @@
     },
     "amula2gircowmilkbottle1l": {
         "title": "Amul A2 Gir Cow Milk Bottle (1 L)",
-        "price": 83,
+        "price": 85,
         "link": "https://www.amazon.in/s?k=Amul%20A2%20Gir%20Cow%20Milk%20Bottle%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -858,7 +858,7 @@
     },
     "amultaazapasteurisedtonedmilkymilk500ml": {
         "title": "Amul Taaza Pasteurised Toned Milky Milk (500 ml)",
-        "price": 28,
+        "price": 31,
         "link": "https://www.amazon.in/s?k=Amul%20Taaza%20Pasteurised%20Toned%20Milky%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -924,7 +924,7 @@
     },
     "amulmastidahitub1kg": {
         "title": "Amul Masti Dahi - Tub (1 kg)",
-        "price": 115,
+        "price": 120,
         "link": "https://www.amazon.in/s?k=Amul%20Masti%20Dahi%20-%20Tub%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1008,7 +1008,7 @@
     },
     "freshrobustabanana500g": {
         "title": "Fresh Robusta Banana (500 g)",
-        "price": 25,
+        "price": 26,
         "link": "https://www.amazon.in/s?k=Fresh%20Robusta%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 295,
+        "price": 115,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3876,7 +3876,7 @@
     },
     "arielperfectwashdetergentpowder1kg": {
         "title": "Ariel Perfect Wash Detergent Powder (1 kg)",
-        "price": 149,
+        "price": 180,
         "link": "https://www.amazon.in/s?k=Ariel%20Perfect%20Wash%20Detergent%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6092,6 +6092,12 @@
         "title": "Fresh Red Local Carrot (500 g)",
         "price": 47,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Local%20Carrot%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshstrawberry160g": {
+        "title": "Fresh Strawberry (160 g)",
+        "price": 128,
+        "link": "https://www.amazon.in/s?k=Fresh%20Strawberry%20(160%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
