@@ -1062,7 +1062,7 @@
     },
     "freshsmallpapaya500g": {
         "title": "Fresh Small Papaya (500 g)",
-        "price": 65,
+        "price": 68,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Papaya%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1134,7 +1134,7 @@
     },
     "freshavocadomediumregular": {
         "title": "Fresh Avocado (Medium) - Regular",
-        "price": 90,
+        "price": 91,
         "link": "https://www.amazon.in/s?k=Fresh%20Avocado%20(Medium)%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1242,7 +1242,7 @@
     },
     "freshbeetrootdeal200250g": {
         "title": "Fresh Beet Root - Deal (200-250 g)",
-        "price": 8,
+        "price": 7,
         "link": "https://www.amazon.in/s?k=Fresh%20Beet%20Root%20-%20Deal%20(200-250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1842,7 +1842,7 @@
     },
     "waghbakripremiumleaftea250g": {
         "title": "Wagh Bakri Premium Leaf Tea (250 g)",
-        "price": 155,
+        "price": 150,
         "link": "https://www.amazon.in/s?k=Wagh%20Bakri%20Premium%20Leaf%20Tea%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3036,7 +3036,7 @@
     },
     "freshbeetroot250g": {
         "title": "Fresh Beetroot (250 g)",
-        "price": 11,
+        "price": 12,
         "link": "https://www.amazon.in/s?k=Fresh%20Beetroot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4974,7 +4974,7 @@
     },
     "tastynibbleslightmeattunachunksinsunfloweroil185g": {
         "title": "Tasty Nibbles Light Meat Tuna Chunks in Sunflower Oil (185 g)",
-        "price": 190,
+        "price": 135,
         "link": "https://www.amazon.in/s?k=Tasty%20Nibbles%20Light%20Meat%20Tuna%20Chunks%20in%20Sunflower%20Oil%20(185%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6110,6 +6110,18 @@
         "title": "Zorabian Pre Cut Chicken Skinless (450 g)",
         "price": 190,
         "link": "https://www.amazon.in/s?k=Zorabian%20Pre%20Cut%20Chicken%20Skinless%20(450%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "davidoffcremaintenseinstantcoffee90g": {
+        "title": "Davidoff Crema Intense Instant Coffee (90 g)",
+        "price": 854,
+        "link": "https://www.amazon.in/s?k=Davidoff%20Crema%20Intense%20Instant%20Coffee%20(90%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "zorabianchickencurrycutskinless450g": {
+        "title": "Zorabian Chicken Curry Cut Skinless (450 g)",
+        "price": 190,
+        "link": "https://www.amazon.in/s?k=Zorabian%20Chicken%20Curry%20Cut%20Skinless%20(450%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
