@@ -1230,7 +1230,7 @@
     },
     "freshbabykiwi": {
         "title": "Fresh Baby Kiwi",
-        "price": 149,
+        "price": 159,
         "link": "https://www.amazon.in/s?k=Fresh%20Baby%20Kiwi&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1290,7 +1290,7 @@
     },
     "freshnaturallygrowncauliflower": {
         "title": "Fresh Naturally Grown Cauliflower",
-        "price": 27,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3834,7 +3834,7 @@
     },
     "freshpomegranate4pcs": {
         "title": "Fresh Pomegranate (4 Pcs)",
-        "price": 202,
+        "price": 221,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(4%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6128,6 +6128,12 @@
         "title": "Gillette Fusion 5 Proglide Shaving Catridges",
         "price": 1653,
         "link": "https://www.amazon.in/s?k=Gillette%20Fusion%205%20Proglide%20Shaving%20Catridges&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshnaturallygrownsweetpotato500g": {
+        "title": "Fresh Naturally Grown Sweet Potato (500 g)",
+        "price": 41,
+        "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Sweet%20Potato%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
