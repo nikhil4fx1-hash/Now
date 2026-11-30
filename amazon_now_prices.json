@@ -558,7 +558,7 @@
     },
     "surfexcelmaticliquiddetergentfrontload5l": {
         "title": "Surf Excel Matic Liquid Detergent Front Load (5 L)",
-        "price": 779,
+        "price": 789,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(5%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -636,7 +636,7 @@
     },
     "tidedoublepowerdetergentpowder10kg": {
         "title": "Tide Double Power+ Detergent Powder (10 kg)",
-        "price": 911,
+        "price": 909,
         "link": "https://www.amazon.in/s?k=Tide%20Double%20Power%2B%20Detergent%20Powder%20(10%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1038,7 +1038,7 @@
     },
     "freshbabyrobustbanana1kg": {
         "title": "Fresh Baby Robust Banana (1 kg)",
-        "price": 47,
+        "price": 46,
         "link": "https://www.amazon.in/s?k=Fresh%20Baby%20Robust%20Banana%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 25,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3318,7 +3318,7 @@
     },
     "gillettecomfortableglideshavinggel195g": {
         "title": "Gillette Comfortable Glide Shaving Gel (195 g)",
-        "price": 308,
+        "price": 325,
         "link": "https://www.amazon.in/s?k=Gillette%20Comfortable%20Glide%20Shaving%20Gel%20(195%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3822,7 +3822,7 @@
     },
     "freshwatermelonkiran1pc": {
         "title": "Fresh Water Melon - Kiran (1 Pc)",
-        "price": 108,
+        "price": 101,
         "link": "https://www.amazon.in/s?k=Fresh%20Water%20Melon%20-%20Kiran%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4854,7 +4854,7 @@
     },
     "bigsamsbasafishfillets500g": {
         "title": "Big Sam's Basa Fish Fillets (500 g)",
-        "price": 379,
+        "price": 378,
         "link": "https://www.amazon.in/s?k=Big%20Sam's%20Basa%20Fish%20Fillets%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5970,9 +5970,9 @@
     },
     "celloglazetumblerglassessetclear": {
         "title": "Cello Glaze Tumbler Glasses Set - Clear",
-        "price": 249,
+        "price": 215,
         "link": "https://www.amazon.in/s?k=Cello%20Glaze%20Tumbler%20Glasses%20Set%20-%20Clear&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "mamaearthteatreefacewash100ml": {
         "title": "Mamaearth Tea Tree Face Wash (100 ml)",
@@ -6047,9 +6047,9 @@
         "mega_alert_sent": true
     },
     "zorabianprecutchickenskinless900g": {
-        "title": "Zorabian Pre Cut Chicken Skinless (900 g)",
+        "title": "Zorabian Pre-Cut Chicken Skinless (900 g)",
         "price": 305,
-        "link": "https://www.amazon.in/s?k=Zorabian%20Pre%20Cut%20Chicken%20Skinless%20(900%20g)&tag=flashsale069-21",
+        "link": "https://www.amazon.in/s?k=Zorabian%20Pre-Cut%20Chicken%20Skinless%20(900%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "amulmastidahipouch500g": {
@@ -6122,6 +6122,12 @@
         "title": "Zorabian Chicken Curry Cut Skinless (450 g)",
         "price": 190,
         "link": "https://www.amazon.in/s?k=Zorabian%20Chicken%20Curry%20Cut%20Skinless%20(450%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "gillettefusion5proglideshavingcatridges": {
+        "title": "Gillette Fusion 5 Proglide Shaving Catridges",
+        "price": 1653,
+        "link": "https://www.amazon.in/s?k=Gillette%20Fusion%205%20Proglide%20Shaving%20Catridges&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
