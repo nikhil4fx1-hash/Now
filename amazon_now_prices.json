@@ -2622,7 +2622,7 @@
     },
     "colgatetotalactivepreventiontoothpaste": {
         "title": "Colgate Total Active Prevention Toothpaste",
-        "price": 260,
+        "price": 248,
         "link": "https://www.amazon.in/s?k=Colgate%20Total%20Active%20Prevention%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6152,6 +6152,12 @@
         "title": "Mille Yeast Protein Super Saver Pack (1 kg)",
         "price": 2796,
         "link": "https://www.amazon.in/s?k=Mille%20Yeast%20Protein%20Super%20Saver%20Pack%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "optimumnutritionseriousmassgainer1kg": {
+        "title": "Optimum Nutrition Serious Mass Gainer (1 kg)",
+        "price": 1359,
+        "link": "https://www.amazon.in/s?k=Optimum%20Nutrition%20Serious%20Mass%20Gainer%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
