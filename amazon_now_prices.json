@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 17,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6224,6 +6224,12 @@
         "title": "Fresh Green Apple",
         "price": 138,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Apple&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "zorabianchickenbreastboneless400g": {
+        "title": "Zorabian Chicken Breast Boneless (400 g)",
+        "price": 290,
+        "link": "https://www.amazon.in/s?k=Zorabian%20Chicken%20Breast%20Boneless%20(400%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
