@@ -2070,7 +2070,7 @@
     },
     "weikfieldcornstarchcornflour500g": {
         "title": "Weikfield Corn Starch (Cornflour) (500 g)",
-        "price": 85,
+        "price": 84,
         "link": "https://www.amazon.in/s?k=Weikfield%20Corn%20Starch%20(Cornflour)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2988,7 +2988,7 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 27,
+        "price": 36,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3264,7 +3264,7 @@
     },
     "chemistatplaygentleexfoliatingfacewash100ml": {
         "title": "Chemist At Play Gentle Exfoliating Face Wash (100 ml)",
-        "price": 249,
+        "price": 239,
         "link": "https://www.amazon.in/s?k=Chemist%20At%20Play%20Gentle%20Exfoliating%20Face%20Wash%20(100%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3720,7 +3720,7 @@
     },
     "chemistatplaybrighteningbodywash236ml": {
         "title": "Chemist At Play Brightening Body Wash (236 ml)",
-        "price": 314,
+        "price": 299,
         "link": "https://www.amazon.in/s?k=Chemist%20At%20Play%20Brightening%20Body%20Wash%20(236%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6194,6 +6194,12 @@
         "title": "Licious Chicken Breast (400 g)",
         "price": 389,
         "link": "https://www.amazon.in/s?k=Licious%20Chicken%20Breast%20(400%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "hsdryfishshrimps80g": {
+        "title": "H. S. Dry Fish Shrimps (80 g)",
+        "price": 159,
+        "link": "https://www.amazon.in/s?k=H.%20S.%20Dry%20Fish%20Shrimps%20(80%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
