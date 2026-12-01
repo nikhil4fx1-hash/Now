@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 116,
+        "price": 188,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6243,5 +6243,11 @@
         "price": 1497,
         "link": "https://www.amazon.in/s?k=Mille%20Yeast%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "amazonbasicsmultipurposestoragedoublezipperbags": {
+        "title": "Amazon Basics Multi Purpose Storage Double Zipper Bags",
+        "price": 143,
+        "link": "https://www.amazon.in/s?k=Amazon%20Basics%20Multi%20Purpose%20Storage%20Double%20Zipper%20Bags&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
