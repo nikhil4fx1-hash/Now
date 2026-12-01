@@ -1104,7 +1104,7 @@
     },
     "freshappleroyalgalaregular": {
         "title": "Fresh Apple Royal Gala - Regular",
-        "price": 96,
+        "price": 95,
         "link": "https://www.amazon.in/s?k=Fresh%20Apple%20Royal%20Gala%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1202,7 +1202,7 @@
         "title": "Fresh Red Delicious Apple - Regular",
         "price": 188,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -5184,7 +5184,7 @@
     },
     "freshcurledamericankale": {
         "title": "Fresh Curled/American Kale",
-        "price": 47,
+        "price": 48,
         "link": "https://www.amazon.in/s?k=Fresh%20Curled%2FAmerican%20Kale&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 46,
+        "price": 17,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": true
     },
