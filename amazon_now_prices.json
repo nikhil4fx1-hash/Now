@@ -1202,7 +1202,7 @@
         "title": "Fresh Red Delicious Apple - Regular",
         "price": 188,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 101,
+        "price": 229,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6248,6 +6248,12 @@
         "title": "Amazon Basics Multi Purpose Storage Double Zipper Bags",
         "price": 143,
         "link": "https://www.amazon.in/s?k=Amazon%20Basics%20Multi%20Purpose%20Storage%20Double%20Zipper%20Bags&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "freshtenderjackfruitwhole": {
+        "title": "Fresh Tender Jackfruit - Whole",
+        "price": 85,
+        "link": "https://www.amazon.in/s?k=Fresh%20Tender%20Jackfruit%20-%20Whole&tag=flashsale069-21",
         "mega_alert_sent": true
     }
 }
