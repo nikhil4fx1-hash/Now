@@ -1038,7 +1038,7 @@
     },
     "freshbabyrobustbanana1kg": {
         "title": "Fresh Baby Robust Banana (1 kg)",
-        "price": 48,
+        "price": 47,
         "link": "https://www.amazon.in/s?k=Fresh%20Baby%20Robust%20Banana%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1152,7 +1152,7 @@
     },
     "freshfig": {
         "title": "Fresh Fig",
-        "price": 75,
+        "price": 48,
         "link": "https://www.amazon.in/s?k=Fresh%20Fig&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1248,7 +1248,7 @@
     },
     "freshdrumstickmoringa250g": {
         "title": "Fresh Drumstick (Moringa) (250 g)",
-        "price": 40,
+        "price": 38,
         "link": "https://www.amazon.in/s?k=Fresh%20Drumstick%20(Moringa)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1782,7 +1782,7 @@
     },
     "yogabarprocleanplantproteinpowder500g": {
         "title": "Yogabar Pro Clean Plant Protein Powder (500 g)",
-        "price": 798,
+        "price": 649,
         "link": "https://www.amazon.in/s?k=Yogabar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3540,7 +3540,7 @@
     },
     "nescafeclassicinstantcoffeepowderjar45g": {
         "title": "Nescafe Classic Instant Coffee Powder Jar (45 g)",
-        "price": 209,
+        "price": 210,
         "link": "https://www.amazon.in/s?k=Nescafe%20Classic%20Instant%20Coffee%20Powder%20Jar%20(45%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6206,6 +6206,12 @@
         "title": "Tata Sampann Easy Cook Ragi Atta (500 g)",
         "price": 75,
         "link": "https://www.amazon.in/s?k=Tata%20Sampann%20Easy%20Cook%20Ragi%20Atta%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "craxperiperiragichips75g": {
+        "title": "Crax Peri Peri Ragi Chips (75 g)",
+        "price": 30,
+        "link": "https://www.amazon.in/s?k=Crax%20Peri%20Peri%20Ragi%20Chips%20(75%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
