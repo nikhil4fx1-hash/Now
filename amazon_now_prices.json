@@ -1014,7 +1014,7 @@
     },
     "freshnaturallygrownlemon100g": {
         "title": "Fresh Naturally Grown Lemon (100 g)",
-        "price": 28,
+        "price": 33,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Lemon%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1848,7 +1848,7 @@
     },
     "brookebondredlabelinstantmasalachaipremix": {
         "title": "Brooke Bond Red Label Instant Masala Chai Premix",
-        "price": 135,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Instant%20Masala%20Chai%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2070,7 +2070,7 @@
     },
     "weikfieldcornstarchcornflour500g": {
         "title": "Weikfield Corn Starch (Cornflour) (500 g)",
-        "price": 84,
+        "price": 85,
         "link": "https://www.amazon.in/s?k=Weikfield%20Corn%20Starch%20(Cornflour)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2964,7 +2964,7 @@
     },
     "morefor": {
         "title": "more for",
-        "price": 137,
+        "price": 264,
         "link": "https://www.amazon.in/s?k=more%20for&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6230,6 +6230,12 @@
         "title": "Zorabian Chicken Breast Boneless (400 g)",
         "price": 290,
         "link": "https://www.amazon.in/s?k=Zorabian%20Chicken%20Breast%20Boneless%20(400%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "21items": {
+        "title": "21 items",
+        "price": 635,
+        "link": "https://www.amazon.in/s?k=21%20items&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
