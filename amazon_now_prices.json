@@ -2796,7 +2796,7 @@
     },
     "durexextratimecondomsformen": {
         "title": "Durex Extra Time Condoms for Men",
-        "price": 626,
+        "price": 835,
         "link": "https://www.amazon.in/s?k=Durex%20Extra%20Time%20Condoms%20for%20Men&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5772,7 +5772,7 @@
     },
     "isopureproteinpowderdrinkmix2kg": {
         "title": "Isopure Protein Powder Drink Mix (2 kg)",
-        "price": 14769,
+        "price": 14768,
         "link": "https://www.amazon.in/s?k=Isopure%20Protein%20Powder%20Drink%20Mix%20(2%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6255,5 +6255,11 @@
         "price": 85,
         "link": "https://www.amazon.in/s?k=Fresh%20Tender%20Jackfruit%20-%20Whole&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "zorabianchickenmince400g": {
+        "title": "Zorabian Chicken Mince (400 g)",
+        "price": 270,
+        "link": "https://www.amazon.in/s?k=Zorabian%20Chicken%20Mince%20(400%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
