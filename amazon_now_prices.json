@@ -2670,7 +2670,7 @@
     },
     "daburredayurvedicgeltoothpaste300g": {
         "title": "Dabur Red Ayurvedic Gel Toothpaste (300 g)",
-        "price": 132,
+        "price": 125,
         "link": "https://www.amazon.in/s?k=Dabur%20Red%20Ayurvedic%20Gel%20Toothpaste%20(300%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6218,6 +6218,12 @@
         "title": "Pluckk Fresh Premium Dragon Fruit",
         "price": 127,
         "link": "https://www.amazon.in/s?k=Pluckk%20Fresh%20Premium%20Dragon%20Fruit&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshgreenapple": {
+        "title": "Fresh Green Apple",
+        "price": 138,
+        "link": "https://www.amazon.in/s?k=Fresh%20Green%20Apple&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
