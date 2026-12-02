@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 107,
+        "price": 227,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5994,7 +5994,7 @@
     },
     "unclechippsspicytreat80g": {
         "title": "Uncle Chipps Spicy Treat (80 g)",
-        "price": 33,
+        "price": 34,
         "link": "https://www.amazon.in/s?k=Uncle%20Chipps%20Spicy%20Treat%20(80%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6308,6 +6308,12 @@
         "title": "Epigamia Mixed Berries Greek Yogurt (85 g)",
         "price": 61,
         "link": "https://www.amazon.in/s?k=Epigamia%20Mixed%20Berries%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "surfexcelmaticliquiddetergentfrontload3kg": {
+        "title": "Surf Excel Matic Liquid Detergent Front Load (3 kg)",
+        "price": 446,
+        "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(3%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
