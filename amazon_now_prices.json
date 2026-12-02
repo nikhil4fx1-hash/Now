@@ -1092,7 +1092,7 @@
     },
     "freshshimlaapple": {
         "title": "Fresh Shimla Apple",
-        "price": 72,
+        "price": 78,
         "link": "https://www.amazon.in/s?k=Fresh%20Shimla%20Apple&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1158,13 +1158,13 @@
     },
     "freshdragonfruitredfleshindian1pc": {
         "title": "Fresh Dragon Fruit Red Flesh - Indian (1 Pc)",
-        "price": 105,
+        "price": 68,
         "link": "https://www.amazon.in/s?k=Fresh%20Dragon%20Fruit%20Red%20Flesh%20-%20Indian%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "freshpremiumdragonfruitwhite": {
         "title": "Fresh Premium Dragon Fruit White",
-        "price": 104,
+        "price": 109,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Dragon%20Fruit%20White&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6096,9 +6096,9 @@
     },
     "freshstrawberry160g": {
         "title": "Fresh Strawberry (160 g)",
-        "price": 125,
+        "price": 78,
         "link": "https://www.amazon.in/s?k=Fresh%20Strawberry%20(160%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "borngoodindustrialgradenaturalfabricconditioner5000ml": {
         "title": "Born Good Industrial Grade Natural Fabric Conditioner (5000 ml)",
@@ -6314,6 +6314,12 @@
         "title": "Surf Excel Matic Liquid Detergent Front Load (3 kg)",
         "price": 446,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(3%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshrawjackfruit250g": {
+        "title": "Fresh Raw Jackfruit (250 g)",
+        "price": 87,
+        "link": "https://www.amazon.in/s?k=Fresh%20Raw%20Jackfruit%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
