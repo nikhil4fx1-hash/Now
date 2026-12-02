@@ -1116,7 +1116,7 @@
     },
     "freshnagpurorange1kg": {
         "title": "Fresh Nagpur Orange (1 kg)",
-        "price": 86,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=Fresh%20Nagpur%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1202,7 +1202,7 @@
         "title": "Fresh Red Delicious Apple - Regular",
         "price": 188,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -1374,9 +1374,9 @@
     },
     "freshmethifenugreekleaveswithoutrootscleaned250g": {
         "title": "Fresh Methi/Fenugreek Leaves - Without Roots (Cleaned) (250 g)",
-        "price": 26,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Fresh%20Methi%2FFenugreek%20Leaves%20-%20Without%20Roots%20(Cleaned)%20(250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshnaturallygrowncabbage1pc": {
         "title": "Fresh Naturally Grown Cabbage (1 Pc)",
@@ -1698,7 +1698,7 @@
     },
     "superyouprofermentedyeastprotein1kg": {
         "title": "Superyou Pro Fermented Yeast Protein (1 kg)",
-        "price": 2249,
+        "price": 2199,
         "link": "https://www.amazon.in/s?k=Superyou%20Pro%20Fermented%20Yeast%20Protein%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
