@@ -354,7 +354,7 @@
     },
     "pearspuregentlebathingbar5x125g": {
         "title": "Pears Pure & Gentle Bathing Bar (5 x 125 g)",
-        "price": 264,
+        "price": 237,
         "link": "https://www.amazon.in/s?k=Pears%20Pure%20%26%20Gentle%20Bathing%20Bar%20(5%20x%20125%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1200,9 +1200,9 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 188,
+        "price": 116,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 29,
+        "price": 25,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6284,6 +6284,12 @@
         "title": "TWF Bread Flour T55 (1 kg)",
         "price": 159,
         "link": "https://www.amazon.in/s?k=TWF%20Bread%20Flour%20T55%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "liptonhoneylemongreentea": {
+        "title": "Lipton Honey & Lemon Green Tea",
+        "price": 277,
+        "link": "https://www.amazon.in/s?k=Lipton%20Honey%20%26%20Lemon%20Green%20Tea&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
