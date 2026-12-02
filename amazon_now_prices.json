@@ -1254,7 +1254,7 @@
     },
     "freshgreenpeas250g": {
         "title": "Fresh Green Peas (250 g)",
-        "price": 25,
+        "price": 26,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Peas%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1332,7 +1332,7 @@
     },
     "freshwhitecucumber500g": {
         "title": "Fresh White Cucumber (500 g)",
-        "price": 31,
+        "price": 30,
         "link": "https://www.amazon.in/s?k=Fresh%20White%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4158,7 +4158,7 @@
     },
     "surfexcelmaticliquiddetergenttopload3kg": {
         "title": "Surf Excel Matic Liquid Detergent Top Load (3 kg)",
-        "price": 419,
+        "price": 430,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Top%20Load%20(3%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6272,6 +6272,12 @@
         "title": "Okamoto 0.03 Real Fit Condom",
         "price": 183,
         "link": "https://www.amazon.in/s?k=Okamoto%200.03%20Real%20Fit%20Condom&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestocherryblossomfabricconditioner1l": {
+        "title": "Presto! Cherry Blossom Fabric Conditioner (1 L)",
+        "price": 245,
+        "link": "https://www.amazon.in/s?k=Presto!%20Cherry%20Blossom%20Fabric%20Conditioner%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
