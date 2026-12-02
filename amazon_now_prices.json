@@ -1104,7 +1104,7 @@
     },
     "freshappleroyalgalaregular": {
         "title": "Fresh Apple Royal Gala - Regular",
-        "price": 95,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=Fresh%20Apple%20Royal%20Gala%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1152,7 +1152,7 @@
     },
     "freshfig": {
         "title": "Fresh Fig",
-        "price": 48,
+        "price": 75,
         "link": "https://www.amazon.in/s?k=Fresh%20Fig&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2952,7 +2952,7 @@
     },
     "durexintenseviberingcondom1pc": {
         "title": "Durex Intense Vibe Ring Condom (1 Pc)",
-        "price": 487,
+        "price": 749,
         "link": "https://www.amazon.in/s?k=Durex%20Intense%20Vibe%20Ring%20Condom%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6278,6 +6278,12 @@
         "title": "Presto! Cherry Blossom Fabric Conditioner (1 L)",
         "price": 245,
         "link": "https://www.amazon.in/s?k=Presto!%20Cherry%20Blossom%20Fabric%20Conditioner%20(1%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "twfbreadflourt551kg": {
+        "title": "TWF Bread Flour T55 (1 kg)",
+        "price": 159,
+        "link": "https://www.amazon.in/s?k=TWF%20Bread%20Flour%20T55%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
