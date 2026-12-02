@@ -774,7 +774,7 @@
     },
     "gokulsaatvikpasteurisedcowmilk1l": {
         "title": "Gokul Saatvik Pasteurised Cow Milk (1 L)",
-        "price": 60,
+        "price": 64,
         "link": "https://www.amazon.in/s?k=Gokul%20Saatvik%20Pasteurised%20Cow%20Milk%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1008,7 +1008,7 @@
     },
     "freshrobustabanana500g": {
         "title": "Fresh Robusta Banana (500 g)",
-        "price": 24,
+        "price": 26,
         "link": "https://www.amazon.in/s?k=Fresh%20Robusta%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1284,7 +1284,7 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 15,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1320,7 +1320,7 @@
     },
     "freshbhindiladyfinger250g": {
         "title": "Fresh Bhindi (Lady Finger) (250 g)",
-        "price": 19,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Bhindi%20(Lady%20Finger)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1374,7 +1374,7 @@
     },
     "freshmethifenugreekleaveswithoutrootscleaned250g": {
         "title": "Fresh Methi/Fenugreek Leaves - Without Roots (Cleaned) (250 g)",
-        "price": 22,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Methi%2FFenugreek%20Leaves%20-%20Without%20Roots%20(Cleaned)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1710,7 +1710,7 @@
     },
     "thewholetruthrawwheyproteinconcentrate1kg": {
         "title": "The Whole Truth Raw Whey Protein Concentrate (1 kg)",
-        "price": 4499,
+        "price": 3428,
         "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Raw%20Whey%20Protein%20Concentrate%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 25,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6266,6 +6266,12 @@
         "title": "MANforce Cocktail Condoms Combo Pack",
         "price": 156,
         "link": "https://www.amazon.in/s?k=MANforce%20Cocktail%20Condoms%20Combo%20Pack&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "okamoto003realfitcondom": {
+        "title": "Okamoto 0.03 Real Fit Condom",
+        "price": 183,
+        "link": "https://www.amazon.in/s?k=Okamoto%200.03%20Real%20Fit%20Condom&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
