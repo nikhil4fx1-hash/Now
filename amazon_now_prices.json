@@ -1158,7 +1158,7 @@
     },
     "freshdragonfruitredfleshindian1pc": {
         "title": "Fresh Dragon Fruit Red Flesh - Indian (1 Pc)",
-        "price": 68,
+        "price": 105,
         "link": "https://www.amazon.in/s?k=Fresh%20Dragon%20Fruit%20Red%20Flesh%20-%20Indian%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1176,7 +1176,7 @@
     },
     "freshkiwigreen3pcs": {
         "title": "Fresh Kiwi - Green (3 Pcs)",
-        "price": 101,
+        "price": 108,
         "link": "https://www.amazon.in/s?k=Fresh%20Kiwi%20-%20Green%20(3%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3624,7 +3624,7 @@
     },
     "epigamianaturalgreekyogurt85g": {
         "title": "Epigamia Natural Greek Yogurt (85 g)",
-        "price": 49,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6326,6 +6326,12 @@
         "title": "Attro Happy Mug With Lid, Blue, 300 Ml (1 Pc)",
         "price": 179,
         "link": "https://www.amazon.in/s?k=Attro%20Happy%20Mug%20With%20Lid%2C%20Blue%2C%20300%20Ml%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "godrejcinthollimefoambodywash200ml": {
+        "title": "Godrej Cinthol Lime Foam Body Wash (200 ml)",
+        "price": 98,
+        "link": "https://www.amazon.in/s?k=Godrej%20Cinthol%20Lime%20Foam%20Body%20Wash%20(200%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
