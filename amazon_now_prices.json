@@ -1134,7 +1134,7 @@
     },
     "freshavocadomediumregular": {
         "title": "Fresh Avocado (Medium) - Regular",
-        "price": 92,
+        "price": 89,
         "link": "https://www.amazon.in/s?k=Fresh%20Avocado%20(Medium)%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1260,7 +1260,7 @@
     },
     "freshootycarrot250g": {
         "title": "Fresh Ooty Carrot (250 g)",
-        "price": 19,
+        "price": 17,
         "link": "https://www.amazon.in/s?k=Fresh%20Ooty%20Carrot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1992,7 +1992,7 @@
     },
     "bruinstantcoffee200g": {
         "title": "Bru Instant Coffee (200 g)",
-        "price": 373,
+        "price": 362,
         "link": "https://www.amazon.in/s?k=Bru%20Instant%20Coffee%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2622,7 +2622,7 @@
     },
     "colgatetotalactivepreventiontoothpaste": {
         "title": "Colgate Total Active Prevention Toothpaste",
-        "price": 235,
+        "price": 234,
         "link": "https://www.amazon.in/s?k=Colgate%20Total%20Active%20Prevention%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 29,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2988,7 +2988,7 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 36,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3036,7 +3036,7 @@
     },
     "freshbeetroot250g": {
         "title": "Fresh Beetroot (250 g)",
-        "price": 12,
+        "price": 11,
         "link": "https://www.amazon.in/s?k=Fresh%20Beetroot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3264,7 +3264,7 @@
     },
     "chemistatplaygentleexfoliatingfacewash100ml": {
         "title": "Chemist At Play Gentle Exfoliating Face Wash (100 ml)",
-        "price": 239,
+        "price": 299,
         "link": "https://www.amazon.in/s?k=Chemist%20At%20Play%20Gentle%20Exfoliating%20Face%20Wash%20(100%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3720,7 +3720,7 @@
     },
     "chemistatplaybrighteningbodywash236ml": {
         "title": "Chemist At Play Brightening Body Wash (236 ml)",
-        "price": 299,
+        "price": 301,
         "link": "https://www.amazon.in/s?k=Chemist%20At%20Play%20Brightening%20Body%20Wash%20(236%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3876,7 +3876,7 @@
     },
     "arielperfectwashdetergentpowder1kg": {
         "title": "Ariel Perfect Wash Detergent Powder (1 kg)",
-        "price": 180,
+        "price": 149,
         "link": "https://www.amazon.in/s?k=Ariel%20Perfect%20Wash%20Detergent%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4134,7 +4134,7 @@
     },
     "freshenglishcucumber500g": {
         "title": "Fresh English Cucumber (500 g)",
-        "price": 31,
+        "price": 30,
         "link": "https://www.amazon.in/s?k=Fresh%20English%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6368,6 +6368,12 @@
         "title": "Himalaya Hydrating Aloe Vera Face Wash (100 ml)",
         "price": 133,
         "link": "https://www.amazon.in/s?k=Himalaya%20Hydrating%20Aloe%20Vera%20Face%20Wash%20(100%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "durexextrathinbubblegumflavouredcondoms": {
+        "title": "Durex Extra Thin Bubblegum Flavoured Condoms",
+        "price": 192,
+        "link": "https://www.amazon.in/s?k=Durex%20Extra%20Thin%20Bubblegum%20Flavoured%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
