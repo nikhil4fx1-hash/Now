@@ -229,9 +229,9 @@
     },
     "superyoumultigrainproteinchips40g": {
         "title": "Superyou Multigrain Protein Chips (40 g)",
-        "price": 36,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Superyou%20Multigrain%20Protein%20Chips%20(40%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "ritebitemaxproteincheesejalapenochips32g": {
         "title": "RiteBite Max Protein Cheese & Jalapeno Chips (32 g)",
@@ -1236,7 +1236,7 @@
     },
     "freshpremiumroyalgalaapple": {
         "title": "Fresh Premium Royal Gala Apple",
-        "price": 119,
+        "price": 121,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Royal%20Gala%20Apple&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2016,7 +2016,7 @@
     },
     "sleepyowlfrenchvanillainstantcoffeesachets": {
         "title": "Sleepy Owl French Vanilla Instant Coffee Sachets",
-        "price": 89,
+        "price": 79,
         "link": "https://www.amazon.in/s?k=Sleepy%20Owl%20French%20Vanilla%20Instant%20Coffee%20Sachets&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2454,9 +2454,9 @@
     },
     "amazonbasicsmultipurposestoragesliderbags": {
         "title": "Amazon Basics Multi Purpose Storage Slider Bags",
-        "price": 455,
+        "price": 389,
         "link": "https://www.amazon.in/s?k=Amazon%20Basics%20Multi%20Purpose%20Storage%20Slider%20Bags&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "sitovitransparentglassjarwithblacklid": {
         "title": "Sitovi Transparent Glass Jar With Black Lid",
@@ -5802,9 +5802,9 @@
     },
     "ritebitemaxproteingochujangkoreanchips30g": {
         "title": "RiteBite Max Protein Gochujang Korean Chips (30 g)",
-        "price": 19,
+        "price": 8.6,
         "link": "https://www.amazon.in/s?k=RiteBite%20Max%20Protein%20Gochujang%20Korean%20Chips%20(30%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshnivapremiumbittergourd250g": {
         "title": "FreshNiva Premium Bitter Gourd (250 g)",
@@ -5844,7 +5844,7 @@
     },
     "aristolockfreshstoragecontainer5l5l": {
         "title": "Aristo Lock & Fresh Storage Container (5L) (5 L)",
-        "price": 309,
+        "price": 209,
         "link": "https://www.amazon.in/s?k=Aristo%20Lock%20%26%20Fresh%20Storage%20Container%20(5L)%20(5%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6332,6 +6332,12 @@
         "title": "Godrej Cinthol Lime Foam Body Wash (200 ml)",
         "price": 98,
         "link": "https://www.amazon.in/s?k=Godrej%20Cinthol%20Lime%20Foam%20Body%20Wash%20(200%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "asitisatomwheyproteinwithenzymeblend1kg": {
+        "title": "Asitis Atom Whey Protein With Enzyme Blend (1 kg)",
+        "price": 3299,
+        "link": "https://www.amazon.in/s?k=Asitis%20Atom%20Whey%20Protein%20With%20Enzyme%20Blend%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
