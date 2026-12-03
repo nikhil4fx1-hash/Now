@@ -223,7 +223,7 @@
     },
     "thebakersdozenmultigrain10gproteinchips45g": {
         "title": "The Baker's Dozen Multigrain 10g Protein Chips (45 g)",
-        "price": 36,
+        "price": 32,
         "link": "https://www.amazon.in/s?k=The%20Baker's%20Dozen%20Multigrain%2010g%20Protein%20Chips%20(45%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6362,6 +6362,12 @@
         "title": "Yogabar Fermented Yeast Protein Powder (38 g)",
         "price": 99,
         "link": "https://www.amazon.in/s?k=Yogabar%20Fermented%20Yeast%20Protein%20Powder%20(38%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "himalayahydratingaloeverafacewash100ml": {
+        "title": "Himalaya Hydrating Aloe Vera Face Wash (100 ml)",
+        "price": 133,
+        "link": "https://www.amazon.in/s?k=Himalaya%20Hydrating%20Aloe%20Vera%20Face%20Wash%20(100%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
