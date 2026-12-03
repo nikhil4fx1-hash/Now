@@ -312,7 +312,7 @@
     },
     "cetaphilcleansingmoisturizingsyndetbar": {
         "title": "Cetaphil Cleansing Moisturizing Syndet Bar",
-        "price": 712,
+        "price": 729,
         "link": "https://www.amazon.in/s?k=Cetaphil%20Cleansing%20Moisturizing%20Syndet%20Bar&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -342,7 +342,7 @@
     },
     "pearspuregentleoriginalbodywash750ml": {
         "title": "Pears Pure & Gentle Original Body Wash (750 ml)",
-        "price": 312,
+        "price": 307,
         "link": "https://www.amazon.in/s?k=Pears%20Pure%20%26%20Gentle%20Original%20Body%20Wash%20(750%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1350,9 +1350,9 @@
     },
     "freshwhiteradish500g": {
         "title": "Fresh White Radish (500 g)",
-        "price": 37,
+        "price": 36,
         "link": "https://www.amazon.in/s?k=Fresh%20White%20Radish%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshbittergourd250g": {
         "title": "Fresh Bitter Gourd (250 g)",
@@ -1386,7 +1386,7 @@
     },
     "freshdrumstickmoringaleaves100g": {
         "title": "Fresh Drumstick (Moringa) Leaves (100 g)",
-        "price": 34,
+        "price": 35,
         "link": "https://www.amazon.in/s?k=Fresh%20Drumstick%20(Moringa)%20Leaves%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3822,7 +3822,7 @@
     },
     "freshwatermelonkiran1pc": {
         "title": "Fresh Water Melon - Kiran (1 Pc)",
-        "price": 94,
+        "price": 107,
         "link": "https://www.amazon.in/s?k=Fresh%20Water%20Melon%20-%20Kiran%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5280,7 +5280,7 @@
     },
     "durexextrathinintensechocolatecondom": {
         "title": "Durex Extra Thin Intense Chocolate Condom",
-        "price": 181,
+        "price": 186,
         "link": "https://www.amazon.in/s?k=Durex%20Extra%20Thin%20Intense%20Chocolate%20Condom&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6356,6 +6356,12 @@
         "title": "Tata Tea Premium (Black tea) (1 kg)",
         "price": 547,
         "link": "https://www.amazon.in/s?k=Tata%20Tea%20Premium%20(Black%20tea)%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yogabarfermentedyeastproteinpowder38g": {
+        "title": "Yogabar Fermented Yeast Protein Powder (38 g)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Fermented%20Yeast%20Protein%20Powder%20(38%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
