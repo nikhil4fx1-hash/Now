@@ -1818,7 +1818,7 @@
     },
     "tatateapremiumblacktea15kg": {
         "title": "Tata Tea Premium (Black tea) (1.5 kg)",
-        "price": 588,
+        "price": 547,
         "link": "https://www.amazon.in/s?k=Tata%20Tea%20Premium%20(Black%20tea)%20(1.5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6339,5 +6339,11 @@
         "price": 3299,
         "link": "https://www.amazon.in/s?k=Asitis%20Atom%20Whey%20Protein%20With%20Enzyme%20Blend%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "beastlifeanabolicmassgainer1kg": {
+        "title": "Beastlife Anabolic Mass Gainer (1 kg)",
+        "price": 999,
+        "link": "https://www.amazon.in/s?k=Beastlife%20Anabolic%20Mass%20Gainer%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
