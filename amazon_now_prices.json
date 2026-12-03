@@ -1050,7 +1050,7 @@
     },
     "freshyelakkibanana500g": {
         "title": "Fresh Yelakki Banana (500 g)",
-        "price": 54,
+        "price": 50,
         "link": "https://www.amazon.in/s?k=Fresh%20Yelakki%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1620,7 +1620,7 @@
     },
     "gillettemach33bladedrazor1unit": {
         "title": "Gillette Mach3 3-Bladed Razor (1 Unit)",
-        "price": 234,
+        "price": 233,
         "link": "https://www.amazon.in/s?k=Gillette%20Mach3%203-Bladed%20Razor%20(1%20Unit)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2706,7 +2706,7 @@
     },
     "manforcextrapassionultrathincondoms": {
         "title": "Manforce Xtra Passion Ultra Thin Condoms",
-        "price": 111,
+        "price": 128,
         "link": "https://www.amazon.in/s?k=Manforce%20Xtra%20Passion%20Ultra%20Thin%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2742,7 +2742,7 @@
     },
     "durexextratimecondoms": {
         "title": "Durex Extra Time Condoms",
-        "price": 301,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Durex%20Extra%20Time%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,9 +5262,9 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 33,
+        "price": 15,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshorganicstrawberry180g": {
         "title": "Fresh Organic Strawberry (180 g)",
