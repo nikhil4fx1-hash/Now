@@ -3624,7 +3624,7 @@
     },
     "epigamianaturalgreekyogurt85g": {
         "title": "Epigamia Natural Greek Yogurt (85 g)",
-        "price": 52,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6350,6 +6350,12 @@
         "title": "Lavazza Gusto Crema Roasted Coffee Beans (1 kg)",
         "price": 1318,
         "link": "https://www.amazon.in/s?k=Lavazza%20Gusto%20Crema%20Roasted%20Coffee%20Beans%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatateapremiumblacktea1kg": {
+        "title": "Tata Tea Premium (Black tea) (1 kg)",
+        "price": 547,
+        "link": "https://www.amazon.in/s?k=Tata%20Tea%20Premium%20(Black%20tea)%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
