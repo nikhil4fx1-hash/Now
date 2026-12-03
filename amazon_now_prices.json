@@ -1200,9 +1200,9 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 188,
+        "price": 116,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -3078,7 +3078,7 @@
     },
     "epigamiaalphonsomangogreekyogurt85g": {
         "title": "Epigamia Alphonso Mango Greek Yogurt (85 g)",
-        "price": 55,
+        "price": 60,
         "link": "https://www.amazon.in/s?k=Epigamia%20Alphonso%20Mango%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
