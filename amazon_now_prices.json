@@ -1272,9 +1272,9 @@
     },
     "freshgreencapsicum250g": {
         "title": "Fresh Green Capsicum (250 g)",
-        "price": 25,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshmushroom180200g": {
         "title": "Fresh Mushroom (180-200 g)",
@@ -1284,9 +1284,9 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 20,
+        "price": 14,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshnaturallygrowncauliflower": {
         "title": "Fresh Naturally Grown Cauliflower",
@@ -1320,7 +1320,7 @@
     },
     "freshbhindiladyfinger250g": {
         "title": "Fresh Bhindi (Lady Finger) (250 g)",
-        "price": 20,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Bhindi%20(Lady%20Finger)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
