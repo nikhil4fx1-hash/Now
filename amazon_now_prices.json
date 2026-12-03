@@ -486,7 +486,7 @@
     },
     "koparomagicfoamcleanerspray460ml": {
         "title": "Koparo Magic Foam Cleaner Spray (460 ml)",
-        "price": 219,
+        "price": 199,
         "link": "https://www.amazon.in/s?k=Koparo%20Magic%20Foam%20Cleaner%20Spray%20(460%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -612,7 +612,7 @@
     },
     "ifbessentialsfluffmaticliquiddetergentrefillpack2l": {
         "title": "IFB Essentials Fluff Matic Liquid Detergent Refill Pack (2 L)",
-        "price": 612,
+        "price": 611,
         "link": "https://www.amazon.in/s?k=IFB%20Essentials%20Fluff%20Matic%20Liquid%20Detergent%20Refill%20Pack%20(2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1116,7 +1116,7 @@
     },
     "freshnagpurorange1kg": {
         "title": "Fresh Nagpur Orange (1 kg)",
-        "price": 88,
+        "price": 90,
         "link": "https://www.amazon.in/s?k=Fresh%20Nagpur%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6345,5 +6345,11 @@
         "price": 999,
         "link": "https://www.amazon.in/s?k=Beastlife%20Anabolic%20Mass%20Gainer%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "lavazzagustocremaroastedcoffeebeans1kg": {
+        "title": "Lavazza Gusto Crema Roasted Coffee Beans (1 kg)",
+        "price": 1318,
+        "link": "https://www.amazon.in/s?k=Lavazza%20Gusto%20Crema%20Roasted%20Coffee%20Beans%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
