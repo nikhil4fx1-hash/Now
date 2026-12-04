@@ -2292,7 +2292,7 @@
     },
     "itcmasterchefmediumprawns200g": {
         "title": "ITC Master Chef Medium Prawns (200 g)",
-        "price": 210,
+        "price": 207,
         "link": "https://www.amazon.in/s?k=ITC%20Master%20Chef%20Medium%20Prawns%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6416,6 +6416,12 @@
         "title": "Brooke Bond Red Label Natural Care Tea (500 g)",
         "price": 306,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Natural%20Care%20Tea%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tetleyoriginalteaassamtea": {
+        "title": "Tetley Original Tea - Assam Tea",
+        "price": 211,
+        "link": "https://www.amazon.in/s?k=Tetley%20Original%20Tea%20-%20Assam%20Tea&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
