@@ -1020,7 +1020,7 @@
     },
     "freshpapayamedium1pc700g": {
         "title": "Fresh Papaya Medium (1 Pc, 700 g)",
-        "price": 56,
+        "price": 58,
         "link": "https://www.amazon.in/s?k=Fresh%20Papaya%20Medium%20(1%20Pc%2C%20700%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1056,13 +1056,13 @@
     },
     "freshnagpurbabyorange1kg": {
         "title": "Fresh Nagpur Baby Orange (1 kg)",
-        "price": 58,
+        "price": 62,
         "link": "https://www.amazon.in/s?k=Fresh%20Nagpur%20Baby%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "freshsmallpapaya500g": {
         "title": "Fresh Small Papaya (500 g)",
-        "price": 65,
+        "price": 63,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Papaya%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 222,
+        "price": 104,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6398,6 +6398,12 @@
         "title": "Lets Shave Pro 6+ Razor Set",
         "price": 284,
         "link": "https://www.amazon.in/s?k=Lets%20Shave%20Pro%206%2B%20Razor%20Set&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "vedakacornstarch500g": {
+        "title": "Vedaka Corn Starch (500 g)",
+        "price": 79,
+        "link": "https://www.amazon.in/s?k=Vedaka%20Corn%20Starch%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
