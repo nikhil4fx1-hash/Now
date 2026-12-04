@@ -1842,13 +1842,13 @@
     },
     "waghbakripremiumleaftea250g": {
         "title": "Wagh Bakri Premium Leaf Tea (250 g)",
-        "price": 150,
+        "price": 153,
         "link": "https://www.amazon.in/s?k=Wagh%20Bakri%20Premium%20Leaf%20Tea%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "brookebondredlabelinstantmasalachaipremix": {
         "title": "Brooke Bond Red Label Instant Masala Chai Premix",
-        "price": 92,
+        "price": 93,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Instant%20Masala%20Chai%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6410,6 +6410,12 @@
         "title": "Colgate Total Advanced Health Toothpaste (80 g)",
         "price": 79,
         "link": "https://www.amazon.in/s?k=Colgate%20Total%20Advanced%20Health%20Toothpaste%20(80%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "brookebondredlabelnaturalcaretea500g": {
+        "title": "Brooke Bond Red Label Natural Care Tea (500 g)",
+        "price": 306,
+        "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Natural%20Care%20Tea%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
