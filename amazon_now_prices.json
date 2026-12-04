@@ -1242,7 +1242,7 @@
     },
     "freshbeetrootdeal200250g": {
         "title": "Fresh Beet Root - Deal (200-250 g)",
-        "price": 7,
+        "price": 8,
         "link": "https://www.amazon.in/s?k=Fresh%20Beet%20Root%20-%20Deal%20(200-250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3834,9 +3834,9 @@
     },
     "freshpomegranate4pcs": {
         "title": "Fresh Pomegranate (4 Pcs)",
-        "price": 182,
+        "price": 176,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(4%20Pcs)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "surfexceleasywashdetergentpowder5kg": {
         "title": "Surf Excel Easy Wash Detergent Powder (5 kg)",
