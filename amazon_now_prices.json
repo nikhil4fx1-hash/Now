@@ -6054,7 +6054,7 @@
     },
     "amulmastidahipouch500g": {
         "title": "Amul Masti Dahi Pouch (500 g)",
-        "price": 35,
+        "price": 45,
         "link": "https://www.amazon.in/s?k=Amul%20Masti%20Dahi%20Pouch%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6428,6 +6428,12 @@
         "title": "Too Yumm! Smoking Hot Bhoot Chips (79 g)",
         "price": 44,
         "link": "https://www.amazon.in/s?k=Too%20Yumm!%20Smoking%20Hot%20Bhoot%20Chips%20(79%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "motherdairypasteurisedfullcreammilk500ml": {
+        "title": "Mother Dairy Pasteurised Full Cream Milk (500 ml)",
+        "price": 38,
+        "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Pasteurised%20Full%20Cream%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
