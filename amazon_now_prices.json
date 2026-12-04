@@ -1134,7 +1134,7 @@
     },
     "freshavocadomediumregular": {
         "title": "Fresh Avocado (Medium) - Regular",
-        "price": 92,
+        "price": 89,
         "link": "https://www.amazon.in/s?k=Fresh%20Avocado%20(Medium)%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1272,9 +1272,9 @@
     },
     "freshgreencapsicum250g": {
         "title": "Fresh Green Capsicum (250 g)",
-        "price": 24,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshmushroom180200g": {
         "title": "Fresh Mushroom (180-200 g)",
@@ -1320,7 +1320,7 @@
     },
     "freshbhindiladyfinger250g": {
         "title": "Fresh Bhindi (Lady Finger) (250 g)",
-        "price": 19,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Bhindi%20(Lady%20Finger)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1374,7 +1374,7 @@
     },
     "freshmethifenugreekleaveswithoutrootscleaned250g": {
         "title": "Fresh Methi/Fenugreek Leaves - Without Roots (Cleaned) (250 g)",
-        "price": 26,
+        "price": 21,
         "link": "https://www.amazon.in/s?k=Fresh%20Methi%2FFenugreek%20Leaves%20-%20Without%20Roots%20(Cleaned)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2862,7 +2862,7 @@
     },
     "nescafeclassicinstantcoffeepowderjar24g": {
         "title": "Nescafe Classic Instant Coffee Powder Jar (24 g)",
-        "price": 124,
+        "price": 120,
         "link": "https://www.amazon.in/s?k=Nescafe%20Classic%20Instant%20Coffee%20Powder%20Jar%20(24%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 29,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2988,9 +2988,9 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 31,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "appyfizzappledrink1l": {
         "title": "Appy Fizz Apple Drink (1 L)",
@@ -3624,7 +3624,7 @@
     },
     "epigamianaturalgreekyogurt85g": {
         "title": "Epigamia Natural Greek Yogurt (85 g)",
-        "price": 49,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,9 +5262,9 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 43,
+        "price": 33,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshorganicstrawberry180g": {
         "title": "Fresh Organic Strawberry (180 g)",
@@ -6404,6 +6404,12 @@
         "title": "Vedaka Corn Starch (500 g)",
         "price": 77,
         "link": "https://www.amazon.in/s?k=Vedaka%20Corn%20Starch%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "colgatetotaladvancedhealthtoothpaste80g": {
+        "title": "Colgate Total Advanced Health Toothpaste (80 g)",
+        "price": 79,
+        "link": "https://www.amazon.in/s?k=Colgate%20Total%20Advanced%20Health%20Toothpaste%20(80%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
