@@ -2070,7 +2070,7 @@
     },
     "weikfieldcornstarchcornflour500g": {
         "title": "Weikfield Corn Starch (Cornflour) (500 g)",
-        "price": 81,
+        "price": 85,
         "link": "https://www.amazon.in/s?k=Weikfield%20Corn%20Starch%20(Cornflour)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2094,7 +2094,7 @@
     },
     "weikfieldcornstarchcornflour100g": {
         "title": "Weikfield Corn Starch (Cornflour) (100 g)",
-        "price": 32,
+        "price": 33,
         "link": "https://www.amazon.in/s?k=Weikfield%20Corn%20Starch%20(Cornflour)%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2118,7 +2118,7 @@
     },
     "fortunechakkifreshatta5kg": {
         "title": "Fortune Chakki Fresh Atta (5 kg)",
-        "price": 224,
+        "price": 221,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2544,7 +2544,7 @@
     },
     "ganeshhappytimestylishcoffeemug": {
         "title": "Ganesh Happy Time Stylish Coffee Mug",
-        "price": 234,
+        "price": 163,
         "link": "https://www.amazon.in/s?k=Ganesh%20Happy%20Time%20Stylish%20Coffee%20Mug&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5322,7 +5322,7 @@
     },
     "comfortmorningfreshfabricconditioner860ml": {
         "title": "Comfort Morning Fresh Fabric Conditioner (860 ml)",
-        "price": 191,
+        "price": 199,
         "link": "https://www.amazon.in/s?k=Comfort%20Morning%20Fresh%20Fabric%20Conditioner%20(860%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6477,5 +6477,11 @@
         "price": 272,
         "link": "https://www.amazon.in/s?k=Fresh%20Organic%20Pomegranate&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "bevzillaassortedcoffeesachets": {
+        "title": "Bevzilla Assorted Coffee Sachets",
+        "price": 274,
+        "link": "https://www.amazon.in/s?k=Bevzilla%20Assorted%20Coffee%20Sachets&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
