@@ -4398,9 +4398,9 @@
     },
     "freshvalenciaorangeregular": {
         "title": "Fresh Valencia Orange - Regular",
-        "price": 147,
+        "price": 125,
         "link": "https://www.amazon.in/s?k=Fresh%20Valencia%20Orange%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshnaturallygrownkiranwatermelon1pc": {
         "title": "Fresh Naturally Grown Kiran Watermelon (1 Pc)",
@@ -6470,6 +6470,12 @@
         "title": "Schweppes Original Soda Water (300 ml)",
         "price": 55,
         "link": "https://www.amazon.in/s?k=Schweppes%20Original%20Soda%20Water%20(300%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshorganicpomegranate": {
+        "title": "Fresh Organic Pomegranate",
+        "price": 272,
+        "link": "https://www.amazon.in/s?k=Fresh%20Organic%20Pomegranate&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
