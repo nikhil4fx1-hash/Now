@@ -1200,9 +1200,9 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 188,
+        "price": 116,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
@@ -1776,9 +1776,9 @@
     },
     "gncproperformanceweightgainer3kg": {
         "title": "GNC Pro Performance Weight Gainer (3 Kg)",
-        "price": 2099,
+        "price": 2000,
         "link": "https://www.amazon.in/s?k=GNC%20Pro%20Performance%20Weight%20Gainer%20(3%20Kg)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "yogabarprocleanplantproteinpowder500g": {
         "title": "Yogabar Pro Clean Plant Protein Powder (500 g)",
@@ -2676,7 +2676,7 @@
     },
     "sensodynerepairprotecttoothpaste": {
         "title": "Sensodyne Repair & Protect Toothpaste",
-        "price": 394,
+        "price": 400,
         "link": "https://www.amazon.in/s?k=Sensodyne%20Repair%20%26%20Protect%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2988,7 +2988,7 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 28,
+        "price": 31,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6114,7 +6114,7 @@
     },
     "davidoffcremaintenseinstantcoffee90g": {
         "title": "Davidoff Crema Intense Instant Coffee (90 g)",
-        "price": 854,
+        "price": 759,
         "link": "https://www.amazon.in/s?k=Davidoff%20Crema%20Intense%20Instant%20Coffee%20(90%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6440,6 +6440,24 @@
         "title": "Perfora Daily Routine Oral Care Combo",
         "price": 479,
         "link": "https://www.amazon.in/s?k=Perfora%20Daily%20Routine%20Oral%20Care%20Combo&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "heritagecreamiliciouscurdtub1kg": {
+        "title": "Heritage Creamilicious Curd - Tub (1 kg)",
+        "price": 137.5,
+        "link": "https://www.amazon.in/s?k=Heritage%20Creamilicious%20Curd%20-%20Tub%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshtohomemackerelwithheadpiece": {
+        "title": "FreshToHome Mackerel with Head Piece",
+        "price": 361,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Mackerel%20with%20Head%20Piece&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "durexclosefitinvisiblecondoms": {
+        "title": "Durex Close Fit Invisible Condoms",
+        "price": 428,
+        "link": "https://www.amazon.in/s?k=Durex%20Close%20Fit%20Invisible%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
