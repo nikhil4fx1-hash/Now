@@ -1062,9 +1062,9 @@
     },
     "freshsmallpapaya500g": {
         "title": "Fresh Small Papaya (500 g)",
-        "price": 63,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Papaya%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshpremiumguava": {
         "title": "Fresh Premium Guava",
@@ -1104,9 +1104,9 @@
     },
     "freshappleroyalgalaregular": {
         "title": "Fresh Apple Royal Gala - Regular",
-        "price": 88,
+        "price": 84,
         "link": "https://www.amazon.in/s?k=Fresh%20Apple%20Royal%20Gala%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshqueenapple": {
         "title": "Fresh Queen Apple",
@@ -6434,6 +6434,12 @@
         "title": "Mother Dairy Pasteurised Full Cream Milk (500 ml)",
         "price": 38,
         "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Pasteurised%20Full%20Cream%20Milk%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "perforadailyroutineoralcarecombo": {
+        "title": "Perfora Daily Routine Oral Care Combo",
+        "price": 479,
+        "link": "https://www.amazon.in/s?k=Perfora%20Daily%20Routine%20Oral%20Care%20Combo&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
