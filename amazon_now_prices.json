@@ -1800,7 +1800,7 @@
     },
     "chaayosmasaladesichai250g": {
         "title": "Chaayos Masala Desi Chai (250 g)",
-        "price": 155,
+        "price": 146,
         "link": "https://www.amazon.in/s?k=Chaayos%20Masala%20Desi%20Chai%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6464,6 +6464,12 @@
         "title": "Maaza Original Fruit Drink (1.75 L)",
         "price": 95,
         "link": "https://www.amazon.in/s?k=Maaza%20Original%20Fruit%20Drink%20(1.75%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "schweppesoriginalsodawater300ml": {
+        "title": "Schweppes Original Soda Water (300 ml)",
+        "price": 55,
+        "link": "https://www.amazon.in/s?k=Schweppes%20Original%20Soda%20Water%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
