@@ -1008,7 +1008,7 @@
     },
     "freshrobustabanana500g": {
         "title": "Fresh Robusta Banana (500 g)",
-        "price": 28,
+        "price": 27,
         "link": "https://www.amazon.in/s?k=Fresh%20Robusta%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1134,7 +1134,7 @@
     },
     "freshavocadomediumregular": {
         "title": "Fresh Avocado (Medium) - Regular",
-        "price": 89,
+        "price": 90,
         "link": "https://www.amazon.in/s?k=Fresh%20Avocado%20(Medium)%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 117,
+        "price": 234,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1260,7 +1260,7 @@
     },
     "freshootycarrot250g": {
         "title": "Fresh Ooty Carrot (250 g)",
-        "price": 17,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Ooty%20Carrot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1284,7 +1284,7 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 14,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1320,7 +1320,7 @@
     },
     "freshbhindiladyfinger250g": {
         "title": "Fresh Bhindi (Lady Finger) (250 g)",
-        "price": 18,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Bhindi%20(Lady%20Finger)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2118,7 +2118,7 @@
     },
     "fortunechakkifreshatta5kg": {
         "title": "Fortune Chakki Fresh Atta (5 kg)",
-        "price": 229,
+        "price": 224,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 22,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2988,7 +2988,7 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 32,
+        "price": 34,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3624,7 +3624,7 @@
     },
     "epigamianaturalgreekyogurt85g": {
         "title": "Epigamia Natural Greek Yogurt (85 g)",
-        "price": 52,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3978,7 +3978,7 @@
     },
     "wildstonedeodorantbathsoaps": {
         "title": "Wild Stone Deodorant Bath Soaps",
-        "price": 238,
+        "price": 262,
         "link": "https://www.amazon.in/s?k=Wild%20Stone%20Deodorant%20Bath%20Soaps&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6506,6 +6506,12 @@
         "title": "Bombay Shaving Company Sensitive Shaving Foam (428 ml)",
         "price": 244,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Sensitive%20Shaving%20Foam%20(428%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "moreforfreedelivery": {
+        "title": "more for (Free Delivery)",
+        "price": 13,
+        "link": "https://www.amazon.in/s?k=more%20for%20(Free%20Delivery)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
