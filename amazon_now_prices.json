@@ -972,7 +972,7 @@
     },
     "epigamianaturalgreekyogurt": {
         "title": "Epigamia Natural Greek Yogurt",
-        "price": 209,
+        "price": 198,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2028,7 +2028,7 @@
     },
     "aashirvaadsuperiormpatta10kg": {
         "title": "Aashirvaad Superior MP Atta (10 kg)",
-        "price": 449,
+        "price": 526,
         "link": "https://www.amazon.in/s?k=Aashirvaad%20Superior%20MP%20Atta%20(10%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6512,6 +6512,18 @@
         "title": "more for (Free Delivery)",
         "price": 13,
         "link": "https://www.amazon.in/s?k=more%20for%20(Free%20Delivery)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "twobrotherskhaplimultigrainflour1kg": {
+        "title": "Two Brothers Khapli Multigrain Flour (1 kg)",
+        "price": 149,
+        "link": "https://www.amazon.in/s?k=Two%20Brothers%20Khapli%20Multigrain%20Flour%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "24mantraorganicbajraflour500g": {
+        "title": "24 Mantra Organic Bajra Flour (500 g)",
+        "price": 75,
+        "link": "https://www.amazon.in/s?k=24%20Mantra%20Organic%20Bajra%20Flour%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
