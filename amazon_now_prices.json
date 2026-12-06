@@ -6537,5 +6537,11 @@
         "price": 399,
         "link": "https://www.amazon.in/s?k=Koparo%20Clean%20Liquid%20Detergent%20-%20Top%20%26%20Front%20Load%20(3%20L)&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "spritesoftdrink750ml": {
+        "title": "Sprite Soft Drink (750 ml)",
+        "price": 29,
+        "link": "https://www.amazon.in/s?k=Sprite%20Soft%20Drink%20(750%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
