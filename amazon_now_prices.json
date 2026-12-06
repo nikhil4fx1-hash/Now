@@ -1242,9 +1242,9 @@
     },
     "freshbeetrootdeal200250g": {
         "title": "Fresh Beet Root - Deal (200-250 g)",
-        "price": 8,
+        "price": 7,
         "link": "https://www.amazon.in/s?k=Fresh%20Beet%20Root%20-%20Deal%20(200-250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshdrumstickmoringa250g": {
         "title": "Fresh Drumstick (Moringa) (250 g)",
@@ -6186,13 +6186,13 @@
     },
     "liciousfreshchickenlargepieces450g": {
         "title": "Licious Fresh Chicken - Large Pieces (450 g)",
-        "price": 157,
+        "price": 195,
         "link": "https://www.amazon.in/s?k=Licious%20Fresh%20Chicken%20-%20Large%20Pieces%20(450%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "liciouschickenbreast400g": {
         "title": "Licious Chicken Breast (400 g)",
-        "price": 271,
+        "price": 320,
         "link": "https://www.amazon.in/s?k=Licious%20Chicken%20Breast%20(400%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6494,6 +6494,12 @@
         "title": "D'lecta Milke Skimmed Milk",
         "price": 249,
         "link": "https://www.amazon.in/s?k=D'lecta%20Milke%20Skimmed%20Milk&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fantaorangeflavouredsoftdrink300ml": {
+        "title": "Fanta Orange Flavoured Soft Drink (300 ml)",
+        "price": 38,
+        "link": "https://www.amazon.in/s?k=Fanta%20Orange%20Flavoured%20Soft%20Drink%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
