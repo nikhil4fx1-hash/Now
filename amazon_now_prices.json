@@ -1290,9 +1290,9 @@
     },
     "freshnaturallygrowncauliflower": {
         "title": "Fresh Naturally Grown Cauliflower",
-        "price": 29,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Cauliflower&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshnaturallygrownfrenchbeans500g": {
         "title": "Fresh Naturally Grown French Beans (500 g)",
@@ -3624,7 +3624,7 @@
     },
     "epigamianaturalgreekyogurt85g": {
         "title": "Epigamia Natural Greek Yogurt (85 g)",
-        "price": 49,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Epigamia%20Natural%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4134,7 +4134,7 @@
     },
     "freshenglishcucumber500g": {
         "title": "Fresh English Cucumber (500 g)",
-        "price": 31,
+        "price": 32,
         "link": "https://www.amazon.in/s?k=Fresh%20English%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
