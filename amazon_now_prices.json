@@ -1272,7 +1272,7 @@
     },
     "freshgreencapsicum250g": {
         "title": "Fresh Green Capsicum (250 g)",
-        "price": 18,
+        "price": 24,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1284,7 +1284,7 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 14,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2400,7 +2400,7 @@
     },
     "clazkitplasticoildispenser1l1l": {
         "title": "Clazkit Plastic Oil Dispenser (1L) (1 L)",
-        "price": 109,
+        "price": 145,
         "link": "https://www.amazon.in/s?k=Clazkit%20Plastic%20Oil%20Dispenser%20(1L)%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 22,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3876,7 +3876,7 @@
     },
     "arielperfectwashdetergentpowder1kg": {
         "title": "Ariel Perfect Wash Detergent Powder (1 kg)",
-        "price": 149,
+        "price": 180,
         "link": "https://www.amazon.in/s?k=Ariel%20Perfect%20Wash%20Detergent%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6500,6 +6500,12 @@
         "title": "Fanta Orange Flavoured Soft Drink (300 ml)",
         "price": 38,
         "link": "https://www.amazon.in/s?k=Fanta%20Orange%20Flavoured%20Soft%20Drink%20(300%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "bombayshavingcompanysensitiveshavingfoam428ml": {
+        "title": "Bombay Shaving Company Sensitive Shaving Foam (428 ml)",
+        "price": 244,
+        "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Sensitive%20Shaving%20Foam%20(428%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
