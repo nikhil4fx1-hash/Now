@@ -229,7 +229,7 @@
     },
     "superyoumultigrainproteinchips40g": {
         "title": "Superyou Multigrain Protein Chips (40 g)",
-        "price": 20,
+        "price": 36,
         "link": "https://www.amazon.in/s?k=Superyou%20Multigrain%20Protein%20Chips%20(40%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -4512,7 +4512,7 @@
     },
     "sitoviglassoildispenserbottletransparent500ml": {
         "title": "Sitovi Glass Oil Dispenser Bottle - Transparent (500 ml)",
-        "price": 176,
+        "price": 294,
         "link": "https://www.amazon.in/s?k=Sitovi%20Glass%20Oil%20Dispenser%20Bottle%20-%20Transparent%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6560,6 +6560,12 @@
         "title": "Cello Aurum Hot-Pot Container",
         "price": 499,
         "link": "https://www.amazon.in/s?k=Cello%20Aurum%20Hot-Pot%20Container&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "everestteamixedmasalapowder50g": {
+        "title": "Everest Tea Mixed Masala Powder (50 g)",
+        "price": 74,
+        "link": "https://www.amazon.in/s?k=Everest%20Tea%20Mixed%20Masala%20Powder%20(50%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
