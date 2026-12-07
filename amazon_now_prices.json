@@ -1326,7 +1326,7 @@
     },
     "freshsweetcorn1pc": {
         "title": "Fresh Sweet Corn (1 Pc)",
-        "price": 20,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Sweet%20Corn%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2064,7 +2064,7 @@
     },
     "fortunechakkifreshatta10kg": {
         "title": "Fortune Chakki Fresh Atta (10 kg)",
-        "price": 436,
+        "price": 438,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(10%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6548,6 +6548,12 @@
         "title": "Dove Rebalance Body Wash (825 ml)",
         "price": 398,
         "link": "https://www.amazon.in/s?k=Dove%20Rebalance%20Body%20Wash%20(825%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "cellotransparentcomfortablegriptumbler1set6pcs": {
+        "title": "Cello Transparent Comfortable Grip Tumbler (1 Set (6 Pcs))",
+        "price": 361,
+        "link": "https://www.amazon.in/s?k=Cello%20Transparent%20Comfortable%20Grip%20Tumbler%20(1%20Set%20(6%20Pcs))&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
