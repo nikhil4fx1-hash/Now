@@ -1062,7 +1062,7 @@
     },
     "freshsmallpapaya500g": {
         "title": "Fresh Small Papaya (500 g)",
-        "price": 43,
+        "price": 74,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Papaya%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2502,7 +2502,7 @@
     },
     "miltonstainlesssteeltumblerwithlid415ml": {
         "title": "Milton Stainless Steel Tumbler With Lid (415 ml)",
-        "price": 230,
+        "price": 228,
         "link": "https://www.amazon.in/s?k=Milton%20Stainless%20Steel%20Tumbler%20With%20Lid%20(415%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3594,7 +3594,7 @@
     },
     "nutrabayhydrolyzedgoldpeaproteinpowder1kg": {
         "title": "Nutrabay Hydrolyzed Gold Pea Protein Powder (1 kg)",
-        "price": 1394,
+        "price": 1254,
         "link": "https://www.amazon.in/s?k=Nutrabay%20Hydrolyzed%20Gold%20Pea%20Protein%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6554,6 +6554,12 @@
         "title": "Cello Transparent Comfortable Grip Tumbler (1 Set (6 Pcs))",
         "price": 361,
         "link": "https://www.amazon.in/s?k=Cello%20Transparent%20Comfortable%20Grip%20Tumbler%20(1%20Set%20(6%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "celloaurumhotpotcontainer": {
+        "title": "Cello Aurum Hot-Pot Container",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Cello%20Aurum%20Hot-Pot%20Container&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
