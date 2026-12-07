@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 29,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6542,6 +6542,12 @@
         "title": "Sprite Soft Drink (750 ml)",
         "price": 29,
         "link": "https://www.amazon.in/s?k=Sprite%20Soft%20Drink%20(750%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "doverebalancebodywash825ml": {
+        "title": "Dove Rebalance Body Wash (825 ml)",
+        "price": 398,
+        "link": "https://www.amazon.in/s?k=Dove%20Rebalance%20Body%20Wash%20(825%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
