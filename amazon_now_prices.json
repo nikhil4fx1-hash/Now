@@ -1212,9 +1212,9 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 117,
+        "price": 80,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshpremiumseedlessgrapes250g": {
         "title": "Fresh Premium Seedless Grapes (250 g)",
