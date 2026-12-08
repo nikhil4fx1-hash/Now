@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 234,
+        "price": 117,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2604,7 +2604,7 @@
     },
     "drreddyssenquelfsensitiveteethtoothpaste100g": {
         "title": "Dr Reddy's Senquel-F+ Sensitive Teeth Toothpaste (100 g)",
-        "price": 181,
+        "price": 172,
         "link": "https://www.amazon.in/s?k=Dr%20Reddy's%20Senquel-F%2B%20Sensitive%20Teeth%20Toothpaste%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6596,6 +6596,12 @@
         "title": "Sweet Karam Coffee Nendran Banana Chips (200 g)",
         "price": 157,
         "link": "https://www.amazon.in/s?k=Sweet%20Karam%20Coffee%20Nendran%20Banana%20Chips%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "farmleymakhashakamasalastix33g": {
+        "title": "Farmley Makha Shaka Masala Stix (33 g)",
+        "price": 20,
+        "link": "https://www.amazon.in/s?k=Farmley%20Makha%20Shaka%20Masala%20Stix%20(33%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
