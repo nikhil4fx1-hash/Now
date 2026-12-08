@@ -1116,9 +1116,9 @@
     },
     "freshnagpurorange1kg": {
         "title": "Fresh Nagpur Orange (1 kg)",
-        "price": 88,
+        "price": 64,
         "link": "https://www.amazon.in/s?k=Fresh%20Nagpur%20Orange%20(1%20kg)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshroyalgalaappleregular": {
         "title": "Fresh Royal Gala Apple - Regular",
@@ -1140,7 +1140,7 @@
     },
     "freshblueberrypremium125g": {
         "title": "Fresh Blueberry - Premium (125 g)",
-        "price": 249,
+        "price": 297,
         "link": "https://www.amazon.in/s?k=Fresh%20Blueberry%20-%20Premium%20(125%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5004,7 +5004,7 @@
     },
     "nescafegoldblendinstantcoffeepowder200g": {
         "title": "Nescafe Gold Blend Instant Coffee Powder (200 g)",
-        "price": 1000,
+        "price": 1132,
         "link": "https://www.amazon.in/s?k=Nescafe%20Gold%20Blend%20Instant%20Coffee%20Powder%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
