@@ -1416,7 +1416,7 @@
     },
     "freshredamaranthus250g": {
         "title": "Fresh Red Amaranthus (250 g)",
-        "price": 22,
+        "price": 16,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Amaranthus%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2076,7 +2076,7 @@
     },
     "pillsburychakkifreshatta5kg": {
         "title": "Pillsbury Chakki Fresh Atta (5 kg)",
-        "price": 234,
+        "price": 236,
         "link": "https://www.amazon.in/s?k=Pillsbury%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2400,7 +2400,7 @@
     },
     "clazkitplasticoildispenser1l1l": {
         "title": "Clazkit Plastic Oil Dispenser (1L) (1 L)",
-        "price": 145,
+        "price": 109,
         "link": "https://www.amazon.in/s?k=Clazkit%20Plastic%20Oil%20Dispenser%20(1L)%20(1%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4512,7 +4512,7 @@
     },
     "sitoviglassoildispenserbottletransparent500ml": {
         "title": "Sitovi Glass Oil Dispenser Bottle - Transparent (500 ml)",
-        "price": 176,
+        "price": 294,
         "link": "https://www.amazon.in/s?k=Sitovi%20Glass%20Oil%20Dispenser%20Bottle%20-%20Transparent%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6632,6 +6632,12 @@
         "title": "Fresh Bathua (250 g)",
         "price": 36,
         "link": "https://www.amazon.in/s?k=Fresh%20Bathua%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "solaraecho12linsulatedtumblerbluehawaii12l": {
+        "title": "Solara Echo 1.2L Insulated Tumbler - Blue Hawaii (1.2 L)",
+        "price": 1167,
+        "link": "https://www.amazon.in/s?k=Solara%20Echo%201.2L%20Insulated%20Tumbler%20-%20Blue%20Hawaii%20(1.2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
