@@ -2058,7 +2058,7 @@
     },
     "fortunechakkifreshatta1kg": {
         "title": "Fortune Chakki Fresh Atta (1 kg)",
-        "price": 48,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6674,6 +6674,12 @@
         "title": "Garnier Men TurboBright Anti-Pollution Double Action Foam Face Wash (155 g)",
         "price": 299,
         "link": "https://www.amazon.in/s?k=Garnier%20Men%20TurboBright%20Anti-Pollution%20Double%20Action%20Foam%20Face%20Wash%20(155%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "bigmusclesnutritionpremiumgoldwheyproteinpowder1kg": {
+        "title": "Bigmuscles Nutrition Premium Gold Whey Protein Powder (1 kg)",
+        "price": 1699,
+        "link": "https://www.amazon.in/s?k=Bigmuscles%20Nutrition%20Premium%20Gold%20Whey%20Protein%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
