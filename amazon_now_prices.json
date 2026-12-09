@@ -1398,7 +1398,7 @@
     },
     "freshgreenamaranthus250g": {
         "title": "Fresh Green Amaranthus (250 g)",
-        "price": 16,
+        "price": 15,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Amaranthus%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1446,9 +1446,9 @@
     },
     "freshromainelettuce1pc": {
         "title": "Fresh Romaine Lettuce (1 Pc)",
-        "price": 22,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Romaine%20Lettuce%20(1%20Pc)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshorganiccolocasialeafarvipatta10pcs": {
         "title": "Fresh Organic Colocasia Leaf (Arvi Patta) (10 Pcs)",
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 23,
+        "price": 37,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": true
     },
