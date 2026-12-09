@@ -103,7 +103,7 @@
     },
     "thumsupsoftdrink125l": {
         "title": "Thums Up Soft Drink (1.25 L)",
-        "price": 62,
+        "price": 65,
         "link": "https://www.amazon.in/s?k=Thums%20Up%20Soft%20Drink%20(1.25%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1212,7 +1212,7 @@
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
-        "price": 80,
+        "price": 234,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Pear%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1260,7 +1260,7 @@
     },
     "freshootycarrot250g": {
         "title": "Fresh Ooty Carrot (250 g)",
-        "price": 18,
+        "price": 17,
         "link": "https://www.amazon.in/s?k=Fresh%20Ooty%20Carrot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1272,7 +1272,7 @@
     },
     "freshgreencapsicum250g": {
         "title": "Fresh Green Capsicum (250 g)",
-        "price": 24,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2076,7 +2076,7 @@
     },
     "pillsburychakkifreshatta5kg": {
         "title": "Pillsbury Chakki Fresh Atta (5 kg)",
-        "price": 234,
+        "price": 236,
         "link": "https://www.amazon.in/s?k=Pillsbury%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2988,7 +2988,7 @@
     },
     "freshcucumber500g": {
         "title": "Fresh Cucumber (500 g)",
-        "price": 34,
+        "price": 32,
         "link": "https://www.amazon.in/s?k=Fresh%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3036,7 +3036,7 @@
     },
     "freshbeetroot250g": {
         "title": "Fresh Beetroot (250 g)",
-        "price": 14,
+        "price": 10,
         "link": "https://www.amazon.in/s?k=Fresh%20Beetroot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -4134,7 +4134,7 @@
     },
     "freshenglishcucumber500g": {
         "title": "Fresh English Cucumber (500 g)",
-        "price": 31,
+        "price": 30,
         "link": "https://www.amazon.in/s?k=Fresh%20English%20Cucumber%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6614,6 +6614,12 @@
         "title": "Fresh Chakvat/Kardai (250 g)",
         "price": 21,
         "link": "https://www.amazon.in/s?k=Fresh%20Chakvat%2FKardai%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milleyeastproteinpowdercombo": {
+        "title": "Mille Yeast Protein Powder Combo",
+        "price": 447,
+        "link": "https://www.amazon.in/s?k=Mille%20Yeast%20Protein%20Powder%20Combo&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
