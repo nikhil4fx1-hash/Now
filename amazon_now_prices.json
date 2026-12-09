@@ -229,7 +229,7 @@
     },
     "superyoumultigrainproteinchips40g": {
         "title": "Superyou Multigrain Protein Chips (40 g)",
-        "price": 36,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Superyou%20Multigrain%20Protein%20Chips%20(40%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -618,7 +618,7 @@
     },
     "arielpowergelliquiddetergenttoploadsemiauto4kg": {
         "title": "Ariel Power Gel Liquid Detergent Top Load & Semi Auto (4 kg)",
-        "price": 549,
+        "price": 535,
         "link": "https://www.amazon.in/s?k=Ariel%20Power%20Gel%20Liquid%20Detergent%20Top%20Load%20%26%20Semi%20Auto%20(4%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1290,7 +1290,7 @@
     },
     "freshnaturallygrowncauliflower": {
         "title": "Fresh Naturally Grown Cauliflower",
-        "price": 27,
+        "price": 29,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3156,7 +3156,7 @@
     },
     "freshguavaamrudh500g": {
         "title": "Fresh Guava (Amrudh) (500 g)",
-        "price": 44,
+        "price": 74,
         "link": "https://www.amazon.in/s?k=Fresh%20Guava%20(Amrudh)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -4512,7 +4512,7 @@
     },
     "sitoviglassoildispenserbottletransparent500ml": {
         "title": "Sitovi Glass Oil Dispenser Bottle - Transparent (500 ml)",
-        "price": 294,
+        "price": 176,
         "link": "https://www.amazon.in/s?k=Sitovi%20Glass%20Oil%20Dispenser%20Bottle%20-%20Transparent%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6620,6 +6620,18 @@
         "title": "Mille Yeast Protein Powder Combo",
         "price": 447,
         "link": "https://www.amazon.in/s?k=Mille%20Yeast%20Protein%20Powder%20Combo&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "garniermendoubleactionfacewash100g": {
+        "title": "Garnier Men Double Action Face Wash (100 g)",
+        "price": 240,
+        "link": "https://www.amazon.in/s?k=Garnier%20Men%20Double%20Action%20Face%20Wash%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshbathua250g": {
+        "title": "Fresh Bathua (250 g)",
+        "price": 36,
+        "link": "https://www.amazon.in/s?k=Fresh%20Bathua%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
