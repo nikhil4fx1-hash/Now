@@ -133,7 +133,7 @@
     },
     "thumsupsoftdrink": {
         "title": "Thums Up Soft Drink",
-        "price": 152,
+        "price": 153,
         "link": "https://www.amazon.in/s?k=Thums%20Up%20Soft%20Drink&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -558,7 +558,7 @@
     },
     "surfexcelmaticliquiddetergentfrontload5l": {
         "title": "Surf Excel Matic Liquid Detergent Front Load (5 L)",
-        "price": 769,
+        "price": 773,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(5%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1194,7 +1194,7 @@
     },
     "freshlongan100g": {
         "title": "Fresh Longan (100 g)",
-        "price": 44,
+        "price": 40,
         "link": "https://www.amazon.in/s?k=Fresh%20Longan%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3444,7 +3444,7 @@
     },
     "arielmaticfrontloadliquiddetergentrefillpack4l": {
         "title": "Ariel Matic Front Load Liquid Detergent Refill Pack (4 L)",
-        "price": 624,
+        "price": 633,
         "link": "https://www.amazon.in/s?k=Ariel%20Matic%20Front%20Load%20Liquid%20Detergent%20Refill%20Pack%20(4%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6644,6 +6644,12 @@
         "title": "Letsshave Pro 2 Plus Disposable Razors",
         "price": 179,
         "link": "https://www.amazon.in/s?k=Letsshave%20Pro%202%20Plus%20Disposable%20Razors&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "nescafegoldblendinstantcoffeepowder100g": {
+        "title": "Nescafe Gold Blend Instant Coffee Powder (100 g)",
+        "price": 662,
+        "link": "https://www.amazon.in/s?k=Nescafe%20Gold%20Blend%20Instant%20Coffee%20Powder%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
