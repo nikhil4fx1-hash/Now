@@ -978,7 +978,7 @@
     },
     "epigamiastrawberryeverydayyogurt75g": {
         "title": "Epigamia Strawberry Everyday Yogurt (75 g)",
-        "price": 23,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Epigamia%20Strawberry%20Everyday%20Yogurt%20(75%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1020,7 +1020,7 @@
     },
     "freshpapayamedium1pc700g": {
         "title": "Fresh Papaya Medium (1 Pc, 700 g)",
-        "price": 57,
+        "price": 56,
         "link": "https://www.amazon.in/s?k=Fresh%20Papaya%20Medium%20(1%20Pc%2C%20700%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1086,7 +1086,7 @@
     },
     "freshorganiclemon100g": {
         "title": "Fresh Organic Lemon (100 g)",
-        "price": 30,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Organic%20Lemon%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1506,7 +1506,7 @@
     },
     "bombayshavingcompanyflexistudrazor": {
         "title": "Bombay Shaving Company Flexi Stud Razor",
-        "price": 109,
+        "price": 199,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Flexi%20Stud%20Razor&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1848,7 +1848,7 @@
     },
     "brookebondredlabelinstantmasalachaipremix": {
         "title": "Brooke Bond Red Label Instant Masala Chai Premix",
-        "price": 98,
+        "price": 135,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Instant%20Masala%20Chai%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1890,7 +1890,7 @@
     },
     "tatateaagni1kg": {
         "title": "Tata Tea Agni (1 kg)",
-        "price": 240,
+        "price": 260,
         "link": "https://www.amazon.in/s?k=Tata%20Tea%20Agni%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4110,7 +4110,7 @@
     },
     "sleepyowlxpressoinstantstrongcoffee": {
         "title": "Sleepy Owl Xpresso Instant Strong Coffee",
-        "price": 150,
+        "price": 177,
         "link": "https://www.amazon.in/s?k=Sleepy%20Owl%20Xpresso%20Instant%20Strong%20Coffee&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6150,7 +6150,7 @@
     },
     "milleyeastproteinsupersaverpack1kg": {
         "title": "Mille Yeast Protein Super Saver Pack (1 kg)",
-        "price": 2974,
+        "price": 2804,
         "link": "https://www.amazon.in/s?k=Mille%20Yeast%20Protein%20Super%20Saver%20Pack%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6638,6 +6638,12 @@
         "title": "Solara Echo 1.2L Insulated Tumbler - Blue Hawaii (1.2 L)",
         "price": 1167,
         "link": "https://www.amazon.in/s?k=Solara%20Echo%201.2L%20Insulated%20Tumbler%20-%20Blue%20Hawaii%20(1.2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "letsshavepro2plusdisposablerazors": {
+        "title": "Letsshave Pro 2 Plus Disposable Razors",
+        "price": 179,
+        "link": "https://www.amazon.in/s?k=Letsshave%20Pro%202%20Plus%20Disposable%20Razors&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
