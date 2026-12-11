@@ -1224,7 +1224,7 @@
     },
     "freshraspberry125g": {
         "title": "Fresh Raspberry (125 g)",
-        "price": 298,
+        "price": 290,
         "link": "https://www.amazon.in/s?k=Fresh%20Raspberry%20(125%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2826,7 +2826,7 @@
     },
     "epigamiastrawberrygreekyogurt85g": {
         "title": "Epigamia Strawberry Greek Yogurt (85 g)",
-        "price": 51,
+        "price": 39,
         "link": "https://www.amazon.in/s?k=Epigamia%20Strawberry%20Greek%20Yogurt%20(85%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5270,7 +5270,7 @@
         "title": "Fresh Organic Strawberry (180 g)",
         "price": 139,
         "link": "https://www.amazon.in/s?k=Fresh%20Organic%20Strawberry%20(180%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "parkavenuegoodmorningaftershavelotion100ml": {
         "title": "Park Avenue Good Morning After Shave Lotion (100 ml)",
