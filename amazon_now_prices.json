@@ -1104,7 +1104,7 @@
     },
     "freshappleroyalgalaregular": {
         "title": "Fresh Apple Royal Gala - Regular",
-        "price": 81,
+        "price": 100,
         "link": "https://www.amazon.in/s?k=Fresh%20Apple%20Royal%20Gala%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3534,7 +3534,7 @@
     },
     "freshpomegranate2pcs": {
         "title": "Fresh Pomegranate (2 Pcs)",
-        "price": 70,
+        "price": 76,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(2%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -5208,7 +5208,7 @@
     },
     "hellclassicenergydrink250ml": {
         "title": "Hell Classic Energy Drink (250ml)",
-        "price": 54,
+        "price": 60,
         "link": "https://www.amazon.in/s?k=Hell%20Classic%20Energy%20Drink%20(250ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6096,7 +6096,7 @@
     },
     "freshstrawberry160g": {
         "title": "Fresh Strawberry (160 g)",
-        "price": 111,
+        "price": 125,
         "link": "https://www.amazon.in/s?k=Fresh%20Strawberry%20(160%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6710,6 +6710,12 @@
         "title": "Jiwa 30 Degree Chana Sattu Flour (1 kg)",
         "price": 225,
         "link": "https://www.amazon.in/s?k=Jiwa%2030%20Degree%20Chana%20Sattu%20Flour%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "brookebondredlabelinstantchaiassortedpremix": {
+        "title": "Brooke Bond Red Label Instant Chai Assorted Premix",
+        "price": 112,
+        "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Instant%20Chai%20Assorted%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
