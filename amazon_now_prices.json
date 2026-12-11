@@ -1782,7 +1782,7 @@
     },
     "yogabarprocleanplantproteinpowder500g": {
         "title": "Yoga Bar Pro Clean Plant Protein Powder (500 g)",
-        "price": 699,
+        "price": 449,
         "link": "https://www.amazon.in/s?k=Yoga%20Bar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2634,7 +2634,7 @@
     },
     "colgatevisiblewhitepurpletoothpaste": {
         "title": "Colgate Visible White Purple Toothpaste",
-        "price": 246,
+        "price": 247,
         "link": "https://www.amazon.in/s?k=Colgate%20Visible%20White%20Purple%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3240,7 +3240,7 @@
     },
     "drreddysvenusiahydratingcleansersyndetbar75g": {
         "title": "Dr. Reddy's Venusia Hydrating Cleanser Syndet Bar (75 g)",
-        "price": 186,
+        "price": 153,
         "link": "https://www.amazon.in/s?k=Dr.%20Reddy's%20Venusia%20Hydrating%20Cleanser%20Syndet%20Bar%20(75%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 46,
+        "price": 37,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6728,6 +6728,12 @@
         "title": "Garnier Men Acnofight Face Wash (100 g)",
         "price": 221,
         "link": "https://www.amazon.in/s?k=Garnier%20Men%20Acnofight%20Face%20Wash%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "dotkeyvitamincesuperbrightgelfacewash175ml": {
+        "title": "Dot & Key Vitamin C+E Super Bright Gel Face Wash (175 ml)",
+        "price": 308,
+        "link": "https://www.amazon.in/s?k=Dot%20%26%20Key%20Vitamin%20C%2BE%20Super%20Bright%20Gel%20Face%20Wash%20(175%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
