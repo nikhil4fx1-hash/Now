@@ -1728,7 +1728,7 @@
     },
     "thewholetruthwheyproteinisolateconcentrate1kg": {
         "title": "The Whole Truth Whey Protein Isolate + Concentrate (1 kg)",
-        "price": 4494,
+        "price": 4399,
         "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1781,9 +1781,9 @@
         "mega_alert_sent": false
     },
     "yogabarprocleanplantproteinpowder500g": {
-        "title": "Yoga Bar Pro Clean Plant Protein Powder (500 g)",
-        "price": 449,
-        "link": "https://www.amazon.in/s?k=Yoga%20Bar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
+        "title": "Yogabar Pro Clean Plant Protein Powder (500 g)",
+        "price": 679,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
     "optimumnutritiongoldstandardwheyprotein": {
@@ -6686,6 +6686,12 @@
         "title": "Appy Fizz Apple Drink Pet Bottle (600 ml)",
         "price": 38,
         "link": "https://www.amazon.in/s?k=Appy%20Fizz%20Apple%20Drink%20Pet%20Bottle%20(600%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "patanjalidantkantinaturaltoothpaste500g": {
+        "title": "Patanjali Dant Kanti Natural Toothpaste (500 g)",
+        "price": 217,
+        "link": "https://www.amazon.in/s?k=Patanjali%20Dant%20Kanti%20Natural%20Toothpaste%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
