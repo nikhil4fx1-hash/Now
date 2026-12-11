@@ -5136,7 +5136,7 @@
     },
     "sensodynefreshminttoothpaste": {
         "title": "Sensodyne Fresh Mint Toothpaste",
-        "price": 357,
+        "price": 368,
         "link": "https://www.amazon.in/s?k=Sensodyne%20Fresh%20Mint%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6288,7 +6288,7 @@
     },
     "liptonhoneylemongreentea": {
         "title": "Lipton Honey & Lemon Green Tea",
-        "price": 277,
+        "price": 344,
         "link": "https://www.amazon.in/s?k=Lipton%20Honey%20%26%20Lemon%20Green%20Tea&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6692,6 +6692,12 @@
         "title": "Patanjali Dant Kanti Natural Toothpaste (500 g)",
         "price": 217,
         "link": "https://www.amazon.in/s?k=Patanjali%20Dant%20Kanti%20Natural%20Toothpaste%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "patanjaliwholewheatchakkiatta5kg": {
+        "title": "Patanjali Whole Wheat Chakki Atta (5 kg)",
+        "price": 226,
+        "link": "https://www.amazon.in/s?k=Patanjali%20Whole%20Wheat%20Chakki%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
