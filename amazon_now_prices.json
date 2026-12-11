@@ -300,7 +300,7 @@
     },
     "fiamagelbarmegacelebrationpack8x125g": {
         "title": "Fiama Gel Bar Mega Celebration Pack (8 x 125 g)",
-        "price": 463,
+        "price": 469,
         "link": "https://www.amazon.in/s?k=Fiama%20Gel%20Bar%20Mega%20Celebration%20Pack%20(8%20x%20125%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -714,7 +714,7 @@
     },
     "ujalayoungfreshfabricconditioner2l": {
         "title": "Ujala Young & Fresh Fabric Conditioner (2 L)",
-        "price": 350,
+        "price": 335,
         "link": "https://www.amazon.in/s?k=Ujala%20Young%20%26%20Fresh%20Fabric%20Conditioner%20(2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2628,7 +2628,7 @@
     },
     "vantejlonglastingprotectiontoothpaste100g": {
         "title": "Vantej Long-Lasting Protection Toothpaste (100 g)",
-        "price": 328,
+        "price": 326,
         "link": "https://www.amazon.in/s?k=Vantej%20Long-Lasting%20Protection%20Toothpaste%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3576,9 +3576,9 @@
     },
     "becotoploadnaturallaundryliquid2l": {
         "title": "Beco Top Load Natural Laundry Liquid (2 L)",
-        "price": 248,
+        "price": 230,
         "link": "https://www.amazon.in/s?k=Beco%20Top%20Load%20Natural%20Laundry%20Liquid%20(2%20L)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "mountaindewsoftdrink400ml": {
         "title": "Mountain Dew Soft Drink (400 ml)",
@@ -3876,7 +3876,7 @@
     },
     "arielperfectwashdetergentpowder1kg": {
         "title": "Ariel Perfect Wash Detergent Powder (1 kg)",
-        "price": 180,
+        "price": 149,
         "link": "https://www.amazon.in/s?k=Ariel%20Perfect%20Wash%20Detergent%20Powder%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6746,6 +6746,12 @@
         "title": "Presto! Active Wash Detergent Powder (4 kg)",
         "price": 225,
         "link": "https://www.amazon.in/s?k=Presto!%20Active%20Wash%20Detergent%20Powder%20(4%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "dermatouchbrightevenskintonefacewash30g": {
+        "title": "Dermatouch Bright & Even Skin Tone Face Wash (30 g)",
+        "price": 90,
+        "link": "https://www.amazon.in/s?k=Dermatouch%20Bright%20%26%20Even%20Skin%20Tone%20Face%20Wash%20(30%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
