@@ -5784,7 +5784,7 @@
     },
     "gharsoapsmagicsoap": {
         "title": "Ghar Soaps Magic Soap",
-        "price": 230,
+        "price": 229,
         "link": "https://www.amazon.in/s?k=Ghar%20Soaps%20Magic%20Soap&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6795,5 +6795,11 @@
         "price": 198,
         "link": "https://www.amazon.in/s?k=Halal%20Box%20Chicken%20Breast%20Boneless%20(Whole)%20(400%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "mamaearthricedewybrightfacewash200ml": {
+        "title": "Mamaearth Rice Dewy Bright Face Wash (200 ml)",
+        "price": 275,
+        "link": "https://www.amazon.in/s?k=Mamaearth%20Rice%20Dewy%20Bright%20Face%20Wash%20(200%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
