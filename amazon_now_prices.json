@@ -840,7 +840,7 @@
     },
     "akshayakalpaorganicamruthapasteurizedcowmilk500ml": {
         "title": "Akshayakalpa Organic Amrutha Pasteurized Cow Milk (500 ml)",
-        "price": 49,
+        "price": 50,
         "link": "https://www.amazon.in/s?k=Akshayakalpa%20Organic%20Amrutha%20Pasteurized%20Cow%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3192,7 +3192,7 @@
     },
     "trikayarocketwildgreens100g": {
         "title": "Trikaya Rocket Wild Greens (100 g)",
-        "price": 57,
+        "price": 59,
         "link": "https://www.amazon.in/s?k=Trikaya%20Rocket%20Wild%20Greens%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6801,5 +6801,11 @@
         "price": 275,
         "link": "https://www.amazon.in/s?k=Mamaearth%20Rice%20Dewy%20Bright%20Face%20Wash%20(200%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "gharmagicsoap100g": {
+        "title": "Ghar Magic Soap (100 g)",
+        "price": 179,
+        "link": "https://www.amazon.in/s?k=Ghar%20Magic%20Soap%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
