@@ -1398,7 +1398,7 @@
     },
     "freshgreenamaranthus250g": {
         "title": "Fresh Green Amaranthus (250 g)",
-        "price": 27,
+        "price": 17,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Amaranthus%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2076,7 +2076,7 @@
     },
     "pillsburychakkifreshatta5kg": {
         "title": "Pillsbury Chakki Fresh Atta (5 kg)",
-        "price": 234,
+        "price": 236,
         "link": "https://www.amazon.in/s?k=Pillsbury%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6776,6 +6776,12 @@
         "title": "Ethiglo Skin Whitening Facial Foam (200 ml)",
         "price": 499,
         "link": "https://www.amazon.in/s?k=Ethiglo%20Skin%20Whitening%20Facial%20Foam%20(200%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "dovenourishingbodywash825ml": {
+        "title": "Dove Nourishing Bodywash (825 ml)",
+        "price": 366,
+        "link": "https://www.amazon.in/s?k=Dove%20Nourishing%20Bodywash%20(825%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
