@@ -312,7 +312,7 @@
     },
     "cetaphilcleansingmoisturizingsyndetbar": {
         "title": "Cetaphil Cleansing Moisturizing Syndet Bar",
-        "price": 682,
+        "price": 692,
         "link": "https://www.amazon.in/s?k=Cetaphil%20Cleansing%20Moisturizing%20Syndet%20Bar&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -336,7 +336,7 @@
     },
     "mcaffeineguavatinidetanbodywash300ml": {
         "title": "mcaffeine Guava Tini De-Tan Body Wash (300 ml)",
-        "price": 381,
+        "price": 314,
         "link": "https://www.amazon.in/s?k=mcaffeine%20Guava%20Tini%20De-Tan%20Body%20Wash%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -678,7 +678,7 @@
     },
     "softouchafterwashfabricconditioner2l": {
         "title": "Softouch After Wash Fabric Conditioner (2 L)",
-        "price": 326,
+        "price": 313,
         "link": "https://www.amazon.in/s?k=Softouch%20After%20Wash%20Fabric%20Conditioner%20(2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1326,7 +1326,7 @@
     },
     "freshsweetcorn1pc": {
         "title": "Fresh Sweet Corn (1 Pc)",
-        "price": 19,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Sweet%20Corn%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2982,7 +2982,7 @@
     },
     "epigamiaturbonaturalgreekyogurt430g": {
         "title": "Epigamia Turbo Natural Greek Yogurt (430 g)",
-        "price": 260,
+        "price": 227,
         "link": "https://www.amazon.in/s?k=Epigamia%20Turbo%20Natural%20Greek%20Yogurt%20(430%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3714,7 +3714,7 @@
     },
     "cetaphiloilyskincleanser118ml": {
         "title": "Cetaphil Oily Skin Cleanser (118 ml)",
-        "price": 559,
+        "price": 558,
         "link": "https://www.amazon.in/s?k=Cetaphil%20Oily%20Skin%20Cleanser%20(118%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,9 +5262,9 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 38,
+        "price": 37,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshorganicstrawberry180g": {
         "title": "Fresh Organic Strawberry (180 g)",
@@ -6770,6 +6770,12 @@
         "title": "Chaayos Masala Chai Instant Tea Premix",
         "price": 122,
         "link": "https://www.amazon.in/s?k=Chaayos%20Masala%20Chai%20Instant%20Tea%20Premix&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ethigloskinwhiteningfacialfoam200ml": {
+        "title": "Ethiglo Skin Whitening Facial Foam (200 ml)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Ethiglo%20Skin%20Whitening%20Facial%20Foam%20(200%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
