@@ -618,7 +618,7 @@
     },
     "arielpowergelliquiddetergenttoploadsemiauto4kg": {
         "title": "Ariel Power Gel Liquid Detergent Top Load & Semi Auto (4 kg)",
-        "price": 558,
+        "price": 559,
         "link": "https://www.amazon.in/s?k=Ariel%20Power%20Gel%20Liquid%20Detergent%20Top%20Load%20%26%20Semi%20Auto%20(4%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1914,7 +1914,7 @@
     },
     "nescafeclassicinstantcoffeepowdersachets": {
         "title": "Nescafe Classic Instant Coffee Powder Sachets",
-        "price": 134,
+        "price": 135,
         "link": "https://www.amazon.in/s?k=Nescafe%20Classic%20Instant%20Coffee%20Powder%20Sachets&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3240,7 +3240,7 @@
     },
     "drreddysvenusiahydratingcleansersyndetbar75g": {
         "title": "Dr. Reddy's Venusia Hydrating Cleanser Syndet Bar (75 g)",
-        "price": 153,
+        "price": 186,
         "link": "https://www.amazon.in/s?k=Dr.%20Reddy's%20Venusia%20Hydrating%20Cleanser%20Syndet%20Bar%20(75%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 55,
+        "price": 38,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5970,9 +5970,9 @@
     },
     "celloglazetumblerglassessetclear": {
         "title": "Cello Glaze Tumbler Glasses Set - Clear",
-        "price": 259,
+        "price": 165,
         "link": "https://www.amazon.in/s?k=Cello%20Glaze%20Tumbler%20Glasses%20Set%20-%20Clear&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "mamaearthteatreefacewash100ml": {
         "title": "Mamaearth Tea Tree Face Wash (100 ml)",
@@ -6764,6 +6764,12 @@
         "title": "Chefs Catch Prawns (1 kg)",
         "price": 659,
         "link": "https://www.amazon.in/s?k=Chefs%20Catch%20Prawns%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "chaayosmasalachaiinstantteapremix": {
+        "title": "Chaayos Masala Chai Instant Tea Premix",
+        "price": 122,
+        "link": "https://www.amazon.in/s?k=Chaayos%20Masala%20Chai%20Instant%20Tea%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
