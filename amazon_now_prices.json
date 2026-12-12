@@ -1781,9 +1781,9 @@
         "mega_alert_sent": false
     },
     "yogabarprocleanplantproteinpowder500g": {
-        "title": "Yoga Bar Pro Clean Plant Protein Powder (500 g)",
-        "price": 449,
-        "link": "https://www.amazon.in/s?k=Yoga%20Bar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
+        "title": "Yogabar Pro Clean Plant Protein Powder (500 g)",
+        "price": 679,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
     "optimumnutritiongoldstandardwheyprotein": {
@@ -2952,7 +2952,7 @@
     },
     "durexintenseviberingcondom1pc": {
         "title": "Durex Intense Vibe Ring Condom (1 Pc)",
-        "price": 538,
+        "price": 545,
         "link": "https://www.amazon.in/s?k=Durex%20Intense%20Vibe%20Ring%20Condom%20(1%20Pc)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6807,5 +6807,11 @@
         "price": 179,
         "link": "https://www.amazon.in/s?k=Ghar%20Magic%20Soap%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "freshtohomechickengizzard": {
+        "title": "FreshToHome Chicken Gizzard",
+        "price": 63,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Chicken%20Gizzard&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
