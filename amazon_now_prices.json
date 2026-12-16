@@ -306,13 +306,13 @@
     },
     "cetaphilcleansingmoisturizingsyndetbar100g": {
         "title": "Cetaphil Cleansing Moisturizing Syndet Bar (100 g)",
-        "price": 206,
+        "price": 219,
         "link": "https://www.amazon.in/s?k=Cetaphil%20Cleansing%20Moisturizing%20Syndet%20Bar%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "cetaphilcleansingmoisturizingsyndetbar": {
         "title": "Cetaphil Cleansing Moisturizing Syndet Bar",
-        "price": 667,
+        "price": 692,
         "link": "https://www.amazon.in/s?k=Cetaphil%20Cleansing%20Moisturizing%20Syndet%20Bar&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1266,7 +1266,7 @@
     },
     "freshvarikatribrinjal250g": {
         "title": "Fresh Varikatri Brinjal (250 g)",
-        "price": 14,
+        "price": 15,
         "link": "https://www.amazon.in/s?k=Fresh%20Varikatri%20Brinjal%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1416,9 +1416,9 @@
     },
     "freshredamaranthus250g": {
         "title": "Fresh Red Amaranthus (250 g)",
-        "price": 16,
+        "price": 15,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Amaranthus%20(250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshcolocasialeafarvipatta10pcs": {
         "title": "Fresh Colocasia Leaf (Arvi Patta) (10 Pcs)",
@@ -1704,7 +1704,7 @@
     },
     "nakproimpactwheyprotein1kg": {
         "title": "Nakpro Impact Whey Protein (1 kg)",
-        "price": 1300,
+        "price": 1599,
         "link": "https://www.amazon.in/s?k=Nakpro%20Impact%20Whey%20Protein%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2688,7 +2688,7 @@
     },
     "sensodynerapidrelieftoothpastecombo": {
         "title": "Sensodyne Rapid Relief Toothpaste Combo",
-        "price": 322,
+        "price": 325,
         "link": "https://www.amazon.in/s?k=Sensodyne%20Rapid%20Relief%20Toothpaste%20Combo&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3660,7 +3660,7 @@
     },
     "happiplanettaplimescaleremoverkitchencleanercombo": {
         "title": "Happi Planet Tap Limescale Remover & Kitchen Cleaner Combo",
-        "price": 307,
+        "price": 292,
         "link": "https://www.amazon.in/s?k=Happi%20Planet%20Tap%20Limescale%20Remover%20%26%20Kitchen%20Cleaner%20Combo&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6848,6 +6848,18 @@
         "title": "Borosil Hydra 300ml Travel Mug (1 Unit)",
         "price": 791,
         "link": "https://www.amazon.in/s?k=Borosil%20Hydra%20300ml%20Travel%20Mug%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tataclassicgrandcoffee200g": {
+        "title": "Tata Classic Grand Coffee (200 g)",
+        "price": 318,
+        "link": "https://www.amazon.in/s?k=Tata%20Classic%20Grand%20Coffee%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "borosilsereneteacoffeemugset195ml": {
+        "title": "Borosil Serene Tea Coffee Mug Set - 195 ml",
+        "price": 469,
+        "link": "https://www.amazon.in/s?k=Borosil%20Serene%20Tea%20Coffee%20Mug%20Set%20-%20195%20ml&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
