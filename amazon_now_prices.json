@@ -2742,7 +2742,7 @@
     },
     "durexextratimecondoms": {
         "title": "Durex Extra Time Condoms",
-        "price": 302,
+        "price": 144,
         "link": "https://www.amazon.in/s?k=Durex%20Extra%20Time%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6078,9 +6078,9 @@
     },
     "freshkinnoworange1kg": {
         "title": "Fresh Kinnow Orange (1 kg)",
-        "price": 89,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Fresh%20Kinnow%20Orange%20(1%20kg)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "koparokitchendegreasercleaner408ml": {
         "title": "Koparo Kitchen Degreaser & Cleaner (408 ml)",
