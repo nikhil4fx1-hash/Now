@@ -6090,7 +6090,7 @@
     },
     "freshredlocalcarrot500g": {
         "title": "Fresh Red Local Carrot (500 g)",
-        "price": 35,
+        "price": 36,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Local%20Carrot%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6926,6 +6926,18 @@
         "title": "Milton Cryo Fridge Storage Container (1 Set (6 Pcs))",
         "price": 524,
         "link": "https://www.amazon.in/s?k=Milton%20Cryo%20Fridge%20Storage%20Container%20(1%20Set%20(6%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "countrydelighthighproteingharjaisadahi400g": {
+        "title": "Country Delight High Protein Ghar Jaisa Dahi (400 g)",
+        "price": 58,
+        "link": "https://www.amazon.in/s?k=Country%20Delight%20High%20Protein%20Ghar%20Jaisa%20Dahi%20(400%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshapplereddeliciouspremium": {
+        "title": "Fresh Apple Red Delicious - Premium",
+        "price": 142,
+        "link": "https://www.amazon.in/s?k=Fresh%20Apple%20Red%20Delicious%20-%20Premium&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
