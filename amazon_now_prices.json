@@ -1260,7 +1260,7 @@
     },
     "freshootycarrot250g": {
         "title": "Fresh Ooty Carrot (250 g)",
-        "price": 18,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Ooty%20Carrot%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2166,7 +2166,7 @@
     },
     "godrejrealgoodcurrycutchicken500g": {
         "title": "Godrej Real Good Curry Cut Chicken (500 g)",
-        "price": 189,
+        "price": 178,
         "link": "https://www.amazon.in/s?k=Godrej%20Real%20Good%20Curry%20Cut%20Chicken%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6998,6 +6998,12 @@
         "title": "Amul Taaza Homogenized Toned Milk (500 ml)",
         "price": 42,
         "link": "https://www.amazon.in/s?k=Amul%20Taaza%20Homogenized%20Toned%20Milk%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "surfexcelmaticliquiddetergentfrontload2l": {
+        "title": "Surf Excel Matic Liquid Detergent Front Load (2 L)",
+        "price": 385,
+        "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
