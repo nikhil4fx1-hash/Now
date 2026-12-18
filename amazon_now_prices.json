@@ -3834,7 +3834,7 @@
     },
     "freshpomegranate4pcs": {
         "title": "Fresh Pomegranate (4 Pcs)",
-        "price": 175,
+        "price": 184,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(4%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6992,6 +6992,12 @@
         "title": "Modern Kitchens Tapioca Sticks (180 g)",
         "price": 60,
         "link": "https://www.amazon.in/s?k=Modern%20Kitchens%20Tapioca%20Sticks%20(180%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "amultaazahomogenizedtonedmilk500ml": {
+        "title": "Amul Taaza Homogenized Toned Milk (500 ml)",
+        "price": 42,
+        "link": "https://www.amazon.in/s?k=Amul%20Taaza%20Homogenized%20Toned%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
