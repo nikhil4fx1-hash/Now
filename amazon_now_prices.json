@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 112,
+        "price": 180,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1458,9 +1458,9 @@
     },
     "trikayapeasshootmicrogreens50g": {
         "title": "Trikaya Peas Shoot Microgreens (50 g)",
-        "price": 66,
+        "price": 64,
         "link": "https://www.amazon.in/s?k=Trikaya%20Peas%20Shoot%20Microgreens%20(50%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "trikayababyspinach100g": {
         "title": "Trikaya Baby Spinach (100 g)",
@@ -1698,7 +1698,7 @@
     },
     "superyouprofermentedyeastprotein1kg": {
         "title": "Superyou Pro Fermented Yeast Protein (1 kg)",
-        "price": 2249,
+        "price": 2199,
         "link": "https://www.amazon.in/s?k=Superyou%20Pro%20Fermented%20Yeast%20Protein%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2292,7 +2292,7 @@
     },
     "itcmasterchefmediumprawns200g": {
         "title": "ITC Master Chef Medium Prawns (200 g)",
-        "price": 205,
+        "price": 200,
         "link": "https://www.amazon.in/s?k=ITC%20Master%20Chef%20Medium%20Prawns%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3534,7 +3534,7 @@
     },
     "freshpomegranate2pcs": {
         "title": "Fresh Pomegranate (2 Pcs)",
-        "price": 80,
+        "price": 75,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(2%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4164,7 +4164,7 @@
     },
     "surfexcelmaticliquiddetergenttopload2l": {
         "title": "Surf Excel Matic Liquid Detergent Top Load (2 L)",
-        "price": 327,
+        "price": 325,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Top%20Load%20(2%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4740,7 +4740,7 @@
     },
     "yardleylondongentlemangroomingkit": {
         "title": "Yardley London Gentleman Grooming Kit",
-        "price": 434,
+        "price": 439,
         "link": "https://www.amazon.in/s?k=Yardley%20London%20Gentleman%20Grooming%20Kit&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5556,7 +5556,7 @@
     },
     "closeuptoothpastejumbosaverpack": {
         "title": "Close Up Toothpaste Jumbo Saver Pack",
-        "price": 283,
+        "price": 285,
         "link": "https://www.amazon.in/s?k=Close%20Up%20Toothpaste%20Jumbo%20Saver%20Pack&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7004,6 +7004,12 @@
         "title": "Surf Excel Matic Liquid Detergent Front Load (2 L)",
         "price": 379,
         "link": "https://www.amazon.in/s?k=Surf%20Excel%20Matic%20Liquid%20Detergent%20Front%20Load%20(2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "truebasicscleanrawwheyproteinconcentrate1kg": {
+        "title": "TrueBasics Clean Raw Whey Protein Concentrate (1 kg)",
+        "price": 3549,
+        "link": "https://www.amazon.in/s?k=TrueBasics%20Clean%20Raw%20Whey%20Protein%20Concentrate%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
