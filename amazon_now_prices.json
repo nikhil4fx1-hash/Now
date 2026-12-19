@@ -1284,9 +1284,9 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 22,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshnaturallygrowncauliflower": {
         "title": "Fresh Naturally Grown Cauliflower",
@@ -3396,7 +3396,7 @@
     },
     "sleepyowlassortedinstantcoffeesachets20g": {
         "title": "Sleepy Owl Assorted Instant Coffee Sachets (20 g)",
-        "price": 93,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Sleepy%20Owl%20Assorted%20Instant%20Coffee%20Sachets%20(20%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
