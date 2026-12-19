@@ -3006,7 +3006,7 @@
     },
     "freshgreencapsicum500g": {
         "title": "Fresh Green Capsicum (500 g)",
-        "price": 36,
+        "price": 37,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7017,5 +7017,11 @@
         "price": 300,
         "link": "https://www.amazon.in/s?k=Mamaearth%20Ubtan%20Natural%20Glow%20Face%20Wash%20(200%20ml)&tag=flashsale069-21",
         "mega_alert_sent": true
+    },
+    "packof202geach10mins": {
+        "title": "Pack of 20, 2 g Each (10 mins)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Pack%20of%2020%2C%202%20g%20Each%20(10%20mins)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
