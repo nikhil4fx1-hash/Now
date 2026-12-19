@@ -840,7 +840,7 @@
     },
     "akshayakalpaorganicamruthapasteurizedcowmilk500ml": {
         "title": "Akshayakalpa Organic Amrutha Pasteurized Cow Milk (500 ml)",
-        "price": 50,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Akshayakalpa%20Organic%20Amrutha%20Pasteurized%20Cow%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1416,7 +1416,7 @@
     },
     "freshredamaranthus250g": {
         "title": "Fresh Red Amaranthus (250 g)",
-        "price": 15,
+        "price": 16,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Amaranthus%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -7011,5 +7011,11 @@
         "price": 3549,
         "link": "https://www.amazon.in/s?k=TrueBasics%20Clean%20Raw%20Whey%20Protein%20Concentrate%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "mamaearthubtannaturalglowfacewash200ml": {
+        "title": "Mamaearth Ubtan Natural Glow Face Wash (200 ml)",
+        "price": 300,
+        "link": "https://www.amazon.in/s?k=Mamaearth%20Ubtan%20Natural%20Glow%20Face%20Wash%20(200%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
