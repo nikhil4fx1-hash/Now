@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 180,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7028,6 +7028,12 @@
         "title": "Parodontax Daily Fluoride Toothpaste (75 g)",
         "price": 109,
         "link": "https://www.amazon.in/s?k=Parodontax%20Daily%20Fluoride%20Toothpaste%20(75%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "aashirvaadsuperiormpatta5kg": {
+        "title": "Aashirvaad Superior MP Atta (5 kg)",
+        "price": 274,
+        "link": "https://www.amazon.in/s?k=Aashirvaad%20Superior%20MP%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
