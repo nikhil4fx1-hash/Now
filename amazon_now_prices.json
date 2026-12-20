@@ -2724,13 +2724,13 @@
     },
     "durexnaturalssmoothglidecondoms": {
         "title": "Durex Naturals Smooth Glide Condoms",
-        "price": 189,
+        "price": 432,
         "link": "https://www.amazon.in/s?k=Durex%20Naturals%20Smooth%20Glide%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "durexairultrathincondoms": {
         "title": "Durex Air Ultra Thin Condoms",
-        "price": 92,
+        "price": 318,
         "link": "https://www.amazon.in/s?k=Durex%20Air%20Ultra%20Thin%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7046,6 +7046,12 @@
         "title": "Epigamia Turbo 25g Protein Milk (250 ml)",
         "price": 79,
         "link": "https://www.amazon.in/s?k=Epigamia%20Turbo%2025g%20Protein%20Milk%20(250%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "millecoffehazelnut25gplantprotein500g": {
+        "title": "Mille Coffe Hazelnut 25g Plant Protein (500 g)",
+        "price": 1599,
+        "link": "https://www.amazon.in/s?k=Mille%20Coffe%20Hazelnut%2025g%20Plant%20Protein%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
