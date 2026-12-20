@@ -2724,13 +2724,13 @@
     },
     "durexnaturalssmoothglidecondoms": {
         "title": "Durex Naturals Smooth Glide Condoms",
-        "price": 432,
+        "price": 189,
         "link": "https://www.amazon.in/s?k=Durex%20Naturals%20Smooth%20Glide%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "durexairultrathincondoms": {
         "title": "Durex Air Ultra Thin Condoms",
-        "price": 326,
+        "price": 92,
         "link": "https://www.amazon.in/s?k=Durex%20Air%20Ultra%20Thin%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3120,7 +3120,7 @@
     },
     "humpyfarmspasteurizeda2cowmilk500ml": {
         "title": "Humpy Farms Pasteurized A2 Cow Milk (500 ml)",
-        "price": 42,
+        "price": 41,
         "link": "https://www.amazon.in/s?k=Humpy%20Farms%20Pasteurized%20A2%20Cow%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7034,6 +7034,12 @@
         "title": "Aashirvaad Superior MP Atta (5 kg)",
         "price": 274,
         "link": "https://www.amazon.in/s?k=Aashirvaad%20Superior%20MP%20Atta%20(5%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "parodontaxexpertgumcaretoothpaste75g": {
+        "title": "Parodontax Expert Gum Care Toothpaste (75 g)",
+        "price": 109,
+        "link": "https://www.amazon.in/s?k=Parodontax%20Expert%20Gum%20Care%20Toothpaste%20(75%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
