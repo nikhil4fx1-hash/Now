@@ -942,7 +942,7 @@
     },
     "sidsfarmcurdpouch450g": {
         "title": "Sid's Farm Curd Pouch (450 g)",
-        "price": 50,
+        "price": 55,
         "link": "https://www.amazon.in/s?k=Sid's%20Farm%20Curd%20Pouch%20(450%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1692,7 +1692,7 @@
     },
     "optimumnutritiongoldstandardwheyproteinpowder907g": {
         "title": "Optimum Nutrition Gold Standard Whey Protein Powder (907 g)",
-        "price": 4571,
+        "price": 4527,
         "link": "https://www.amazon.in/s?k=Optimum%20Nutrition%20Gold%20Standard%20Whey%20Protein%20Powder%20(907%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3672,7 +3672,7 @@
     },
     "eliciouschickencurrycut500g": {
         "title": "Elicious Chicken Curry Cut (500 g)",
-        "price": 122,
+        "price": 120,
         "link": "https://www.amazon.in/s?k=Elicious%20Chicken%20Curry%20Cut%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7052,6 +7052,12 @@
         "title": "Mille Coffe Hazelnut 25g Plant Protein (500 g)",
         "price": 1599,
         "link": "https://www.amazon.in/s?k=Mille%20Coffe%20Hazelnut%2025g%20Plant%20Protein%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatateagoldassamtea15kg": {
+        "title": "Tata Tea Gold - Assam Tea (1.5 kg)",
+        "price": 663,
+        "link": "https://www.amazon.in/s?k=Tata%20Tea%20Gold%20-%20Assam%20Tea%20(1.5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
