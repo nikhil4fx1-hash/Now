@@ -2412,7 +2412,7 @@
     },
     "prokartmultipurposeziplockpouches50pcs": {
         "title": "ProKart Multi-Purpose Zip Lock Pouches (50 Pcs)",
-        "price": 157,
+        "price": 159,
         "link": "https://www.amazon.in/s?k=ProKart%20Multi-Purpose%20Zip%20Lock%20Pouches%20(50%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3834,7 +3834,7 @@
     },
     "freshpomegranate4pcs": {
         "title": "Fresh Pomegranate (4 Pcs)",
-        "price": 184,
+        "price": 180,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(4%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7058,6 +7058,12 @@
         "title": "Tata Tea Gold - Assam Tea (1.5 kg)",
         "price": 663,
         "link": "https://www.amazon.in/s?k=Tata%20Tea%20Gold%20-%20Assam%20Tea%20(1.5%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "megaprawnsjumbo500g": {
+        "title": "Mega Prawns - Jumbo (500 g)",
+        "price": 497,
+        "link": "https://www.amazon.in/s?k=Mega%20Prawns%20-%20Jumbo%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
