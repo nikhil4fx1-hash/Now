@@ -1044,13 +1044,13 @@
     },
     "freshkiranwatermelonlarge": {
         "title": "Fresh Kiran Watermelon - Large",
-        "price": 94,
+        "price": 92,
         "link": "https://www.amazon.in/s?k=Fresh%20Kiran%20Watermelon%20-%20Large&tag=flashsale069-21",
         "mega_alert_sent": false
     },
     "freshyelakkibanana500g": {
         "title": "Fresh Yelakki Banana (500 g)",
-        "price": 52,
+        "price": 53,
         "link": "https://www.amazon.in/s?k=Fresh%20Yelakki%20Banana%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1062,9 +1062,9 @@
     },
     "freshsmallpapaya500g": {
         "title": "Fresh Small Papaya (500 g)",
-        "price": 74,
+        "price": 70,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Papaya%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshpremiumguava": {
         "title": "Fresh Premium Guava",
@@ -1098,7 +1098,7 @@
     },
     "freshsmallpomegranate1kg": {
         "title": "Fresh Small Pomegranate (1 kg)",
-        "price": 185,
+        "price": 179,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Pomegranate%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1272,7 +1272,7 @@
     },
     "freshgreencapsicum250g": {
         "title": "Fresh Green Capsicum (250 g)",
-        "price": 22,
+        "price": 18,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Capsicum%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1302,7 +1302,7 @@
     },
     "freshnaturallygrowndrumstick250g": {
         "title": "Fresh Naturally Grown Drumstick (250 g)",
-        "price": 38,
+        "price": 37,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20Drumstick%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1362,7 +1362,7 @@
     },
     "freshiceberglettuce": {
         "title": "Fresh Iceberg Lettuce",
-        "price": 27,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Iceberg%20Lettuce&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -3678,7 +3678,7 @@
     },
     "eliciousfreshchickenbreast450g": {
         "title": "Elicious Fresh Chicken Breast (450 g)",
-        "price": 209,
+        "price": 213,
         "link": "https://www.amazon.in/s?k=Elicious%20Fresh%20Chicken%20Breast%20(450%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
