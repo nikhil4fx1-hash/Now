@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 180,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1950,7 +1950,7 @@
     },
     "coffeedayarabicaroastedgroundcoffee200g": {
         "title": "Coffee Day Arabica Roasted Ground Coffee (200 g)",
-        "price": 256,
+        "price": 272,
         "link": "https://www.amazon.in/s?k=Coffee%20Day%20Arabica%20Roasted%20Ground%20Coffee%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2064,7 +2064,7 @@
     },
     "fortunechakkifreshatta10kg": {
         "title": "Fortune Chakki Fresh Atta (10 kg)",
-        "price": 456,
+        "price": 460,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(10%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7076,6 +7076,12 @@
         "title": "Sensodyne Deep Clean Toothpaste (70 g)",
         "price": 132,
         "link": "https://www.amazon.in/s?k=Sensodyne%20Deep%20Clean%20Toothpaste%20(70%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "patanjalidantkantiadvancedtoothpaste100g": {
+        "title": "Patanjali Dant Kanti Advanced Toothpaste (100 g)",
+        "price": 75,
+        "link": "https://www.amazon.in/s?k=Patanjali%20Dant%20Kanti%20Advanced%20Toothpaste%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
