@@ -1781,9 +1781,9 @@
         "mega_alert_sent": false
     },
     "yogabarprocleanplantproteinpowder500g": {
-        "title": "Yogabar Pro Clean Plant Protein Powder (500 g)",
-        "price": 679,
-        "link": "https://www.amazon.in/s?k=Yogabar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
+        "title": "Yoga Bar Pro Clean Plant Protein Powder (500 g)",
+        "price": 449,
+        "link": "https://www.amazon.in/s?k=Yoga%20Bar%20Pro%20Clean%20Plant%20Protein%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
     "optimumnutritiongoldstandardwheyprotein": {
@@ -7070,6 +7070,12 @@
         "title": "Pepsodent Germicheck Toothpaste (200 g)",
         "price": 118,
         "link": "https://www.amazon.in/s?k=Pepsodent%20Germicheck%20Toothpaste%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "sensodynedeepcleantoothpaste70g": {
+        "title": "Sensodyne Deep Clean Toothpaste (70 g)",
+        "price": 132,
+        "link": "https://www.amazon.in/s?k=Sensodyne%20Deep%20Clean%20Toothpaste%20(70%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
