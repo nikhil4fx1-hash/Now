@@ -1704,9 +1704,9 @@
     },
     "nakproimpactwheyprotein1kg": {
         "title": "Nakpro Impact Whey Protein (1 kg)",
-        "price": 1599,
+        "price": 1586,
         "link": "https://www.amazon.in/s?k=Nakpro%20Impact%20Whey%20Protein%20(1%20kg)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "thewholetruthrawwheyproteinconcentrate1kg": {
         "title": "The Whole Truth Raw Whey Protein Concentrate (1 kg)",
@@ -2904,7 +2904,7 @@
     },
     "freshspinach250g": {
         "title": "Fresh Spinach (250 g)",
-        "price": 24,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Fresh%20Spinach%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
