@@ -996,7 +996,7 @@
     },
     "milkymistfarmfreshcurdtub1kg": {
         "title": "Milky Mist Farm Fresh Curd - Tub (1 kg)",
-        "price": 126,
+        "price": 124,
         "link": "https://www.amazon.in/s?k=Milky%20Mist%20Farm%20Fresh%20Curd%20-%20Tub%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 88,
+        "price": 180,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1296,7 +1296,7 @@
     },
     "freshnaturallygrownfrenchbeans500g": {
         "title": "Fresh Naturally Grown French Beans (500 g)",
-        "price": 46,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Fresh%20Naturally%20Grown%20French%20Beans%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7082,6 +7082,12 @@
         "title": "Patanjali Dant Kanti Advanced Toothpaste (100 g)",
         "price": 75,
         "link": "https://www.amazon.in/s?k=Patanjali%20Dant%20Kanti%20Advanced%20Toothpaste%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "amulcurdpouch650g": {
+        "title": "Amul Curd Pouch (650 g)",
+        "price": 50,
+        "link": "https://www.amazon.in/s?k=Amul%20Curd%20Pouch%20(650%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
