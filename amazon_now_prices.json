@@ -1068,7 +1068,7 @@
     },
     "freshpremiumguava": {
         "title": "Fresh Premium Guava",
-        "price": 32,
+        "price": 33,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Guava&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1578,7 +1578,7 @@
     },
     "bombayshavingcompanyhairremovalspray200ml": {
         "title": "Bombay Shaving Company Hair Removal Spray (200 ml)",
-        "price": 415,
+        "price": 428,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Hair%20Removal%20Spray%20(200%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2622,7 +2622,7 @@
     },
     "colgatetotalactivepreventiontoothpaste": {
         "title": "Colgate Total Active Prevention Toothpaste",
-        "price": 268,
+        "price": 267,
         "link": "https://www.amazon.in/s?k=Colgate%20Total%20Active%20Prevention%20Toothpaste&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7088,6 +7088,12 @@
         "title": "Amul Curd Pouch (650 g)",
         "price": 50,
         "link": "https://www.amazon.in/s?k=Amul%20Curd%20Pouch%20(650%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "halalboxchickenkeemamince350g": {
+        "title": "Halal Box Chicken Keema (Mince) (350 g)",
+        "price": 189,
+        "link": "https://www.amazon.in/s?k=Halal%20Box%20Chicken%20Keema%20(Mince)%20(350%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
