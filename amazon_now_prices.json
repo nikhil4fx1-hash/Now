@@ -906,7 +906,7 @@
     },
     "motherdairyclassicdahipouch1kg": {
         "title": "Mother Dairy Classic Dahi Pouch (1 kg)",
-        "price": 90,
+        "price": 77,
         "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Classic%20Dahi%20Pouch%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1146,7 +1146,7 @@
     },
     "freshamarphalpersimmon500g": {
         "title": "Fresh Amarphal (Persimmon) (500 g)",
-        "price": 260,
+        "price": 289,
         "link": "https://www.amazon.in/s?k=Fresh%20Amarphal%20(Persimmon)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7124,6 +7124,12 @@
         "title": "Borosil Vision Trnasparent Classic Medium Glass (1 Set (6 Pcs))",
         "price": 484,
         "link": "https://www.amazon.in/s?k=Borosil%20Vision%20Trnasparent%20Classic%20Medium%20Glass%20(1%20Set%20(6%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "oldspiceaftershavelotionatomizer150ml": {
+        "title": "Old Spice After Shave Lotion Atomizer (150 ml)",
+        "price": 279,
+        "link": "https://www.amazon.in/s?k=Old%20Spice%20After%20Shave%20Lotion%20Atomizer%20(150%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
