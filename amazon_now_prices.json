@@ -1152,7 +1152,7 @@
     },
     "freshfig": {
         "title": "Fresh Fig",
-        "price": 56,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Fresh%20Fig&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5064,7 +5064,7 @@
     },
     "brookebondredlabelnaturalcaretea250g": {
         "title": "Brooke Bond Red Label Natural Care Tea (250 g)",
-        "price": 150,
+        "price": 158,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Natural%20Care%20Tea%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7112,6 +7112,12 @@
         "title": "Organic Tattva Bajra(Pearl Millet) Flour (500 g)",
         "price": 78,
         "link": "https://www.amazon.in/s?k=Organic%20Tattva%20Bajra(Pearl%20Millet)%20Flour%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "godrejgenteelmaticliquiddetergenttopload2kg": {
+        "title": "Godrej Genteel Matic Liquid Detergent Top Load (2 kg)",
+        "price": 289,
+        "link": "https://www.amazon.in/s?k=Godrej%20Genteel%20Matic%20Liquid%20Detergent%20Top%20Load%20(2%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
