@@ -73,7 +73,7 @@
     },
     "spritesoftdrink225l": {
         "title": "Sprite Soft Drink (2.25 L)",
-        "price": 87,
+        "price": 85,
         "link": "https://www.amazon.in/s?k=Sprite%20Soft%20Drink%20(2.25%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1152,7 +1152,7 @@
     },
     "freshfig": {
         "title": "Fresh Fig",
-        "price": 52,
+        "price": 56,
         "link": "https://www.amazon.in/s?k=Fresh%20Fig&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 160,
+        "price": 44,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -6366,7 +6366,7 @@
     },
     "himalayahydratingaloeverafacewash100ml": {
         "title": "Himalaya Hydrating Aloe Vera Face Wash (100 ml)",
-        "price": 143,
+        "price": 159,
         "link": "https://www.amazon.in/s?k=Himalaya%20Hydrating%20Aloe%20Vera%20Face%20Wash%20(100%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7136,6 +7136,12 @@
         "title": "Fresh Premium Strawberry (200 g)",
         "price": 159,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Strawberry%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshredlettuce": {
+        "title": "Fresh Red Lettuce",
+        "price": 27,
+        "link": "https://www.amazon.in/s?k=Fresh%20Red%20Lettuce&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
