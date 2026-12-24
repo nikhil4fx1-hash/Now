@@ -4746,7 +4746,7 @@
     },
     "bombayshavingcompany9in1groomingkit1set9pcs": {
         "title": "Bombay Shaving Company 9 In1 Grooming Kit (1 Set (9 Pcs))",
-        "price": 461,
+        "price": 448,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%209%20In1%20Grooming%20Kit%20(1%20Set%20(9%20Pcs))&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -7172,6 +7172,12 @@
         "title": "Beco Top Load Natural Laundry Liquid (5 L)",
         "price": 549,
         "link": "https://www.amazon.in/s?k=Beco%20Top%20Load%20Natural%20Laundry%20Liquid%20(5%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "adrenalinerushenergydrinkblack300ml": {
+        "title": "Adrenaline Rush Energy Drink - Black (300 ml)",
+        "price": 60,
+        "link": "https://www.amazon.in/s?k=Adrenaline%20Rush%20Energy%20Drink%20-%20Black%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
