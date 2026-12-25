@@ -1206,7 +1206,7 @@
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
-        "price": 51,
+        "price": 52,
         "link": "https://www.amazon.in/s?k=Fresh%20Cape%20Gooseberry%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -1530,7 +1530,7 @@
     },
     "bombayshavingcompanysensismart3razor": {
         "title": "Bombay Shaving Company Sensi Smart 3 Razor",
-        "price": 98,
+        "price": 94,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Sensi%20Smart%203%20Razor&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3156,7 +3156,7 @@
     },
     "freshguavaamrudh500g": {
         "title": "Fresh Guava (Amrudh) (500 g)",
-        "price": 57,
+        "price": 69,
         "link": "https://www.amazon.in/s?k=Fresh%20Guava%20(Amrudh)%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7196,6 +7196,12 @@
         "title": "Halal Box Rohu Bengali Cut (With Head) (500 g)",
         "price": 169,
         "link": "https://www.amazon.in/s?k=Halal%20Box%20Rohu%20Bengali%20Cut%20(With%20Head)%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "rinmaticliquiddetergent4kg": {
+        "title": "Rin Matic Liquid Detergent (4 kg)",
+        "price": 442,
+        "link": "https://www.amazon.in/s?k=Rin%20Matic%20Liquid%20Detergent%20(4%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
