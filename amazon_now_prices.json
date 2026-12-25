@@ -336,7 +336,7 @@
     },
     "mcaffeineguavatinidetanbodywash300ml": {
         "title": "mcaffeine Guava Tini De-Tan Body Wash (300 ml)",
-        "price": 381,
+        "price": 314,
         "link": "https://www.amazon.in/s?k=mcaffeine%20Guava%20Tini%20De-Tan%20Body%20Wash%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1116,7 +1116,7 @@
     },
     "freshnagpurorange1kg": {
         "title": "Fresh Nagpur Orange (1 kg)",
-        "price": 88,
+        "price": 96,
         "link": "https://www.amazon.in/s?k=Fresh%20Nagpur%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1248,7 +1248,7 @@
     },
     "freshdrumstickmoringa250g": {
         "title": "Fresh Drumstick (Moringa) (250 g)",
-        "price": 35,
+        "price": 34,
         "link": "https://www.amazon.in/s?k=Fresh%20Drumstick%20(Moringa)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2730,7 +2730,7 @@
     },
     "durexairultrathincondoms": {
         "title": "Durex Air Ultra Thin Condoms",
-        "price": 318,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Durex%20Air%20Ultra%20Thin%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3522,7 +3522,7 @@
     },
     "manforcecocktailcondoms": {
         "title": "MANforce Cocktail Condoms",
-        "price": 52,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=MANforce%20Cocktail%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6614,7 +6614,7 @@
         "title": "Fresh Chakvat/Kardai (250 g)",
         "price": 25,
         "link": "https://www.amazon.in/s?k=Fresh%20Chakvat%2FKardai%20(250%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "milleyeastproteinpowdercombo": {
         "title": "Mille Yeast Protein Powder Combo",
@@ -7178,6 +7178,12 @@
         "title": "Adrenaline Rush Energy Drink - Black (300 ml)",
         "price": 60,
         "link": "https://www.amazon.in/s?k=Adrenaline%20Rush%20Energy%20Drink%20-%20Black%20(300%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "maazaoriginalmangodrink600ml": {
+        "title": "Maaza Original Mango Drink (600 ml)",
+        "price": 33,
+        "link": "https://www.amazon.in/s?k=Maaza%20Original%20Mango%20Drink%20(600%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
