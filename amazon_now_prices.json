@@ -1196,7 +1196,7 @@
         "title": "Fresh Longan (100 g)",
         "price": 43,
         "link": "https://www.amazon.in/s?k=Fresh%20Longan%20(100%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
@@ -1206,9 +1206,9 @@
     },
     "freshcapegooseberry100g": {
         "title": "Fresh Cape Gooseberry (100 g)",
-        "price": 50,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Fresh%20Cape%20Gooseberry%20(100%20g)&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshgreenpearregular": {
         "title": "Fresh Green Pear - Regular",
