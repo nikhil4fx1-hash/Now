@@ -5262,9 +5262,9 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 30,
+        "price": 14,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
-        "mega_alert_sent": true
+        "mega_alert_sent": false
     },
     "freshorganicstrawberry180g": {
         "title": "Fresh Organic Strawberry (180 g)",
@@ -5748,7 +5748,7 @@
     },
     "godrejezeeliquiddetergentforwinterwear500g": {
         "title": "Godrej Ezee Liquid Detergent For Winterwear (500 g)",
-        "price": 117,
+        "price": 121,
         "link": "https://www.amazon.in/s?k=Godrej%20Ezee%20Liquid%20Detergent%20For%20Winterwear%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
