@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 88,
+        "price": 175,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2964,9 +2964,9 @@
     },
     "morefor": {
         "title": "more for",
-        "price": 58,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=more%20for&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "healthymasterragichips30g": {
         "title": "Healthy Master Ragi Chips (30 g)",
@@ -5112,7 +5112,7 @@
     },
     "heritagetotalcurdtub1kg": {
         "title": "Heritage Total Curd - Tub (1 kg)",
-        "price": 104,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Heritage%20Total%20Curd%20-%20Tub%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 14,
+        "price": 25,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7268,6 +7268,24 @@
         "title": "Milld High Protein Wheat Atta (1 kg)",
         "price": 239,
         "link": "https://www.amazon.in/s?k=Milld%20High%20Protein%20Wheat%20Atta%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "32items": {
+        "title": "32 items",
+        "price": 630,
+        "link": "https://www.amazon.in/s?k=32%20items&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "33items": {
+        "title": "33 items",
+        "price": 729,
+        "link": "https://www.amazon.in/s?k=33%20items&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "34items": {
+        "title": "34 items",
+        "price": 879,
+        "link": "https://www.amazon.in/s?k=34%20items&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
