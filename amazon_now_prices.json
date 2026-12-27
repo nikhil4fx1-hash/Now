@@ -906,7 +906,7 @@
     },
     "motherdairyclassicdahipouch1kg": {
         "title": "Mother Dairy Classic Dahi Pouch (1 kg)",
-        "price": 90,
+        "price": 77,
         "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Classic%20Dahi%20Pouch%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -930,7 +930,7 @@
     },
     "motherdairyclassicdahipouch380g": {
         "title": "Mother Dairy Classic Dahi Pouch (380 g)",
-        "price": 37,
+        "price": 34,
         "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Classic%20Dahi%20Pouch%20(380%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1284,7 +1284,7 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 23,
+        "price": 22,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3534,7 +3534,7 @@
     },
     "freshpomegranate2pcs": {
         "title": "Fresh Pomegranate (2 Pcs)",
-        "price": 77,
+        "price": 73,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(2%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -4116,7 +4116,7 @@
     },
     "freshstrawberry180g": {
         "title": "Fresh Strawberry (180 g)",
-        "price": 129,
+        "price": 109,
         "link": "https://www.amazon.in/s?k=Fresh%20Strawberry%20(180%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7262,6 +7262,12 @@
         "title": "Milld High Protein Wheat Atta (2 kg)",
         "price": 499,
         "link": "https://www.amazon.in/s?k=Milld%20High%20Protein%20Wheat%20Atta%20(2%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milldhighproteinwheatatta1kg": {
+        "title": "Milld High Protein Wheat Atta (1 kg)",
+        "price": 239,
+        "link": "https://www.amazon.in/s?k=Milld%20High%20Protein%20Wheat%20Atta%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
