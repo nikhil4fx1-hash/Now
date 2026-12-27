@@ -1152,7 +1152,7 @@
     },
     "freshfig": {
         "title": "Fresh Fig",
-        "price": 55,
+        "price": 57,
         "link": "https://www.amazon.in/s?k=Fresh%20Fig&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1374,7 +1374,7 @@
     },
     "freshmethifenugreekleaveswithoutrootscleaned250g": {
         "title": "Fresh Methi/Fenugreek Leaves - Without Roots (Cleaned) (250 g)",
-        "price": 27,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Methi%2FFenugreek%20Leaves%20-%20Without%20Roots%20(Cleaned)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2166,7 +2166,7 @@
     },
     "godrejrealgoodcurrycutchicken500g": {
         "title": "Godrej Real Good Curry Cut Chicken (500 g)",
-        "price": 178,
+        "price": 195,
         "link": "https://www.amazon.in/s?k=Godrej%20Real%20Good%20Curry%20Cut%20Chicken%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3534,7 +3534,7 @@
     },
     "freshpomegranate2pcs": {
         "title": "Fresh Pomegranate (2 Pcs)",
-        "price": 69,
+        "price": 73,
         "link": "https://www.amazon.in/s?k=Fresh%20Pomegranate%20(2%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -7256,6 +7256,12 @@
         "title": "Thums Up Soft Drink (2.25 L)",
         "price": 85,
         "link": "https://www.amazon.in/s?k=Thums%20Up%20Soft%20Drink%20(2.25%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milldhighproteinwheatatta2kg": {
+        "title": "Milld High Protein Wheat Atta (2 kg)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Milld%20High%20Protein%20Wheat%20Atta%20(2%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
