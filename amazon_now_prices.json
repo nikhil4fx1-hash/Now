@@ -7311,5 +7311,917 @@
         "price": 442,
         "link": "https://www.amazon.in/s?k=Patanjali%20Whole%20Wheat%20Chakki%20Atta%20(10%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "yogabardarkchocolatebreakfastproteinbar50g": {
+        "title": "Yogabar Dark Chocolate Breakfast Protein Bar (50 g)",
+        "price": 39,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Dark%20Chocolate%20Breakfast%20Protein%20Bar%20(50%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yogabarmultigrainenergybar38g": {
+        "title": "Yogabar Multigrain Energy Bar (38 g)",
+        "price": 29,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Multigrain%20Energy%20Bar%20(38%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thewholetruthdoublecocoaproteinbar52g": {
+        "title": "The Whole Truth Double Cocoa Protein Bar (52 g)",
+        "price": 100,
+        "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Double%20Cocoa%20Protein%20Bar%20(52%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thewholetruthdoublecocoabar67g": {
+        "title": "The Whole Truth Double Cocoa Bar (67 g)",
+        "price": 164,
+        "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Double%20Cocoa%20Bar%20(67%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yogabarpowerupproteinbar": {
+        "title": "Yogabar Power Up Protein Bar",
+        "price": 699,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Power%20Up%20Protein%20Bar&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ritebitemaxdailyproteinbar": {
+        "title": "RiteBite Max Daily Protein Bar",
+        "price": 408,
+        "link": "https://www.amazon.in/s?k=RiteBite%20Max%20Daily%20Protein%20Bar&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thewholetruthalmondchocofudgeenergybar40g": {
+        "title": "The Whole Truth Almond Choco Fudge Energy Bar (40 g)",
+        "price": 80,
+        "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Almond%20Choco%20Fudge%20Energy%20Bar%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "avvatar10gproteinchocolatewaferbar40g": {
+        "title": "Avvatar 10g Protein Chocolate Wafer Bar (40 g)",
+        "price": 78,
+        "link": "https://www.amazon.in/s?k=Avvatar%2010g%20Protein%20Chocolate%20Wafer%20Bar%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ritebitemaxproteincoffeemoussemilletwafer40g": {
+        "title": "RiteBite Max Protein Coffee Mousse Millet Wafer (40 g)",
+        "price": 78,
+        "link": "https://www.amazon.in/s?k=RiteBite%20Max%20Protein%20Coffee%20Mousse%20Millet%20Wafer%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ritebitemaxdailyproteinbarcombo": {
+        "title": "RiteBite Max Daily Protein Bar Combo",
+        "price": 441,
+        "link": "https://www.amazon.in/s?k=RiteBite%20Max%20Daily%20Protein%20Bar%20Combo&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "avvatarcoffee10gproteinwaferbar40g": {
+        "title": "Avvatar Coffee 10g Protein Wafer Bar (40 g)",
+        "price": 78,
+        "link": "https://www.amazon.in/s?k=Avvatar%20Coffee%2010g%20Protein%20Wafer%20Bar%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thewholetruthcoconutcocoaproteinbar52g": {
+        "title": "The Whole Truth Coconut Cocoa Protein Bar (52 g)",
+        "price": 96,
+        "link": "https://www.amazon.in/s?k=The%20Whole%20Truth%20Coconut%20Cocoa%20Protein%20Bar%20(52%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yogabarpowerup20gproteinbarvarietypack": {
+        "title": "Yogabar Power Up 20g Protein Bar Variety Pack",
+        "price": 349,
+        "link": "https://www.amazon.in/s?k=Yogabar%20Power%20Up%2020g%20Protein%20Bar%20Variety%20Pack&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "mompremiumrawmakhana100g": {
+        "title": "MOM Premium Raw Makhana (100 g)",
+        "price": 120,
+        "link": "https://www.amazon.in/s?k=MOM%20Premium%20Raw%20Makhana%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatasampannhighproteinmakhana200g": {
+        "title": "Tata Sampann High Protein Makhana (200 g)",
+        "price": 341,
+        "link": "https://www.amazon.in/s?k=Tata%20Sampann%20High%20Protein%20Makhana%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "troovytangytomatothehealthyproteinpuffs40g": {
+        "title": "Troovy Tangy Tomato The Healthy Protein Puffs (40 g)",
+        "price": 33,
+        "link": "https://www.amazon.in/s?k=Troovy%20Tangy%20Tomato%20The%20Healthy%20Protein%20Puffs%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "khetikapremiummithilamakhana100g": {
+        "title": "Khetika Premium Mithila Makhana (100 g)",
+        "price": 157,
+        "link": "https://www.amazon.in/s?k=Khetika%20Premium%20Mithila%20Makhana%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ritebitemaxproteinchocochipcookie55g": {
+        "title": "Ritebite Max Protein Choco Chip Cookie (55g)",
+        "price": 53,
+        "link": "https://www.amazon.in/s?k=Ritebite%20Max%20Protein%20Choco%20Chip%20Cookie%20(55g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "troovycheeseherbsthehealthyproteinpuffs40g": {
+        "title": "Troovy Cheese & Herbs The Healthy Protein Puffs (40 g)",
+        "price": 37,
+        "link": "https://www.amazon.in/s?k=Troovy%20Cheese%20%26%20Herbs%20The%20Healthy%20Protein%20Puffs%20(40%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "vedakafoxnutsphoolmakhana200g": {
+        "title": "Vedaka Foxnuts (Phool Makhana) (200 g)",
+        "price": 275,
+        "link": "https://www.amazon.in/s?k=Vedaka%20Foxnuts%20(Phool%20Makhana)%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "farmleyprasadammakhana250g": {
+        "title": "Farmley Prasadam Makhana (250 g)",
+        "price": 401,
+        "link": "https://www.amazon.in/s?k=Farmley%20Prasadam%20Makhana%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "farmleyprasadammakhana60g": {
+        "title": "Farmley Prasadam Makhana (60 g)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Farmley%20Prasadam%20Makhana%20(60%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "nutsaboutyoufoxnuts200g": {
+        "title": "Nuts About You Fox Nuts (200 g)",
+        "price": 239,
+        "link": "https://www.amazon.in/s?k=Nuts%20About%20You%20Fox%20Nuts%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "vedakafoxnutsphoolmakhana100g": {
+        "title": "Vedaka Foxnuts (Phool Makhana) (100 g)",
+        "price": 144,
+        "link": "https://www.amazon.in/s?k=Vedaka%20Foxnuts%20(Phool%20Makhana)%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "farmleymakhashakaachaaristix33g": {
+        "title": "Farmley Makha Shaka Achaari Stix (33 g)",
+        "price": 21,
+        "link": "https://www.amazon.in/s?k=Farmley%20Makha%20Shaka%20Achaari%20Stix%20(33%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "healthymastersoyachips30g": {
+        "title": "Healthy Master Soya Chips (30 g)",
+        "price": 25,
+        "link": "https://www.amazon.in/s?k=Healthy%20Master%20Soya%20Chips%20(30%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "pronatureorganicuraddalwhitewhole500g": {
+        "title": "Pro Nature Organic Urad Dal White (Whole) (500 g)",
+        "price": 184,
+        "link": "https://www.amazon.in/s?k=Pro%20Nature%20Organic%20Urad%20Dal%20White%20(Whole)%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "modernbakersloafhighproteinbread350g": {
+        "title": "Modern Baker's Loaf High Protein Bread (350 g)",
+        "price": 86,
+        "link": "https://www.amazon.in/s?k=Modern%20Baker's%20Loaf%20High%20Protein%20Bread%20(350%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "mannahighproteinsteelcutoats15kg": {
+        "title": "Manna High Protein Steel Cut Oats (1.5 kg)",
+        "price": 339,
+        "link": "https://www.amazon.in/s?k=Manna%20High%20Protein%20Steel%20Cut%20Oats%20(1.5%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "vedakaroastedchanadal500g": {
+        "title": "Vedaka Roasted Chana Dal (500g)",
+        "price": 115,
+        "link": "https://www.amazon.in/s?k=Vedaka%20Roasted%20Chana%20Dal%20(500g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatasampannyellowmoongdalsplit500g": {
+        "title": "Tata Sampann Yellow Moong Dal (Split) (500 g)",
+        "price": 79,
+        "link": "https://www.amazon.in/s?k=Tata%20Sampann%20Yellow%20Moong%20Dal%20(Split)%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fortunearhartoordalsplit1kg": {
+        "title": "Fortune Arhar/Toor Dal (Split) (1 kg)",
+        "price": 184,
+        "link": "https://www.amazon.in/s?k=Fortune%20Arhar%2FToor%20Dal%20(Split)%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fortunekalachana500g": {
+        "title": "Fortune Kala Chana (500 g)",
+        "price": 68,
+        "link": "https://www.amazon.in/s?k=Fortune%20Kala%20Chana%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thehealthfactorysuperproteinbread250g": {
+        "title": "The Health Factory Super Protein Bread (250 g)",
+        "price": 76,
+        "link": "https://www.amazon.in/s?k=The%20Health%20Factory%20Super%20Protein%20Bread%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fortunechanadalsplit1kg": {
+        "title": "Fortune Chana Dal (Split) (1 kg)",
+        "price": 127,
+        "link": "https://www.amazon.in/s?k=Fortune%20Chana%20Dal%20(Split)%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "dcdoctorschoiceproteinoats750g": {
+        "title": "DC Doctor's Choice Protein Oats (750 g)",
+        "price": 589,
+        "link": "https://www.amazon.in/s?k=DC%20Doctor's%20Choice%20Protein%20Oats%20(750%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatasampannrajmachitra500g": {
+        "title": "Tata Sampann Rajma (Chitra) (500 g)",
+        "price": 103,
+        "link": "https://www.amazon.in/s?k=Tata%20Sampann%20Rajma%20(Chitra)%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatasampannuraddalwhole1kg": {
+        "title": "Tata Sampann Urad Dal (Whole) (1 kg)",
+        "price": 192,
+        "link": "https://www.amazon.in/s?k=Tata%20Sampann%20Urad%20Dal%20(Whole)%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "thehealthfactorysuperproteinbombaypav175g": {
+        "title": "The Health Factory Super Protein Bombay Pav (175 g)",
+        "price": 59,
+        "link": "https://www.amazon.in/s?k=The%20Health%20Factory%20Super%20Protein%20Bombay%20Pav%20(175%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yogabarhighproteinmuesli850g": {
+        "title": "Yogabar High Protein Muesli+ (850 g)",
+        "price": 350,
+        "link": "https://www.amazon.in/s?k=Yogabar%20High%20Protein%20Muesli%2B%20(850%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tatasampannuraddalsplit500g": {
+        "title": "Tata Sampann Urad Dal (Split) (500 g)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Tata%20Sampann%20Urad%20Dal%20(Split)%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "patanjalipustaharmultigraindalia500g": {
+        "title": "Patanjali Pustahar Multi-Grain Dalia (500 g)",
+        "price": 50,
+        "link": "https://www.amazon.in/s?k=Patanjali%20Pustahar%20Multi-Grain%20Dalia%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "yojanapoultryspowereggs6pcs": {
+        "title": "Yojana Poultry's Power Eggs (6 Pcs)",
+        "price": 57,
+        "link": "https://www.amazon.in/s?k=Yojana%20Poultry's%20Power%20Eggs%20(6%20Pcs)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milkymisthighproteinpaneer200g": {
+        "title": "Milky Mist High Protein Paneer (200 g)",
+        "price": 108,
+        "link": "https://www.amazon.in/s?k=Milky%20Mist%20High%20Protein%20Paneer%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milkymistnaturalgreekyogurt100g": {
+        "title": "Milky Mist Natural Greek Yogurt (100 g)",
+        "price": 41,
+        "link": "https://www.amazon.in/s?k=Milky%20Mist%20Natural%20Greek%20Yogurt%20(100%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshwhiteeggs12pcs": {
+        "title": "Fresh White Eggs (12 Pcs)",
+        "price": 117,
+        "link": "https://www.amazon.in/s?k=Fresh%20White%20Eggs%20(12%20Pcs)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "motherdairypaneer200g": {
+        "title": "Mother Dairy Paneer (200 g)",
+        "price": 88,
+        "link": "https://www.amazon.in/s?k=Mother%20Dairy%20Paneer%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "heritagepaneerpouch200g": {
+        "title": "Heritage Paneer Pouch (200 g)",
+        "price": 101,
+        "link": "https://www.amazon.in/s?k=Heritage%20Paneer%20Pouch%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "milkymistpaneer200g": {
+        "title": "Milky Mist Paneer (200 g)",
+        "price": 104,
+        "link": "https://www.amazon.in/s?k=Milky%20Mist%20Paneer%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "mylocarelactomamalactationgranules300g": {
+        "title": "Mylo Care Lactomama Lactation Granules (300 g)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Mylo%20Care%20Lactomama%20Lactation%20Granules%20(300%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "centrumrechargeinstantenergymix": {
+        "title": "Centrum Recharge Instant Energy Mix",
+        "price": 243,
+        "link": "https://www.amazon.in/s?k=Centrum%20Recharge%20Instant%20Energy%20Mix&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fastupenergygelwithaddedcaffeine": {
+        "title": "Fast&Up Energy Gel With Added Caffeine",
+        "price": 599,
+        "link": "https://www.amazon.in/s?k=Fast%26Up%20Energy%20Gel%20With%20Added%20Caffeine&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "centrumrechargeinstantenergypowder": {
+        "title": "Centrum Recharge Instant Energy Powder",
+        "price": 360,
+        "link": "https://www.amazon.in/s?k=Centrum%20Recharge%20Instant%20Energy%20Powder&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "gatoradeorangeelectrolytesfluids500ml": {
+        "title": "Gatorade Orange Electrolytes & Fluids (500 ml)",
+        "price": 50,
+        "link": "https://www.amazon.in/s?k=Gatorade%20Orange%20Electrolytes%20%26%20Fluids%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "glucondactivorselectrolyteenergydrink200ml": {
+        "title": "Glucon-D Activors Electrolyte Energy Drink (200 ml)",
+        "price": 36,
+        "link": "https://www.amazon.in/s?k=Glucon-D%20Activors%20Electrolyte%20Energy%20Drink%20(200%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "carbamideforteelectrolyteeffervescenttablets": {
+        "title": "Carbamide Forte Electrolyte Effervescent Tablets",
+        "price": 389,
+        "link": "https://www.amazon.in/s?k=Carbamide%20Forte%20Electrolyte%20Effervescent%20Tablets&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fastupreloadzerosugarinstantelectrolyteseffervescenttablets": {
+        "title": "Fast&Up Reload Zero Sugar Instant Electrolytes Effervescent Tablets",
+        "price": 305,
+        "link": "https://www.amazon.in/s?k=Fast%26Up%20Reload%20Zero%20Sugar%20Instant%20Electrolytes%20Effervescent%20Tablets&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "glucondtangyorangeinstantenergydrinkmix1kg": {
+        "title": "Glucon-D Tangy Orange Instant Energy Drink Mix (1 kg)",
+        "price": 347,
+        "link": "https://www.amazon.in/s?k=Glucon-D%20Tangy%20Orange%20Instant%20Energy%20Drink%20Mix%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "gatoradelemonelectrolytesfluids500ml": {
+        "title": "Gatorade Lemon Electrolytes & Fluids (500 ml)",
+        "price": 50,
+        "link": "https://www.amazon.in/s?k=Gatorade%20Lemon%20Electrolytes%20%26%20Fluids%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "muscleblaze3300mglcarnitineliquid450ml": {
+        "title": "MuscleBlaze 3300mg L-Carnitine Liquid (450 ml)",
+        "price": 1729,
+        "link": "https://www.amazon.in/s?k=MuscleBlaze%203300mg%20L-Carnitine%20Liquid%20(450%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "supply6electrolytemixsalts": {
+        "title": "Supply6 Electrolyte Mix Salts",
+        "price": 465,
+        "link": "https://www.amazon.in/s?k=Supply6%20Electrolyte%20Mix%20Salts&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fastupreloadinstanthydrationdrinkmix": {
+        "title": "Fast&Up Reload Instant Hydration Drink Mix",
+        "price": 339,
+        "link": "https://www.amazon.in/s?k=Fast%26Up%20Reload%20Instant%20Hydration%20Drink%20Mix&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "fastupreloadsaltselectrolytedrinkmix": {
+        "title": "Fast&Up Reload Salts Electrolyte Drink Mix",
+        "price": 162,
+        "link": "https://www.amazon.in/s?k=Fast%26Up%20Reload%20Salts%20Electrolyte%20Drink%20Mix&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "glucondrechargeenergyhydrationdrink500ml": {
+        "title": "Glucon-D Recharge Energy & Hydration Drink (500 ml)",
+        "price": 51,
+        "link": "https://www.amazon.in/s?k=Glucon-D%20Recharge%20Energy%20%26%20Hydration%20Drink%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "pigeonbystovekraft2tiermomomodakmaker46l": {
+        "title": "Pigeon by Stovekraft 2 Tier Momo & Modak Maker (4.6 L)",
+        "price": 599,
+        "link": "https://www.amazon.in/s?k=Pigeon%20by%20Stovekraft%202%20Tier%20Momo%20%26%20Modak%20Maker%20(4.6%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "cello12cavityappampatrastainlesssteel1set": {
+        "title": "Cello 12 Cavity Appam Patra - Stainless Steel (1 Set)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Cello%2012%20Cavity%20Appam%20Patra%20-%20Stainless%20Steel%20(1%20Set)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "pigeonbystovekraft4platesidlymaker1unit": {
+        "title": "Pigeon by Stovekraft 4 Plates Idly Maker (1 Unit)",
+        "price": 792,
+        "link": "https://www.amazon.in/s?k=Pigeon%20by%20Stovekraft%204%20Plates%20Idly%20Maker%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "solimo2tiermomomodakmaker2l": {
+        "title": "Solimo 2 Tier Momo & Modak Maker (2 L)",
+        "price": 949,
+        "link": "https://www.amazon.in/s?k=Solimo%202%20Tier%20Momo%20%26%20Modak%20Maker%20(2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestigeomegaselectnonstickfrypan20cm1unit": {
+        "title": "Prestige Omega Select+ Non-Stick Fry Pan - 20cm (1 Unit)",
+        "price": 695,
+        "link": "https://www.amazon.in/s?k=Prestige%20Omega%20Select%2B%20Non-Stick%20Fry%20Pan%20-%2020cm%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestigeomegadeluxegranitenonstickfrypan24cm1unit": {
+        "title": "Prestige Omega Deluxe Granite Non-Stick Fry Pan - 24cm (1 Unit)",
+        "price": 1001,
+        "link": "https://www.amazon.in/s?k=Prestige%20Omega%20Deluxe%20Granite%20Non-Stick%20Fry%20Pan%20-%2024cm%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "bergnertriprotriplytadkapan12cm500ml": {
+        "title": "Bergner Tripro Triply Tadka Pan - 12 cm (500 ml)",
+        "price": 679,
+        "link": "https://www.amazon.in/s?k=Bergner%20Tripro%20Triply%20Tadka%20Pan%20-%2012%20cm%20(500%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "pigeonbystovekraftcookwareset": {
+        "title": "Pigeon by Stovekraft Cookware Set",
+        "price": 1244,
+        "link": "https://www.amazon.in/s?k=Pigeon%20by%20Stovekraft%20Cookware%20Set&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "bergnerstainlesssteel24cmdeepkadai3l": {
+        "title": "Bergner Stainless Steel 24cm Deep Kadai (3L)",
+        "price": 1999,
+        "link": "https://www.amazon.in/s?k=Bergner%20Stainless%20Steel%2024cm%20Deep%20Kadai%20(3L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestigeanodisedtadkapan1pc": {
+        "title": "Prestige Anodised Tadka Pan (1 Pc)",
+        "price": 345,
+        "link": "https://www.amazon.in/s?k=Prestige%20Anodised%20Tadka%20Pan%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "solimononstickfrypanwithglasslid22cm": {
+        "title": "Solimo Non-Stick Fry Pan With Glass Lid - 22 cm",
+        "price": 579,
+        "link": "https://www.amazon.in/s?k=Solimo%20Non-Stick%20Fry%20Pan%20With%20Glass%20Lid%20-%2022%20cm&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "hawkinsfutura20cmnonstickyfryingpanblack1unit": {
+        "title": "Hawkins Futura 20cm Non-Sticky Frying Pan, Black (1 Unit)",
+        "price": 896,
+        "link": "https://www.amazon.in/s?k=Hawkins%20Futura%2020cm%20Non-Sticky%20Frying%20Pan%2C%20Black%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "pigeonbystovekraftnonstickcookwareset": {
+        "title": "Pigeon by Stovekraft Non-Stick Cookware Set",
+        "price": 1274,
+        "link": "https://www.amazon.in/s?k=Pigeon%20by%20Stovekraft%20Non-Stick%20Cookware%20Set&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "tosaaappampatrawithsidehandlelid1set2pcs": {
+        "title": "Tosaa Appam Patra With Side Handle & Lid (1 Set (2 Pcs))",
+        "price": 318,
+        "link": "https://www.amazon.in/s?k=Tosaa%20Appam%20Patra%20With%20Side%20Handle%20%26%20Lid%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestigeomegadeluxegranitenonstickkadai260mm325l": {
+        "title": "Prestige Omega Deluxe Granite Non-Stick Kadai - 260mm (3.25 L)",
+        "price": 1449,
+        "link": "https://www.amazon.in/s?k=Prestige%20Omega%20Deluxe%20Granite%20Non-Stick%20Kadai%20-%20260mm%20(3.25%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "solarapreseasonedpaniyarampan1pc": {
+        "title": "Solara Pre-Seasoned Paniyaram Pan (1 Pc)",
+        "price": 999,
+        "link": "https://www.amazon.in/s?k=Solara%20Pre-Seasoned%20Paniyaram%20Pan%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "prestigenonstickpaniyarakkal24cm": {
+        "title": "Prestige Non-Stick Paniyarakkal (24 cm)",
+        "price": 1220,
+        "link": "https://www.amazon.in/s?k=Prestige%20Non-Stick%20Paniyarakkal%20(24%20cm)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "wonderchefvalencianonstickgrillpan16l24cm": {
+        "title": "Wonderchef Valencia Non-Stick Grill Pan, 1.6L (24 cm)",
+        "price": 649,
+        "link": "https://www.amazon.in/s?k=Wonderchef%20Valencia%20Non-Stick%20Grill%20Pan%2C%201.6L%20(24%20cm)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "hawkins26cmtransparentglasslid1unit": {
+        "title": "Hawkins 26 cm Transparent Glass Lid (1 Unit)",
+        "price": 470,
+        "link": "https://www.amazon.in/s?k=Hawkins%2026%20cm%20Transparent%20Glass%20Lid%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "solimostainlesssteelheavyfrypan22cm2l": {
+        "title": "Solimo Stainless Steel Heavy Fry Pan - 22 cm (2 L)",
+        "price": 660,
+        "link": "https://www.amazon.in/s?k=Solimo%20Stainless%20Steel%20Heavy%20Fry%20Pan%20-%2022%20cm%20(2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "miltonsnacklunchboxbeige1unit": {
+        "title": "Milton Snack Lunch Box - Beige (1 Unit)",
+        "price": 293,
+        "link": "https://www.amazon.in/s?k=Milton%20Snack%20Lunch%20Box%20-%20Beige%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshstainlesssteelinsulatedlunchbox400mlassortedcolour1unit": {
+        "title": "Ganesh Stainless Steel Insulated Lunch Box (400Ml) - Assorted Colour (1 Unit)",
+        "price": 249,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Stainless%20Steel%20Insulated%20Lunch%20Box%20(400Ml)%20-%20Assorted%20Colour%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "miltonexecutivestainlesssteelplasticlunchboxblack1set4pcs": {
+        "title": "Milton Executive Stainless Steel & Plastic Lunch Box - Black (1 Set (4 Pcs))",
+        "price": 418,
+        "link": "https://www.amazon.in/s?k=Milton%20Executive%20Stainless%20Steel%20%26%20Plastic%20Lunch%20Box%20-%20Black%20(1%20Set%20(4%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "medallix3compartmentstainlesssteellunchboxgreen1unit": {
+        "title": "Medallix 3-Compartment Stainless Steel Lunch Box (Green) (1 Unit)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Medallix%203-Compartment%20Stainless%20Steel%20Lunch%20Box%20(Green)%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "celloblackdoubletreatlunchboxwithbag1set3pcs": {
+        "title": "Cello Black Double Treat Lunch Box With Bag (1 Set (3 Pcs))",
+        "price": 284,
+        "link": "https://www.amazon.in/s?k=Cello%20Black%20Double%20Treat%20Lunch%20Box%20With%20Bag%20(1%20Set%20(3%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "miltonmaxmealstainlesssteellunchboxblack1set6pcs": {
+        "title": "Milton Max Meal Stainless Steel Lunch Box - Black (1 Set (6 Pcs))",
+        "price": 649,
+        "link": "https://www.amazon.in/s?k=Milton%20Max%20Meal%20Stainless%20Steel%20Lunch%20Box%20-%20Black%20(1%20Set%20(6%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "celloglassysquarelunchboxblackgrey1set3pcs": {
+        "title": "Cello Glassy Square Lunch Box - Black & Grey (1 Set (3 Pcs))",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Cello%20Glassy%20Square%20Lunch%20Box%20-%20Black%20%26%20Grey%20(1%20Set%20(3%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "treobymiltonpremierborosilicateglasslunchboxgrey1set10pcs": {
+        "title": "Treo by Milton Premier Borosilicate Glass Lunch Box - Grey (1 Set (10 Pcs))",
+        "price": 895,
+        "link": "https://www.amazon.in/s?k=Treo%20by%20Milton%20Premier%20Borosilicate%20Glass%20Lunch%20Box%20-%20Grey%20(1%20Set%20(10%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "warmeomicromatestainlesssteellunchboxgrey1set2pcs": {
+        "title": "Warmeo Micro Mate Stainless Steel Lunch Box - Grey (1 Set (2 Pcs))",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Warmeo%20Micro%20Mate%20Stainless%20Steel%20Lunch%20Box%20-%20Grey%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "attroquickbitedinodelightplasticlunchboxblue800ml": {
+        "title": "Attro Quick Bite Dino Delight Plastic Lunch Box - Blue (800 ml)",
+        "price": 199,
+        "link": "https://www.amazon.in/s?k=Attro%20Quick%20Bite%20Dino%20Delight%20Plastic%20Lunch%20Box%20-%20Blue%20(800%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshshine750stainlesssteellunchboxassortedcolour1set2pcs": {
+        "title": "Ganesh Shine 750 Stainless Steel Lunch Box - Assorted Colour (1 Set (2 Pcs))",
+        "price": 426,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Shine%20750%20Stainless%20Steel%20Lunch%20Box%20-%20Assorted%20Colour%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkit3compartmentstainlesssteellunchboxblue750ml": {
+        "title": "Clazkit 3 Compartment Stainless Steel Lunch Box - Blue (750 ml)",
+        "price": 379,
+        "link": "https://www.amazon.in/s?k=Clazkit%203%20Compartment%20Stainless%20Steel%20Lunch%20Box%20-%20Blue%20(750%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "signorawaremonarchstoragecontainerred800ml": {
+        "title": "SignoraWare Monarch Storage Container - Red (800 ml)",
+        "price": 329,
+        "link": "https://www.amazon.in/s?k=SignoraWare%20Monarch%20Storage%20Container%20-%20Red%20(800%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshsolosquarelunchbox350ml": {
+        "title": "Ganesh Solo Square Lunch Box (350 ml)",
+        "price": 269,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Solo%20Square%20Lunch%20Box%20(350%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshtiarafoodleakproofcontainerwithhandlecream400ml": {
+        "title": "Ganesh Tiara Food Leak Proof Container With Handle - Cream (400 ml)",
+        "price": 203,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Tiara%20Food%20Leak%20Proof%20Container%20With%20Handle%20-%20Cream%20(400%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "warmeomicrowavesafelunchboxgreen750ml": {
+        "title": "Warmeo Microwave-Safe Lunchbox - Green (750 ml)",
+        "price": 528,
+        "link": "https://www.amazon.in/s?k=Warmeo%20Microwave-Safe%20Lunchbox%20-%20Green%20(750%20ml)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "miltonelectronportableelectriclunchboxblue1set5pcs": {
+        "title": "Milton Electron Portable Electric Lunch Box - Blue (1 Set (5 Pcs))",
+        "price": 1848,
+        "link": "https://www.amazon.in/s?k=Milton%20Electron%20Portable%20Electric%20Lunch%20Box%20-%20Blue%20(1%20Set%20(5%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitplastic5compartmentlunchboxgrey1unit": {
+        "title": "Clazkit Plastic 5 Compartment Lunch Box - Grey (1 Unit)",
+        "price": 169,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Plastic%205%20Compartment%20Lunch%20Box%20-%20Grey%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "borosilaceborosilicateglasslunchbox1set4pcs": {
+        "title": "Borosil Ace Borosilicate Glass Lunch Box (1 Set (4 Pcs))",
+        "price": 899,
+        "link": "https://www.amazon.in/s?k=Borosil%20Ace%20Borosilicate%20Glass%20Lunch%20Box%20(1%20Set%20(4%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshsparkstainlesssteelgaslighterblack1unit": {
+        "title": "Ganesh Spark Stainless Steel Gas Lighter - Black (1 Unit)",
+        "price": 69,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Spark%20Stainless%20Steel%20Gas%20Lighter%20-%20Black%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshrioteastrainerchaichhalni1set2pcs": {
+        "title": "GANESH Rio Tea Strainer/Chai Chhalni (1 Set (2 Pcs))",
+        "price": 188,
+        "link": "https://www.amazon.in/s?k=GANESH%20Rio%20Tea%20Strainer%2FChai%20Chhalni%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "tosaa3sizespouchclips": {
+        "title": "TOSAA 3 Sizes Pouch Clips",
+        "price": 79,
+        "link": "https://www.amazon.in/s?k=TOSAA%203%20Sizes%20Pouch%20Clips&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitmultipurposestrainer1unit": {
+        "title": "Clazkit Multi-Purpose Strainer (1 Unit)",
+        "price": 69,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Multi-Purpose%20Strainer%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ganeshpotatocrusher1unit": {
+        "title": "Ganesh Potato Crusher (1 Unit)",
+        "price": 116,
+        "link": "https://www.amazon.in/s?k=Ganesh%20Potato%20Crusher%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitsiliconebastingbrush1unit": {
+        "title": "Clazkit Silicone Basting Brush (1 Unit)",
+        "price": 129,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Silicone%20Basting%20Brush%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitstainlesssteelwhisksilver1unit": {
+        "title": "Clazkit Stainless Steel Whisk - Silver (1 Unit)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Stainless%20Steel%20Whisk%20-%20Silver%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "clazkitfoodstrainerassortedcolour1unit": {
+        "title": "Clazkit Food Strainer - Assorted Colour (1 Unit)",
+        "price": 81,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Food%20Strainer%20-%20Assorted%20Colour%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitsiliconeicecubetrayspackof2": {
+        "title": "Clazkit Silicone Ice Cube Trays (Pack of 2)",
+        "price": 149,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Silicone%20Ice%20Cube%20Trays%20(Pack%20of%202)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkit3pcskitchennestedfunnelswithhandle1set4pcs": {
+        "title": "Clazkit 3pcs Kitchen Nested Funnels with Handle (1 Set (4 Pcs))",
+        "price": 109,
+        "link": "https://www.amazon.in/s?k=Clazkit%203pcs%20Kitchen%20Nested%20Funnels%20with%20Handle%20(1%20Set%20(4%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "clazkitlargespatulalargespoonsetred1set2pcs": {
+        "title": "Clazkit Large Spatula & Large Spoon Set,Red (1 Set (2 Pcs))",
+        "price": 189,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Large%20Spatula%20%26%20Large%20Spoon%20Set%2CRed%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitminiroundicecubetraypackof2": {
+        "title": "Clazkit Mini Round Ice Cube Tray (Pack of 2)",
+        "price": 139,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Mini%20Round%20Ice%20Cube%20Tray%20(Pack%20of%202)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "clazkitsiliconemuffincupmolds8pcs": {
+        "title": "Clazkit Silicone Muffin Cup Molds (8 Pcs)",
+        "price": 129,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Silicone%20Muffin%20Cup%20Molds%20(8%20Pcs)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkityh065siliconefunnelmulticolor1pc": {
+        "title": "Clazkit - Yh-065 Silicone Funnel, Multicolor (1 Pc)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Clazkit%20-%20Yh-065%20Silicone%20Funnel%2C%20Multicolor%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "agaroelite5lsaladspinner5l1unit": {
+        "title": "Agaro Elite 5L Salad Spinner (5L) (1 Unit)",
+        "price": 999,
+        "link": "https://www.amazon.in/s?k=Agaro%20Elite%205L%20Salad%20Spinner%20(5L)%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "clazkitteacoffeestrainer1unit": {
+        "title": "Clazkit Tea Coffee Strainer (1 Unit)",
+        "price": 141,
+        "link": "https://www.amazon.in/s?k=Clazkit%20Tea%20Coffee%20Strainer%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "signorawarelemonsqueezer1unit": {
+        "title": "SignoraWare Lemon Squeezer (1 Unit)",
+        "price": 174,
+        "link": "https://www.amazon.in/s?k=SignoraWare%20Lemon%20Squeezer%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "crystalstainlesssteelbottlecumcanopener1set2pcs": {
+        "title": "Crystal - Stainless Steel Bottle Cum Can Opener (1 Set (2 Pcs))",
+        "price": 145,
+        "link": "https://www.amazon.in/s?k=Crystal%20-%20Stainless%20Steel%20Bottle%20Cum%20Can%20Opener%20(1%20Set%20(2%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "eurowrapfoodwrappingpaper500g": {
+        "title": "Eurowrap Food Wrapping Paper (500 g)",
+        "price": 159,
+        "link": "https://www.amazon.in/s?k=Eurowrap%20Food%20Wrapping%20Paper%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "origamisilveraluminiumfoil25m": {
+        "title": "Origami Silver Aluminium Foil (25 m)",
+        "price": 219,
+        "link": "https://www.amazon.in/s?k=Origami%20Silver%20Aluminium%20Foil%20(25%20m)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "becounbleachedpaperroll20m": {
+        "title": "Beco Unbleached Paper Roll (20 m)",
+        "price": 149,
+        "link": "https://www.amazon.in/s?k=Beco%20Unbleached%20Paper%20Roll%20(20%20m)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "oddyuniwrapsfoodwrappingpaper20m": {
+        "title": "Oddy Uniwraps Food Wrapping Paper (20m)",
+        "price": 249,
+        "link": "https://www.amazon.in/s?k=Oddy%20Uniwraps%20Food%20Wrapping%20Paper%20(20m)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "eurowrapfoodwrappingbutterpaper10m10m": {
+        "title": "Eurowrap Food Wrapping Butter Paper (10m) (10 m)",
+        "price": 60,
+        "link": "https://www.amazon.in/s?k=Eurowrap%20Food%20Wrapping%20Butter%20Paper%20(10m)%20(10%20m)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "homefoil2in1papersilverfoil350g": {
+        "title": "Homefoil 2 In 1 Paper & Silver Foil (350 g)",
+        "price": 325,
+        "link": "https://www.amazon.in/s?k=Homefoil%202%20In%201%20Paper%20%26%20Silver%20Foil%20(350%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "oddyuniwrapsecobakebrowncookingbakingpaperroll5m": {
+        "title": "Oddy Uniwraps Ecobake Brown Cooking & Baking Paper Roll (5 m)",
+        "price": 99,
+        "link": "https://www.amazon.in/s?k=Oddy%20Uniwraps%20Ecobake%20Brown%20Cooking%20%26%20Baking%20Paper%20Roll%20(5%20m)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "homefoil2in1papergoldenaluminiumfoil200g": {
+        "title": "Homefoil 2 in1 Paper & Golden Aluminium Foil (200 g)",
+        "price": 225,
+        "link": "https://www.amazon.in/s?k=Homefoil%202%20in1%20Paper%20%26%20Golden%20Aluminium%20Foil%20(200%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "oddyuniwrapsfoodwrappingpapersheets": {
+        "title": "Oddy Uniwraps Food Wrapping Paper Sheets",
+        "price": 345,
+        "link": "https://www.amazon.in/s?k=Oddy%20Uniwraps%20Food%20Wrapping%20Paper%20Sheets&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "homefoilgoldenembossedaluminiumfoil25m25m": {
+        "title": "Homefoil Golden Embossed Aluminium Foil (25m) (25 m)",
+        "price": 299,
+        "link": "https://www.amazon.in/s?k=Homefoil%20Golden%20Embossed%20Aluminium%20Foil%20(25m)%20(25%20m)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "ezee18micronaluminiumfoil1kg": {
+        "title": "Ezee 18 Micron Aluminium Foil (1 kg)",
+        "price": 699,
+        "link": "https://www.amazon.in/s?k=Ezee%2018%20Micron%20Aluminium%20Foil%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "philipsairfryerna120001500w1unit": {
+        "title": "Philips Air Fryer NA120/00 - 1500W (1 Unit)",
+        "price": 4456,
+        "link": "https://www.amazon.in/s?k=Philips%20Air%20Fryer%20NA120%2F00%20-%201500W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "agarorechargeableminielectricchopper30w1unit": {
+        "title": "Agaro Rechargeable Mini Electric Chopper - 30W (1 Unit)",
+        "price": 499,
+        "link": "https://www.amazon.in/s?k=Agaro%20Rechargeable%20Mini%20Electric%20Chopper%20-%2030W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "pigeon15lamazepluselectrickettle1300w15l": {
+        "title": "Pigeon 1.5L Amaze Plus Electric Kettle - 1300W (1.5 L)",
+        "price": 474,
+        "link": "https://www.amazon.in/s?k=Pigeon%201.5L%20Amaze%20Plus%20Electric%20Kettle%20-%201300W%20(1.5%20L)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "philipshl168300300whandblenderblue1unit": {
+        "title": "Philips HL1683/00 300W Hand Blender - Blue (1 Unit)",
+        "price": 2149,
+        "link": "https://www.amazon.in/s?k=Philips%20HL1683%2F00%20300W%20Hand%20Blender%20-%20Blue%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "pigeonbystovekrafthealthifrydigitalairfryer1200w42l": {
+        "title": "Pigeon by Stovekraft Healthifry Digital Air Fryer - 1200W (4.2 L)",
+        "price": 2649,
+        "link": "https://www.amazon.in/s?k=Pigeon%20by%20Stovekraft%20Healthifry%20Digital%20Air%20Fryer%20-%201200W%20(4.2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "atomfoodweighingmachine1pc": {
+        "title": "Atom Food Weighing Machine (1 Pc)",
+        "price": 205,
+        "link": "https://www.amazon.in/s?k=Atom%20Food%20Weighing%20Machine%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "agaro220v240mlclassicblackmokapot1unit": {
+        "title": "AGARO 220V 240ml Classic Black Moka Pot (1 Unit)",
+        "price": 807,
+        "link": "https://www.amazon.in/s?k=AGARO%20220V%20240ml%20Classic%20Black%20Moka%20Pot%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "agarograndeggboilerandpoacher500w1unit": {
+        "title": "AGARO Grand Egg Boiler And Poacher - 500W (1 Unit)",
+        "price": 989,
+        "link": "https://www.amazon.in/s?k=AGARO%20Grand%20Egg%20Boiler%20And%20Poacher%20-%20500W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "philipsvivacollectioninductioncooktop2100w1unit": {
+        "title": "Philips Viva Collection Induction Cooktop -2100W (1 Unit)",
+        "price": 3300,
+        "link": "https://www.amazon.in/s?k=Philips%20Viva%20Collection%20Induction%20Cooktop%20-2100W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "prestigeirisplus1600winductioncooktop1unit": {
+        "title": "Prestige Iris Plus 1600W Induction Cooktop (1 Unit)",
+        "price": 1849,
+        "link": "https://www.amazon.in/s?k=Prestige%20Iris%20Plus%201600W%20Induction%20Cooktop%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "inalsarobotinox1500wstepuphandblenderblacksilver1set5pcs": {
+        "title": "Inalsa Robot Inox 1500W Stepup Hand Blender - Black/Silver (1 Set (5 Pcs))",
+        "price": 3299,
+        "link": "https://www.amazon.in/s?k=Inalsa%20Robot%20Inox%201500W%20Stepup%20Hand%20Blender%20-%20Black%2FSilver%20(1%20Set%20(5%20Pcs))&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "agaroclassic12lyogurtmaker12l": {
+        "title": "AGARO Classic 1.2L Yogurt Maker (1.2 L)",
+        "price": 479,
+        "link": "https://www.amazon.in/s?k=AGARO%20Classic%201.2L%20Yogurt%20Maker%20(1.2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "themistofoodtemperaturetestpen1pc": {
+        "title": "Themisto Food Temperature Test Pen (1 Pc)",
+        "price": 170,
+        "link": "https://www.amazon.in/s?k=Themisto%20Food%20Temperature%20Test%20Pen%20(1%20Pc)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "pigeon12lkesselmultipurposeelectrickettle600w12l": {
+        "title": "Pigeon 1.2L Kessel Multipurpose Electric Kettle - 600W (1.2 L)",
+        "price": 899,
+        "link": "https://www.amazon.in/s?k=Pigeon%201.2L%20Kessel%20Multipurpose%20Electric%20Kettle%20-%20600W%20(1.2%20L)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "inalsarobotinoxelectrichandblender500wblacksilver1unit": {
+        "title": "Inalsa Robot Inox Electric Hand Blender (500W) - Black/Silver (1 Unit)",
+        "price": 1798,
+        "link": "https://www.amazon.in/s?k=Inalsa%20Robot%20Inox%20Electric%20Hand%20Blender%20(500W)%20-%20Black%2FSilver%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "agarofrenchpresscoffeemakerwithbrush1unit600ml": {
+        "title": "AGARO French Press Coffee Maker With Brush (1 Unit , 600ml)",
+        "price": 699,
+        "link": "https://www.amazon.in/s?k=AGARO%20French%20Press%20Coffee%20Maker%20With%20Brush%20(1%20Unit%20%2C%20600ml)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "prestigepkoss15lelectrickettle1350wblack15l": {
+        "title": "Prestige PKOSS 1.5L Electric Kettle - 1350W (Black) (1.5 L)",
+        "price": 663,
+        "link": "https://www.amazon.in/s?k=Prestige%20PKOSS%201.5L%20Electric%20Kettle%20-%201350W%20(Black)%20(1.5%20L)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "cadleccookeaseinductioncooktop2000w1unit": {
+        "title": "Cadlec CookEase Induction Cooktop - 2000W (1 Unit)",
+        "price": 1399,
+        "link": "https://www.amazon.in/s?k=Cadlec%20CookEase%20Induction%20Cooktop%20-%202000W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "prestigepgmfbgrillsandwichtoaster800w1unit": {
+        "title": "Prestige PGMFB Grill Sandwich Toaster - 800W (1 Unit)",
+        "price": 1163,
+        "link": "https://www.amazon.in/s?k=Prestige%20PGMFB%20Grill%20Sandwich%20Toaster%20-%20800W%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "agarodelite400welectricchopper2lgrey1unit": {
+        "title": "Agaro Delite 400W Electric Chopper (2L) - Grey (1 Unit)",
+        "price": 2149,
+        "link": "https://www.amazon.in/s?k=Agaro%20Delite%20400W%20Electric%20Chopper%20(2L)%20-%20Grey%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
     }
 }
