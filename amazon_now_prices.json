@@ -43,7 +43,7 @@
     },
     "pepsizerosugarsoftdrink400ml": {
         "title": "Pepsi Zero Sugar Soft Drink (400 ml)",
-        "price": 20,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=Pepsi%20Zero%20Sugar%20Soft%20Drink%20(400%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -840,7 +840,7 @@
     },
     "akshayakalpaorganicamruthapasteurizedcowmilk500ml": {
         "title": "Akshayakalpa Organic Amrutha Pasteurized Cow Milk (500 ml)",
-        "price": 50,
+        "price": 49,
         "link": "https://www.amazon.in/s?k=Akshayakalpa%20Organic%20Amrutha%20Pasteurized%20Cow%20Milk%20(500%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1236,7 +1236,7 @@
     },
     "freshpremiumroyalgalaapple": {
         "title": "Fresh Premium Royal Gala Apple",
-        "price": 109,
+        "price": 113,
         "link": "https://www.amazon.in/s?k=Fresh%20Premium%20Royal%20Gala%20Apple&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7286,6 +7286,12 @@
         "title": "34 items",
         "price": 879,
         "link": "https://www.amazon.in/s?k=34%20items&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "gadrechefscatchrawfrozenprawnslarge1kg": {
+        "title": "Gadre Chefs Catch Raw Frozen Prawns - Large (1 kg)",
+        "price": 789,
+        "link": "https://www.amazon.in/s?k=Gadre%20Chefs%20Catch%20Raw%20Frozen%20Prawns%20-%20Large%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
