@@ -3156,9 +3156,9 @@
     },
     "freshguavaamrudh500g": {
         "title": "Fresh Guava (Amrudh) (500 g)",
-        "price": 63,
+        "price": 30,
         "link": "https://www.amazon.in/s?k=Fresh%20Guava%20(Amrudh)%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshnivapremiumthaiguavapink1pc300g": {
         "title": "FreshNiva Premium Thai Guava Pink (1 Pc (300g +))",
@@ -8222,6 +8222,12 @@
         "title": "Agaro Delite 400W Electric Chopper (2L) - Grey (1 Unit)",
         "price": 2149,
         "link": "https://www.amazon.in/s?k=Agaro%20Delite%20400W%20Electric%20Chopper%20(2L)%20-%20Grey%20(1%20Unit)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "oceannewyorkhiballsodalimeglass": {
+        "title": "Ocean New York Hi Ball Soda Lime Glass",
+        "price": 529,
+        "link": "https://www.amazon.in/s?k=Ocean%20New%20York%20Hi%20Ball%20Soda%20Lime%20Glass&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
