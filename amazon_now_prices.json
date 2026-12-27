@@ -1848,7 +1848,7 @@
     },
     "brookebondredlabelinstantmasalachaipremix": {
         "title": "Brooke Bond Red Label Instant Masala Chai Premix",
-        "price": 98,
+        "price": 89,
         "link": "https://www.amazon.in/s?k=Brooke%20Bond%20Red%20Label%20Instant%20Masala%20Chai%20Premix&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7245,5 +7245,11 @@
         "price": 386,
         "link": "https://www.amazon.in/s?k=Larah%20by%20BOROSIL%20Curl%20Opalware%20Tea%20Cups%2C%20White&tag=flashsale069-21",
         "mega_alert_sent": false
+    },
+    "agaroelegantwineglassset": {
+        "title": "Agaro Elegant Wine Glass Set",
+        "price": 650,
+        "link": "https://www.amazon.in/s?k=Agaro%20Elegant%20Wine%20Glass%20Set&tag=flashsale069-21",
+        "mega_alert_sent": true
     }
 }
