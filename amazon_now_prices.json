@@ -193,7 +193,7 @@
     },
     "ritebitemaxproteinperiperichips32g": {
         "title": "RiteBite Max Protein Peri Peri Chips (32 g)",
-        "price": 8.6,
+        "price": 19,
         "link": "https://www.amazon.in/s?k=RiteBite%20Max%20Protein%20Peri%20Peri%20Chips%20(32%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -348,7 +348,7 @@
     },
     "doveexfoliatingbodywash300ml": {
         "title": "Dove Exfoliating Bodywash (300 ml)",
-        "price": 157,
+        "price": 217,
         "link": "https://www.amazon.in/s?k=Dove%20Exfoliating%20Bodywash%20(300%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1506,7 +1506,7 @@
     },
     "bombayshavingcompanyflexistudrazor": {
         "title": "Bombay Shaving Company Flexi Stud Razor",
-        "price": 109,
+        "price": 199,
         "link": "https://www.amazon.in/s?k=Bombay%20Shaving%20Company%20Flexi%20Stud%20Razor&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8294,6 +8294,12 @@
         "title": "FreshToHome Sardine/Mathi Large (200-230 g)",
         "price": 200,
         "link": "https://www.amazon.in/s?k=FreshToHome%20Sardine%2FMathi%20Large%20(200-230%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "bruinstantcoffee150g": {
+        "title": "Bru Instant Coffee (150 g)",
+        "price": 315,
+        "link": "https://www.amazon.in/s?k=Bru%20Instant%20Coffee%20(150%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
