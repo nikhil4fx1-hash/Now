@@ -2076,7 +2076,7 @@
     },
     "pillsburychakkifreshatta5kg": {
         "title": "Pillsbury Chakki Fresh Atta (5 kg)",
-        "price": 232,
+        "price": 241,
         "link": "https://www.amazon.in/s?k=Pillsbury%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6078,7 +6078,7 @@
     },
     "freshkinnoworange1kg": {
         "title": "Fresh Kinnow Orange (1 kg)",
-        "price": 79,
+        "price": 74,
         "link": "https://www.amazon.in/s?k=Fresh%20Kinnow%20Orange%20(1%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6114,7 +6114,7 @@
     },
     "davidoffcremaintenseinstantcoffee90g": {
         "title": "Davidoff Crema Intense Instant Coffee (90 g)",
-        "price": 731,
+        "price": 1101,
         "link": "https://www.amazon.in/s?k=Davidoff%20Crema%20Intense%20Instant%20Coffee%20(90%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8276,6 +8276,18 @@
         "title": "Tata Simply Better High Fibre Khapli Flour (1 kg)",
         "price": 199,
         "link": "https://www.amazon.in/s?k=Tata%20Simply%20Better%20High%20Fibre%20Khapli%20Flour%20(1%20kg)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshlollorossolettucewithroots": {
+        "title": "Fresh Lollo Rosso Lettuce With Roots",
+        "price": 40,
+        "link": "https://www.amazon.in/s?k=Fresh%20Lollo%20Rosso%20Lettuce%20With%20Roots&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshromainelettucewithroots": {
+        "title": "Fresh Romaine Lettuce With Roots",
+        "price": 39,
+        "link": "https://www.amazon.in/s?k=Fresh%20Romaine%20Lettuce%20With%20Roots&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
