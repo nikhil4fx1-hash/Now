@@ -1374,7 +1374,7 @@
     },
     "freshmethifenugreekleaveswithoutrootscleaned250g": {
         "title": "Fresh Methi/Fenugreek Leaves - Without Roots (Cleaned) (250 g)",
-        "price": 29,
+        "price": 28,
         "link": "https://www.amazon.in/s?k=Fresh%20Methi%2FFenugreek%20Leaves%20-%20Without%20Roots%20(Cleaned)%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1950,7 +1950,7 @@
     },
     "coffeedayarabicaroastedgroundcoffee200g": {
         "title": "Coffee Day Arabica Roasted Ground Coffee (200 g)",
-        "price": 268,
+        "price": 272,
         "link": "https://www.amazon.in/s?k=Coffee%20Day%20Arabica%20Roasted%20Ground%20Coffee%20(200%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5832,7 +5832,7 @@
     },
     "boldcare404varietypackcondoms": {
         "title": "Bold Care 404 Variety Pack Condoms",
-        "price": 87,
+        "price": 99,
         "link": "https://www.amazon.in/s?k=Bold%20Care%20404%20Variety%20Pack%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -8300,6 +8300,12 @@
         "title": "Bru Instant Coffee (150 g)",
         "price": 315,
         "link": "https://www.amazon.in/s?k=Bru%20Instant%20Coffee%20(150%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "trikayaendive250g": {
+        "title": "Trikaya Endive (250 g)",
+        "price": 59,
+        "link": "https://www.amazon.in/s?k=Trikaya%20Endive%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
