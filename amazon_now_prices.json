@@ -1308,7 +1308,7 @@
     },
     "freshredyellowcapsicummix2pcs": {
         "title": "Fresh Red & Yellow Capsicum Mix (2 Pcs)",
-        "price": 66,
+        "price": 65,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20%26%20Yellow%20Capsicum%20Mix%20(2%20Pcs)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2076,7 +2076,7 @@
     },
     "pillsburychakkifreshatta5kg": {
         "title": "Pillsbury Chakki Fresh Atta (5 kg)",
-        "price": 232,
+        "price": 240,
         "link": "https://www.amazon.in/s?k=Pillsbury%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8306,6 +8306,24 @@
         "title": "Trikaya Endive (250 g)",
         "price": 59,
         "link": "https://www.amazon.in/s?k=Trikaya%20Endive%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshtohomechickenwinglets": {
+        "title": "FreshToHome Chicken Winglets",
+        "price": 149,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Chicken%20Winglets&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshtohomeprawns": {
+        "title": "FreshToHome Prawns",
+        "price": 259,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Prawns&tag=flashsale069-21",
+        "mega_alert_sent": true
+    },
+    "freshtohomebaasapangasius": {
+        "title": "FreshToHome Baasa/Pangasius",
+        "price": 137,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Baasa%2FPangasius&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
