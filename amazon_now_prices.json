@@ -3156,9 +3156,9 @@
     },
     "freshguavaamrudh500g": {
         "title": "Fresh Guava (Amrudh) (500 g)",
-        "price": 65,
+        "price": 35,
         "link": "https://www.amazon.in/s?k=Fresh%20Guava%20(Amrudh)%20(500%20g)&tag=flashsale069-21",
-        "mega_alert_sent": false
+        "mega_alert_sent": true
     },
     "freshnivapremiumthaiguavapink1pc300g": {
         "title": "FreshNiva Premium Thai Guava Pink (1 Pc (300g +))",
@@ -3300,7 +3300,7 @@
     },
     "sunlightmaticliquidrefill4l": {
         "title": "Sunlight Matic Liquid Refill (4 L)",
-        "price": 355,
+        "price": 390,
         "link": "https://www.amazon.in/s?k=Sunlight%20Matic%20Liquid%20Refill%20(4%20L)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -4254,7 +4254,7 @@
     },
     "opensecretunjunkedmixedveggiechips40g": {
         "title": "Open Secret Un-Junked Mixed Veggie Chips (40 g)",
-        "price": 36,
+        "price": 42,
         "link": "https://www.amazon.in/s?k=Open%20Secret%20Un-Junked%20Mixed%20Veggie%20Chips%20(40%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -6846,7 +6846,7 @@
     },
     "borosilhydra300mltravelmug1unit": {
         "title": "Borosil Hydra 300ml Travel Mug (1 Unit)",
-        "price": 791,
+        "price": 699,
         "link": "https://www.amazon.in/s?k=Borosil%20Hydra%20300ml%20Travel%20Mug%20(1%20Unit)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8360,6 +8360,12 @@
         "title": "Continental Super Strong Coffee Jar (45 g)",
         "price": 86,
         "link": "https://www.amazon.in/s?k=Continental%20Super%20Strong%20Coffee%20Jar%20(45%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "littlejoysproteinmixfordailymeals250g": {
+        "title": "Little Joys Proteinmix For Daily Meals (250 g)",
+        "price": 599,
+        "link": "https://www.amazon.in/s?k=Little%20Joys%20Proteinmix%20For%20Daily%20Meals%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
