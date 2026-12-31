@@ -247,7 +247,7 @@
     },
     "chhedasgoldenpotatochips170g": {
         "title": "Chheda's - Golden Potato Chips (170 g)",
-        "price": 61,
+        "price": 60,
         "link": "https://www.amazon.in/s?k=Chheda's%20-%20Golden%20Potato%20Chips%20(170%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -684,7 +684,7 @@
     },
     "comfortmorningfreshfabricconditioner430ml": {
         "title": "Comfort Morning Fresh Fabric Conditioner (430 ml)",
-        "price": 94,
+        "price": 93,
         "link": "https://www.amazon.in/s?k=Comfort%20Morning%20Fresh%20Fabric%20Conditioner%20(430%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -1200,7 +1200,7 @@
     },
     "freshreddeliciousappleregular": {
         "title": "Fresh Red Delicious Apple - Regular",
-        "price": 220,
+        "price": 88,
         "link": "https://www.amazon.in/s?k=Fresh%20Red%20Delicious%20Apple%20-%20Regular&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2118,7 +2118,7 @@
     },
     "fortunechakkifreshatta5kg": {
         "title": "Fortune Chakki Fresh Atta (5 kg)",
-        "price": 229,
+        "price": 235,
         "link": "https://www.amazon.in/s?k=Fortune%20Chakki%20Fresh%20Atta%20(5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -7056,7 +7056,7 @@
     },
     "tatateagoldassamtea15kg": {
         "title": "Tata Tea Gold - Assam Tea (1.5 kg)",
-        "price": 663,
+        "price": 648,
         "link": "https://www.amazon.in/s?k=Tata%20Tea%20Gold%20-%20Assam%20Tea%20(1.5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8330,6 +8330,12 @@
         "title": "Blue Tokai Coffee Roasters Attikan Estate - Whole Bean (250 g)",
         "price": 616,
         "link": "https://www.amazon.in/s?k=Blue%20Tokai%20Coffee%20Roasters%20Attikan%20Estate%20-%20Whole%20Bean%20(250%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "freshtohomesardinemathilarge470500g": {
+        "title": "FreshToHome Sardine/Mathi Large (470-500 g)",
+        "price": 470,
+        "link": "https://www.amazon.in/s?k=FreshToHome%20Sardine%2FMathi%20Large%20(470-500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
