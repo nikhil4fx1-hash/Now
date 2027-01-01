@@ -1284,7 +1284,7 @@
     },
     "freshsmallcauliflower": {
         "title": "Fresh Small Cauliflower",
-        "price": 25,
+        "price": 26,
         "link": "https://www.amazon.in/s?k=Fresh%20Small%20Cauliflower&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -5262,7 +5262,7 @@
     },
     "pricecrash": {
         "title": "Price Crash",
-        "price": 15,
+        "price": 27,
         "link": "https://www.amazon.in/s?k=Price%20Crash&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -8384,6 +8384,12 @@
         "title": "Nescafe Gold Blend Coffee (50 g)",
         "price": 399,
         "link": "https://www.amazon.in/s?k=Nescafe%20Gold%20Blend%20Coffee%20(50%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "muscleblazebiozymeisoclearwheyproteinisolatepowder": {
+        "title": "Muscleblaze Biozyme ISO Clear Whey Protein Isolate Powder",
+        "price": 799,
+        "link": "https://www.amazon.in/s?k=Muscleblaze%20Biozyme%20ISO%20Clear%20Whey%20Protein%20Isolate%20Powder&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
