@@ -223,7 +223,7 @@
     },
     "thebakersdozenmultigrain10gproteinchips45g": {
         "title": "The Baker's Dozen Multigrain 10g Protein Chips (45 g)",
-        "price": 28,
+        "price": 20,
         "link": "https://www.amazon.in/s?k=The%20Baker's%20Dozen%20Multigrain%2010g%20Protein%20Chips%20(45%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2748,7 +2748,7 @@
     },
     "durexrealfeelcondoms": {
         "title": "Durex Real Feel Condoms",
-        "price": 431,
+        "price": 161,
         "link": "https://www.amazon.in/s?k=Durex%20Real%20Feel%20Condoms&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3462,7 +3462,7 @@
     },
     "nathabittiklaubtanfacewash100g": {
         "title": "Nat Habit Tikla Ubtan Face Wash (100 g)",
-        "price": 268,
+        "price": 266,
         "link": "https://www.amazon.in/s?k=Nat%20Habit%20Tikla%20Ubtan%20Face%20Wash%20(100%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -5910,7 +5910,7 @@
     },
     "mrmusclekitchencleaner450ml": {
         "title": "Mr. Muscle Kitchen Cleaner (450 ml)",
-        "price": 189,
+        "price": 179,
         "link": "https://www.amazon.in/s?k=Mr.%20Muscle%20Kitchen%20Cleaner%20(450%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8390,6 +8390,12 @@
         "title": "Muscleblaze Biozyme ISO Clear Whey Protein Isolate Powder",
         "price": 799,
         "link": "https://www.amazon.in/s?k=Muscleblaze%20Biozyme%20ISO%20Clear%20Whey%20Protein%20Isolate%20Powder&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "superyouprofermentedyeastproteinisolatepowder500g": {
+        "title": "Superyou Pro Fermented Yeast Protein Isolate Powder (500 g)",
+        "price": 1099,
+        "link": "https://www.amazon.in/s?k=Superyou%20Pro%20Fermented%20Yeast%20Protein%20Isolate%20Powder%20(500%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
