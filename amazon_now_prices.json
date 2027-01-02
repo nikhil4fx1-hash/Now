@@ -1254,7 +1254,7 @@
     },
     "freshgreenpeas250g": {
         "title": "Fresh Green Peas (250 g)",
-        "price": 22,
+        "price": 17,
         "link": "https://www.amazon.in/s?k=Fresh%20Green%20Peas%20(250%20g)&tag=flashsale069-21",
         "mega_alert_sent": true
     },
@@ -2328,7 +2328,7 @@
     },
     "octorikadrybombayduckfish60g": {
         "title": "Octorika Dry Bombay Duck Fish (60 g)",
-        "price": 140,
+        "price": 126,
         "link": "https://www.amazon.in/s?k=Octorika%20Dry%20Bombay%20Duck%20Fish%20(60%20g)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -2718,7 +2718,7 @@
     },
     "durexextratimeultrathincondom": {
         "title": "Durex Extra Time Ultra Thin Condom",
-        "price": 312,
+        "price": 372,
         "link": "https://www.amazon.in/s?k=Durex%20Extra%20Time%20Ultra%20Thin%20Condom&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -3108,7 +3108,7 @@
     },
     "countrydelightpasteurisednaturalcowmilk450ml": {
         "title": "Country Delight Pasteurised Natural Cow Milk (450 ml)",
-        "price": 53,
+        "price": 56,
         "link": "https://www.amazon.in/s?k=Country%20Delight%20Pasteurised%20Natural%20Cow%20Milk%20(450%20ml)&tag=flashsale069-21",
         "mega_alert_sent": false
     },
@@ -8402,6 +8402,12 @@
         "title": "Fresh Groundnut (500 g)",
         "price": 101,
         "link": "https://www.amazon.in/s?k=Fresh%20Groundnut%20(500%20g)&tag=flashsale069-21",
+        "mega_alert_sent": false
+    },
+    "vedakaextrastrongblacktea15kg": {
+        "title": "Vedaka Extra Strong Black Tea (1.5 kg)",
+        "price": 297,
+        "link": "https://www.amazon.in/s?k=Vedaka%20Extra%20Strong%20Black%20Tea%20(1.5%20kg)&tag=flashsale069-21",
         "mega_alert_sent": false
     }
 }
